@@ -65,3 +65,4 @@ Suivi chronologique de la conception et du développement de la PWA.
 - Génération complète de la version allemande (`data/de/lessons.json`, `data/de/vocabulary.json`, `data/de/guide.json` + `.translation-cache.json` de 4 493 chaînes) et ajout à `js/i18n.js` + `sw.js` (`esperanto-pwa-v28`).
 - Génération complète de la version russe (`data/ru/lessons.json`, `data/ru/vocabulary.json`, `data/ru/guide.json` + `.translation-cache.json` de 4 493 chaînes) et ajout à `js/i18n.js` + `sw.js` (`esperanto-pwa-v31`).
 - Génération complète de la version italienne (`data/it/lessons.json`, `data/it/vocabulary.json`, `data/it/guide.json` + `.translation-cache.json` de 4 493 chaînes) et ajout à `js/i18n.js` + `sw.js` (`esperanto-pwa-v34`).
+- Génération complète de la version espagnole (`data/es/lessons.json`, `data/es/vocabulary.json`, `data/es/guide.json` + `.translation-cache.json` de 4 493 chaînes) et ajout à `js/i18n.js` + `sw.js` (`esperanto-pwa-v35`).

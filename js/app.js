@@ -523,7 +523,7 @@ themeToggleBtn?.addEventListener('click', () => {
 });
 
 langSelect?.addEventListener('change', (e) => {
-  const nextLang = ['en', 'de', 'ru', 'it'].includes(e.target.value) ? e.target.value : 'fr';
+  const nextLang = ['en', 'de', 'ru', 'it', 'es'].includes(e.target.value) ? e.target.value : 'fr';
   setLang(nextLang);
   updateSettings({ lang: nextLang });
   applyStaticTranslations();
@@ -531,7 +531,7 @@ langSelect?.addEventListener('change', (e) => {
 });
 
 const initialProgress = loadProgress();
-const initialLang = ['en', 'de', 'ru', 'it'].includes(initialProgress.settings?.lang) ? initialProgress.settings.lang : 'fr';
+const initialLang = ['en', 'de', 'ru', 'it', 'es'].includes(initialProgress.settings?.lang) ? initialProgress.settings.lang : 'fr';
 setLang(initialLang);
 if (langSelect) langSelect.value = initialLang;
 applyTheme(initialProgress.settings?.theme);
