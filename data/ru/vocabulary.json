@@ -1,0 +1,9394 @@
+{
+  "generatedAt": "2026-12-28T19:14:14.275Z",
+  "count": 1341,
+  "entries": [
+    {
+      "id": 1,
+      "eo": "Aĉeti",
+      "fr": "Покупать",
+      "lessonId": 29,
+      "category": "Глагол"
+    },
+    {
+      "id": 2,
+      "eo": "Adreso",
+      "fr": "Адрес",
+      "lessonId": 87,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 3,
+      "eo": "Advokato",
+      "fr": "Адвокат",
+      "lessonId": 80,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 4,
+      "eo": "Aero",
+      "fr": "Воздух",
+      "lessonId": 12,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 5,
+      "eo": "Aerumo",
+      "fr": "Вентиляционная отдушина / Вентиляция",
+      "lessonId": 69,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 6,
+      "eo": "Afabla",
+      "fr": "Любезный",
+      "lessonId": 29,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 7,
+      "eo": "Afableco",
+      "fr": "Любезность / Доброта",
+      "lessonId": 87,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 8,
+      "eo": "Afero(j)(n)",
+      "fr": "Вещь",
+      "lessonId": 9,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 9,
+      "eo": "Agi",
+      "fr": "Действовать",
+      "lessonId": 26,
+      "category": "Глагол"
+    },
+    {
+      "id": 10,
+      "eo": "Ajn",
+      "fr": "Любой / Какой угодно",
+      "lessonId": 25,
+      "category": "Частица"
+    },
+    {
+      "id": 11,
+      "eo": "Aĵo",
+      "fr": "Вещь / Предмет",
+      "lessonId": 58,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 12,
+      "eo": "Akcepti",
+      "fr": "Принимать",
+      "lessonId": 85,
+      "category": "Глагол"
+    },
+    {
+      "id": 13,
+      "eo": "Akuzi",
+      "fr": "Обвинять",
+      "lessonId": 76,
+      "category": "Глагол"
+    },
+    {
+      "id": 14,
+      "eo": "Akuzito",
+      "fr": "Обвиняемый / Подсудимый",
+      "lessonId": 85,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 15,
+      "eo": "Akvo",
+      "fr": "Вода",
+      "lessonId": 25,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 16,
+      "eo": "Al",
+      "fr": "К / По направлению к",
+      "lessonId": 19,
+      "category": "Предлог"
+    },
+    {
+      "id": 17,
+      "eo": "Alarmo",
+      "fr": "Тревога / Сигнализация",
+      "lessonId": 66,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 18,
+      "eo": "Albumo",
+      "fr": "Альбом",
+      "lessonId": 44,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 19,
+      "eo": "Alia(j)",
+      "fr": "Другой",
+      "lessonId": 5,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 20,
+      "eo": "Alie",
+      "fr": "Иначе / По-другому",
+      "lessonId": 61,
+      "category": "Наречие"
+    },
+    {
+      "id": 21,
+      "eo": "Almenaŭ",
+      "fr": "По меньшей мере / Как минимум",
+      "lessonId": 65,
+      "category": "Наречие"
+    },
+    {
+      "id": 22,
+      "eo": "Alproksimiĝi",
+      "fr": "Устроиться рядом",
+      "lessonId": 37,
+      "category": "Глагол"
+    },
+    {
+      "id": 23,
+      "eo": "Alta",
+      "fr": "Высокий(ая)",
+      "lessonId": 65,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 24,
+      "eo": "Altaro",
+      "fr": "Алтарь",
+      "lessonId": 74,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 25,
+      "eo": "Alte",
+      "fr": "Высоко / Вверх",
+      "lessonId": 69,
+      "category": "Наречие"
+    },
+    {
+      "id": 26,
+      "eo": "Alteco",
+      "fr": "Высота",
+      "lessonId": 65,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 27,
+      "eo": "Alvenas",
+      "fr": "Прибывает / Приходит",
+      "lessonId": 3,
+      "category": "Глагол"
+    },
+    {
+      "id": 28,
+      "eo": "Amiko",
+      "fr": "Друг",
+      "lessonId": 26,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 29,
+      "eo": "Analizo",
+      "fr": "Анализ",
+      "lessonId": 79,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 30,
+      "eo": "Angulo",
+      "fr": "Угол",
+      "lessonId": 67,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 31,
+      "eo": "Ankoraŭ",
+      "fr": "Ещё",
+      "lessonId": 5,
+      "category": "Наречие"
+    },
+    {
+      "id": 32,
+      "eo": "Anstataŭ",
+      "fr": "Вместо",
+      "lessonId": 74,
+      "category": "Предлог"
+    },
+    {
+      "id": 33,
+      "eo": "Antaŭ",
+      "fr": "Перед",
+      "lessonId": 16,
+      "category": "Предлог"
+    },
+    {
+      "id": 34,
+      "eo": "Antaŭen",
+      "fr": "Вперёд",
+      "lessonId": 62,
+      "category": "Наречие"
+    },
+    {
+      "id": 35,
+      "eo": "Antikva",
+      "fr": "Древний / Старый",
+      "lessonId": 3,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 36,
+      "eo": "Antikvaĵo",
+      "fr": "Древность / Антиквариат",
+      "lessonId": 17,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 37,
+      "eo": "Antverpeno",
+      "fr": "Антверпен",
+      "lessonId": 90,
+      "category": "Имя собственное"
+    },
+    {
+      "id": 38,
+      "eo": "Aparteni (al)",
+      "fr": "Принадлежать",
+      "lessonId": 30,
+      "category": "Глагол"
+    },
+    {
+      "id": 39,
+      "eo": "Apenaŭ",
+      "fr": "Едва / Чуть",
+      "lessonId": 68,
+      "category": "Наречие"
+    },
+    {
+      "id": 40,
+      "eo": "Aplaŭdi",
+      "fr": "Аплодировать",
+      "lessonId": 86,
+      "category": "Глагол"
+    },
+    {
+      "id": 41,
+      "eo": "Apogi",
+      "fr": "Поддерживать / Опираться",
+      "lessonId": 88,
+      "category": "Глагол"
+    },
+    {
+      "id": 42,
+      "eo": "Aprilo",
+      "fr": "Апрель",
+      "lessonId": 43,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 43,
+      "eo": "Apud",
+      "fr": "Около / Рядом с",
+      "lessonId": 4,
+      "category": "Предлог"
+    },
+    {
+      "id": 44,
+      "eo": "Arar(o)",
+      "fr": "Группа / Совокупность",
+      "lessonId": 17,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 45,
+      "eo": "Arbaristo",
+      "fr": "Лесник",
+      "lessonId": 26,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 46,
+      "eo": "Arbaro",
+      "fr": "Лес",
+      "lessonId": 24,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 47,
+      "eo": "Arbo",
+      "fr": "Дерево",
+      "lessonId": 24,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 48,
+      "eo": "Arbusto",
+      "fr": "Куст",
+      "lessonId": 24,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 49,
+      "eo": "Aresti",
+      "fr": "Арестовывать (полиция)",
+      "lessonId": 47,
+      "category": "Глагол"
+    },
+    {
+      "id": 50,
+      "eo": "Arestito",
+      "fr": "Узник / Пленник",
+      "lessonId": 47,
+      "category": "Существительное (причастие)"
+    },
+    {
+      "id": 51,
+      "eo": "Aresto",
+      "fr": "Арест",
+      "lessonId": 83,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 52,
+      "eo": "Arĝenta",
+      "fr": "Серебряный",
+      "lessonId": 5,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 53,
+      "eo": "Armilportanto",
+      "fr": "Вооружённый человек / Носитель оружия",
+      "lessonId": 82,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 54,
+      "eo": "Artaĵo",
+      "fr": "Произведение искусства",
+      "lessonId": 67,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 55,
+      "eo": "Arto",
+      "fr": "Искусство",
+      "lessonId": 67,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 56,
+      "eo": "Aspektas",
+      "fr": "Казаться",
+      "lessonId": 8,
+      "category": "Глагол"
+    },
+    {
+      "id": 57,
+      "eo": "Atakanto",
+      "fr": "Нападающий / Агрессор",
+      "lessonId": 83,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 58,
+      "eo": "Ataki",
+      "fr": "Нападать / Атаковать",
+      "lessonId": 83,
+      "category": "Глагол"
+    },
+    {
+      "id": 59,
+      "eo": "Atako",
+      "fr": "Нападение / Атака",
+      "lessonId": 83,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 60,
+      "eo": "Atendi",
+      "fr": "Ждать",
+      "lessonId": 31,
+      "category": "Глагол"
+    },
+    {
+      "id": 61,
+      "eo": "Atente",
+      "fr": "Внимательно",
+      "lessonId": 10,
+      "category": "Наречие"
+    },
+    {
+      "id": 62,
+      "eo": "Atestanto",
+      "fr": "Свидетель",
+      "lessonId": 76,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 63,
+      "eo": "Atesti",
+      "fr": "Свидетельствовать / Давать показания",
+      "lessonId": 76,
+      "category": "Глагол"
+    },
+    {
+      "id": 64,
+      "eo": "Atesto",
+      "fr": "Показание / Свидетельство",
+      "lessonId": 85,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 65,
+      "eo": "Atingebla",
+      "fr": "Доступный",
+      "lessonId": 57,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 66,
+      "eo": "Atingi",
+      "fr": "Достигать",
+      "lessonId": 57,
+      "category": "Глагол"
+    },
+    {
+      "id": 67,
+      "eo": "Aŭdas",
+      "fr": "Слышать",
+      "lessonId": 13,
+      "category": "Глагол"
+    },
+    {
+      "id": 68,
+      "eo": "Aŭdata",
+      "fr": "Услышанный (слышимый)",
+      "lessonId": 45,
+      "category": "Прилагательное (страд. прич.)"
+    },
+    {
+      "id": 69,
+      "eo": "Aŭdinda",
+      "fr": "Достойный того, чтобы быть услышанным",
+      "lessonId": 57,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 70,
+      "eo": "Aŭgusto",
+      "fr": "Август",
+      "lessonId": 43,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 71,
+      "eo": "Aŭskultos",
+      "fr": "Слушать",
+      "lessonId": 13,
+      "category": "Глагол"
+    },
+    {
+      "id": 72,
+      "eo": "Aŭto",
+      "fr": "Автомобиль / Машина",
+      "lessonId": 18,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 73,
+      "eo": "Aŭtuno",
+      "fr": "Осень",
+      "lessonId": 43,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 74,
+      "eo": "Aventuro",
+      "fr": "Приключение",
+      "lessonId": 90,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 75,
+      "eo": "Averto",
+      "fr": "Предупреждение",
+      "lessonId": 66,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 76,
+      "eo": "Avido",
+      "fr": "Жадность / Корысть",
+      "lessonId": 73,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 77,
+      "eo": "Avo",
+      "fr": "Дедушка",
+      "lessonId": 73,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 78,
+      "eo": "Bagatelo",
+      "fr": "Пустяк / Мелочь",
+      "lessonId": 90,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 79,
+      "eo": "Baldaŭ",
+      "fr": "Скоро",
+      "lessonId": 12,
+      "category": "Наречие"
+    },
+    {
+      "id": 80,
+      "eo": "Balistiko",
+      "fr": "Баллистика",
+      "lessonId": 78,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 81,
+      "eo": "Bankkonto",
+      "fr": "Банковский счёт",
+      "lessonId": 80,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 82,
+      "eo": "Banko",
+      "fr": "Банк",
+      "lessonId": 68,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 83,
+      "eo": "Barbo",
+      "fr": "Борода",
+      "lessonId": 26,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 84,
+      "eo": "Bari",
+      "fr": "Преградить / Запереть",
+      "lessonId": 45,
+      "category": "Глагол"
+    },
+    {
+      "id": 85,
+      "eo": "Barita",
+      "fr": "Перегороженный / Запертый",
+      "lessonId": 45,
+      "category": "Прилагательное (страд. прич.)"
+    },
+    {
+      "id": 86,
+      "eo": "Batado",
+      "fr": "Биение / Побои",
+      "lessonId": 53,
+      "category": "Существительное (-AD-)"
+    },
+    {
+      "id": 87,
+      "eo": "Batali",
+      "fr": "Сражаться / Биться",
+      "lessonId": 47,
+      "category": "Глагол"
+    },
+    {
+      "id": 88,
+      "eo": "Batalo",
+      "fr": "Битва / Сражение",
+      "lessonId": 47,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 89,
+      "eo": "Bati",
+      "fr": "Бить",
+      "lessonId": 53,
+      "category": "Глагол"
+    },
+    {
+      "id": 90,
+      "eo": "Bela",
+      "fr": "Красивый",
+      "lessonId": 2,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 91,
+      "eo": "Besto",
+      "fr": "Животное / Зверь",
+      "lessonId": 33,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 92,
+      "eo": "Bezoni",
+      "fr": "Нуждаться в",
+      "lessonId": 29,
+      "category": "Глагол"
+    },
+    {
+      "id": 93,
+      "eo": "Biblioteko",
+      "fr": "Библиотека",
+      "lessonId": 38,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 94,
+      "eo": "Bildo",
+      "fr": "Изображение / Картина",
+      "lessonId": 36,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 95,
+      "eo": "Bistroestro",
+      "fr": "Хозяин бистро",
+      "lessonId": 82,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 96,
+      "eo": "Bistroo",
+      "fr": "Бистро / Кафе-ресторан",
+      "lessonId": 81,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 97,
+      "eo": "Blokita",
+      "fr": "Заблокированный",
+      "lessonId": 48,
+      "category": "Прилагательное (страд. прич.)"
+    },
+    {
+      "id": 98,
+      "eo": "Blonda(j)(n)",
+      "fr": "Светловолосый / Блондин",
+      "lessonId": 9,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 99,
+      "eo": "Blovi",
+      "fr": "Дуть",
+      "lessonId": 66,
+      "category": "Глагол"
+    },
+    {
+      "id": 100,
+      "eo": "Blua",
+      "fr": "Синий / Голубой",
+      "lessonId": 50,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 101,
+      "eo": "Bluiĝi",
+      "fr": "Синеть",
+      "lessonId": 50,
+      "category": "Глагол"
+    },
+    {
+      "id": 102,
+      "eo": "Boatejo",
+      "fr": "Лодочный сарай / Эллинг",
+      "lessonId": 62,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 103,
+      "eo": "Boato(n)",
+      "fr": "Судно / Лодка",
+      "lessonId": 12,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 104,
+      "eo": "Bofrato",
+      "fr": "Шурин / Деверь / Зять",
+      "lessonId": 55,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 105,
+      "eo": "Boligi",
+      "fr": "Кипятить",
+      "lessonId": 51,
+      "category": "Глагол"
+    },
+    {
+      "id": 106,
+      "eo": "Bona(j)",
+      "fr": "Хороший",
+      "lessonId": 6,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 107,
+      "eo": "Bonegan",
+      "fr": "Добрый (приветствие)",
+      "lessonId": 8,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 108,
+      "eo": "Bonege",
+      "fr": "Превосходный / Отличный",
+      "lessonId": 20,
+      "category": "Наречие"
+    },
+    {
+      "id": 109,
+      "eo": "Bonŝanco",
+      "fr": "Удачи",
+      "lessonId": 31,
+      "category": "Выражение"
+    },
+    {
+      "id": 110,
+      "eo": "Bopatrino",
+      "fr": "Тёща / Свекровь",
+      "lessonId": 55,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 111,
+      "eo": "Bopatro",
+      "fr": "Тесть / Свёкор",
+      "lessonId": 55,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 112,
+      "eo": "Bordo",
+      "fr": "Берег / Побережье",
+      "lessonId": 65,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 113,
+      "eo": "Boto",
+      "fr": "Сапог",
+      "lessonId": 68,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 114,
+      "eo": "Botono(j)",
+      "fr": "Пуговица / Кнопка",
+      "lessonId": 5,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 115,
+      "eo": "Brakhorloĝo",
+      "fr": "Наручные часы",
+      "lessonId": 41,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 116,
+      "eo": "Brako",
+      "fr": "Рука (от плеча до кисти)",
+      "lessonId": 75,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 117,
+      "eo": "Brakumi",
+      "fr": "Обнимать",
+      "lessonId": 67,
+      "category": "Глагол"
+    },
+    {
+      "id": 118,
+      "eo": "Bretaro",
+      "fr": "Полка",
+      "lessonId": 39,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 119,
+      "eo": "Brilanta",
+      "fr": "Блестящий(-ая)",
+      "lessonId": 72,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 120,
+      "eo": "Brili",
+      "fr": "Светиться / Сиять",
+      "lessonId": 64,
+      "category": "Глагол"
+    },
+    {
+      "id": 121,
+      "eo": "Brueto",
+      "fr": "Лёгкий шум / Тихий звук",
+      "lessonId": 23,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 122,
+      "eo": "Bruli",
+      "fr": "Гореть (неперех.)",
+      "lessonId": 46,
+      "category": "Глагол"
+    },
+    {
+      "id": 123,
+      "eo": "Bruligi",
+      "fr": "Жечь / Сжигать (перех.)",
+      "lessonId": 46,
+      "category": "Глагол"
+    },
+    {
+      "id": 124,
+      "eo": "Bruo(n)",
+      "fr": "Шум",
+      "lessonId": 13,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 125,
+      "eo": "Buŝo",
+      "fr": "Рот",
+      "lessonId": 44,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 126,
+      "eo": "Celi",
+      "fr": "Целиться / Иметь целью",
+      "lessonId": 78,
+      "category": "Глагол"
+    },
+    {
+      "id": 127,
+      "eo": "Cento",
+      "fr": "Сотня",
+      "lessonId": 65,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 128,
+      "eo": "Ceremonio",
+      "fr": "Церемония",
+      "lessonId": 86,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 129,
+      "eo": "Certaj",
+      "fr": "Уверенные / Надёжные",
+      "lessonId": 4,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 130,
+      "eo": "Cifero",
+      "fr": "Цифра",
+      "lessonId": 66,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 131,
+      "eo": "Ciferplato",
+      "fr": "Циферблат",
+      "lessonId": 41,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 132,
+      "eo": "Cirklo",
+      "fr": "Круг",
+      "lessonId": 71,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 133,
+      "eo": "Ĉambraro",
+      "fr": "Квартира / Номер люкс",
+      "lessonId": 60,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 134,
+      "eo": "Ĉambro",
+      "fr": "Комната / Помещение",
+      "lessonId": 20,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 135,
+      "eo": "Ĉapitro",
+      "fr": "Глава",
+      "lessonId": 90,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 136,
+      "eo": "Ĉar",
+      "fr": "Потому что / Так как",
+      "lessonId": 27,
+      "category": "Союз"
+    },
+    {
+      "id": 137,
+      "eo": "Ĉasado",
+      "fr": "Охота",
+      "lessonId": 53,
+      "category": "Существительное (-AD-)"
+    },
+    {
+      "id": 138,
+      "eo": "Ĉasi",
+      "fr": "Охотиться",
+      "lessonId": 53,
+      "category": "Глагол"
+    },
+    {
+      "id": 139,
+      "eo": "Ĉefurbo",
+      "fr": "Столица / Мегаполис",
+      "lessonId": 82,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 140,
+      "eo": "Ĉesi (i)",
+      "fr": "Прекращаться / Переставать",
+      "lessonId": 37,
+      "category": "Глагол"
+    },
+    {
+      "id": 141,
+      "eo": "Ĉia",
+      "fr": "Всевозможные / Всякие",
+      "lessonId": 36,
+      "category": "Прилагательное (коррелятив)"
+    },
+    {
+      "id": 142,
+      "eo": "Ĉial",
+      "fr": "По всем причинам",
+      "lessonId": 27,
+      "category": "Наречие"
+    },
+    {
+      "id": 143,
+      "eo": "Ĉiam",
+      "fr": "Всегда",
+      "lessonId": 25,
+      "category": "Наречие"
+    },
+    {
+      "id": 144,
+      "eo": "Ĉie",
+      "fr": "Повсюду / Везде",
+      "lessonId": 13,
+      "category": "Наречие"
+    },
+    {
+      "id": 145,
+      "eo": "Ĉiel",
+      "fr": "Всеми способами / Всячески",
+      "lessonId": 26,
+      "category": "Наречие"
+    },
+    {
+      "id": 146,
+      "eo": "Ĉien",
+      "fr": "Повсюду (направление)",
+      "lessonId": 62,
+      "category": "Коррелятив"
+    },
+    {
+      "id": 147,
+      "eo": "Ĉies",
+      "fr": "Всем",
+      "lessonId": 30,
+      "category": "Наречие"
+    },
+    {
+      "id": 148,
+      "eo": "Ĉiom",
+      "fr": "Всё (количество)",
+      "lessonId": 29,
+      "category": "Наречие"
+    },
+    {
+      "id": 149,
+      "eo": "Ĉion",
+      "fr": "Всё (объект)",
+      "lessonId": 10,
+      "category": "Местоимение"
+    },
+    {
+      "id": 150,
+      "eo": "Ĉirkaŭ",
+      "fr": "Вокруг / Около",
+      "lessonId": 65,
+      "category": "Предлог"
+    },
+    {
+      "id": 151,
+      "eo": "Ĉirkaŭi",
+      "fr": "Окружать",
+      "lessonId": 82,
+      "category": "Глагол"
+    },
+    {
+      "id": 152,
+      "eo": "Ĉiu",
+      "fr": "Каждый",
+      "lessonId": 15,
+      "category": "Местоимение/прил."
+    },
+    {
+      "id": 153,
+      "eo": "Ĉiufoje",
+      "fr": "Каждый раз",
+      "lessonId": 80,
+      "category": "Наречие"
+    },
+    {
+      "id": 154,
+      "eo": "Ĉu",
+      "fr": "Разве / Ли",
+      "lessonId": 1,
+      "category": "Вопросительное слово"
+    },
+    {
+      "id": 155,
+      "eo": "Ĉu ne?",
+      "fr": "Не так ли?",
+      "lessonId": 81,
+      "category": "Выражение"
+    },
+    {
+      "id": 156,
+      "eo": "Danĝera",
+      "fr": "Опасный",
+      "lessonId": 19,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 157,
+      "eo": "Danĝerinda",
+      "fr": "Опасный / Рискованный",
+      "lessonId": 23,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 158,
+      "eo": "Danĝero",
+      "fr": "Опасность",
+      "lessonId": 12,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 159,
+      "eo": "Dankema",
+      "fr": "Благодарный(-ая)",
+      "lessonId": 87,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 160,
+      "eo": "Dato",
+      "fr": "Дата",
+      "lessonId": 43,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 161,
+      "eo": "Daŭri",
+      "fr": "Длиться / Продолжаться",
+      "lessonId": 65,
+      "category": "Глагол"
+    },
+    {
+      "id": 162,
+      "eo": "Daŭrigi",
+      "fr": "Продолжать",
+      "lessonId": 24,
+      "category": "Глагол"
+    },
+    {
+      "id": 163,
+      "eo": "De",
+      "fr": "От / Из / О",
+      "lessonId": 3,
+      "category": "Предлог"
+    },
+    {
+      "id": 164,
+      "eo": "Decembro",
+      "fr": "Декабрь",
+      "lessonId": 43,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 165,
+      "eo": "Decidi",
+      "fr": "Решать / Принимать решение",
+      "lessonId": 87,
+      "category": "Глагол"
+    },
+    {
+      "id": 166,
+      "eo": "Deĉifri",
+      "fr": "Расшифровывать",
+      "lessonId": 88,
+      "category": "Глагол"
+    },
+    {
+      "id": 167,
+      "eo": "Defekto",
+      "fr": "Изъян / Дефект",
+      "lessonId": 72,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 168,
+      "eo": "Defio",
+      "fr": "Вызов",
+      "lessonId": 66,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 169,
+      "eo": "Dek",
+      "fr": "Десять",
+      "lessonId": 10,
+      "category": "Числительное"
+    },
+    {
+      "id": 170,
+      "eo": "Dek du",
+      "fr": "Двенадцать",
+      "lessonId": 12,
+      "category": "Числительное"
+    },
+    {
+      "id": 171,
+      "eo": "Dek kvar",
+      "fr": "Четырнадцать",
+      "lessonId": 14,
+      "category": "Числительное"
+    },
+    {
+      "id": 172,
+      "eo": "Dek kvin",
+      "fr": "Пятнадцать",
+      "lessonId": 15,
+      "category": "Числительное"
+    },
+    {
+      "id": 173,
+      "eo": "Dek naŭ",
+      "fr": "Девятнадцать",
+      "lessonId": 19,
+      "category": "Числительное"
+    },
+    {
+      "id": 174,
+      "eo": "Dek ok",
+      "fr": "Восемнадцать",
+      "lessonId": 18,
+      "category": "Числительное"
+    },
+    {
+      "id": 175,
+      "eo": "Dek sep",
+      "fr": "Семнадцать",
+      "lessonId": 17,
+      "category": "Числительное"
+    },
+    {
+      "id": 176,
+      "eo": "Dek ses",
+      "fr": "Шестнадцать",
+      "lessonId": 16,
+      "category": "Числительное"
+    },
+    {
+      "id": 177,
+      "eo": "Dekstren",
+      "fr": "Направо",
+      "lessonId": 62,
+      "category": "Наречие"
+    },
+    {
+      "id": 178,
+      "eo": "Dek tri",
+      "fr": "Тринадцать",
+      "lessonId": 13,
+      "category": "Числительное"
+    },
+    {
+      "id": 179,
+      "eo": "Dek unu",
+      "fr": "Одиннадцать",
+      "lessonId": 11,
+      "category": "Числительное"
+    },
+    {
+      "id": 180,
+      "eo": "Demandi",
+      "fr": "Спрашивать / Просить",
+      "lessonId": 27,
+      "category": "Глагол"
+    },
+    {
+      "id": 181,
+      "eo": "Denove",
+      "fr": "Снова / Опять",
+      "lessonId": 14,
+      "category": "Наречие"
+    },
+    {
+      "id": 182,
+      "eo": "Densa",
+      "fr": "Густой / Плотный",
+      "lessonId": 24,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 183,
+      "eo": "Dentrado",
+      "fr": "Шестерня / Механизм",
+      "lessonId": 41,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 184,
+      "eo": "Des",
+      "fr": "Тем (в конструкции ju... des...)",
+      "lessonId": 69,
+      "category": "Наречие"
+    },
+    {
+      "id": 185,
+      "eo": "Desegni",
+      "fr": "Рисовать",
+      "lessonId": 88,
+      "category": "Глагол"
+    },
+    {
+      "id": 186,
+      "eo": "Detalo",
+      "fr": "Деталь",
+      "lessonId": 40,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 187,
+      "eo": "Detrui",
+      "fr": "Разрушать / Уничтожать",
+      "lessonId": 45,
+      "category": "Глагол"
+    },
+    {
+      "id": 188,
+      "eo": "Detruita",
+      "fr": "Разрушенный",
+      "lessonId": 45,
+      "category": "Прилагательное (страд. прич.)"
+    },
+    {
+      "id": 189,
+      "eo": "Devas",
+      "fr": "Быть должным / Долг",
+      "lessonId": 13,
+      "category": "Глагол"
+    },
+    {
+      "id": 190,
+      "eo": "Digno",
+      "fr": "Достоинство",
+      "lessonId": 85,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 191,
+      "eo": "Dimanĉo",
+      "fr": "Воскресенье",
+      "lessonId": 43,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 192,
+      "eo": "Dio",
+      "fr": "Бог",
+      "lessonId": 31,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 193,
+      "eo": "Direkto",
+      "fr": "Направление",
+      "lessonId": 54,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 194,
+      "eo": "Direktoro",
+      "fr": "Директор",
+      "lessonId": 67,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 195,
+      "eo": "Diri",
+      "fr": "Сказать / Говорить",
+      "lessonId": 31,
+      "category": "Глагол"
+    },
+    {
+      "id": 196,
+      "eo": "Disbati",
+      "fr": "Разогнать / Рассеять (силой)",
+      "lessonId": 54,
+      "category": "Глагол"
+    },
+    {
+      "id": 197,
+      "eo": "Disdoni",
+      "fr": "Раздавать / Распределять",
+      "lessonId": 54,
+      "category": "Глагол"
+    },
+    {
+      "id": 198,
+      "eo": "Disiĝi",
+      "fr": "Разойтись / Рассеяться",
+      "lessonId": 54,
+      "category": "Глагол"
+    },
+    {
+      "id": 199,
+      "eo": "Disiri",
+      "fr": "Разойтись (в разные стороны)",
+      "lessonId": 54,
+      "category": "Глагол"
+    },
+    {
+      "id": 200,
+      "eo": "Disĵeti",
+      "fr": "Разбросать / Рассыпать",
+      "lessonId": 54,
+      "category": "Глагол"
+    },
+    {
+      "id": 201,
+      "eo": "Diskonigi",
+      "fr": "Разгласить",
+      "lessonId": 54,
+      "category": "Глагол"
+    },
+    {
+      "id": 202,
+      "eo": "Diskreta",
+      "fr": "Сдержанный / Осмотрительный",
+      "lessonId": 26,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 203,
+      "eo": "Disrompi",
+      "fr": "Разбить вдребезги",
+      "lessonId": 54,
+      "category": "Глагол"
+    },
+    {
+      "id": 204,
+      "eo": "Disŝiri",
+      "fr": "Разрывать (на куски)",
+      "lessonId": 54,
+      "category": "Глагол"
+    },
+    {
+      "id": 205,
+      "eo": "Distanco",
+      "fr": "Расстояние",
+      "lessonId": 23,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 206,
+      "eo": "Disvastigi",
+      "fr": "Распространять",
+      "lessonId": 54,
+      "category": "Глагол"
+    },
+    {
+      "id": 207,
+      "eo": "Do",
+      "fr": "Итак / Значит",
+      "lessonId": 18,
+      "category": "Союз"
+    },
+    {
+      "id": 208,
+      "eo": "Doktoro",
+      "fr": "Доктор / Врач",
+      "lessonId": 79,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 209,
+      "eo": "Dokumentaro",
+      "fr": "Документация",
+      "lessonId": 17,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 210,
+      "eo": "Doloro",
+      "fr": "Боль",
+      "lessonId": 50,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 211,
+      "eo": "Domaĉo",
+      "fr": "Лачуга / Развалюха",
+      "lessonId": 67,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 212,
+      "eo": "Domaro",
+      "fr": "Поместье / Область",
+      "lessonId": 17,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 213,
+      "eo": "Domego",
+      "fr": "Особняк / Усадьба",
+      "lessonId": 19,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 214,
+      "eo": "Domo",
+      "fr": "Дом",
+      "lessonId": 16,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 215,
+      "eo": "Doni",
+      "fr": "Давать",
+      "lessonId": 31,
+      "category": "Глагол"
+    },
+    {
+      "id": 216,
+      "eo": "Dormi",
+      "fr": "Спать",
+      "lessonId": 25,
+      "category": "Глагол"
+    },
+    {
+      "id": 217,
+      "eo": "Dormis",
+      "fr": "Спать (прош. вр.)",
+      "lessonId": 11,
+      "category": "Глагол"
+    },
+    {
+      "id": 218,
+      "eo": "Dosiero",
+      "fr": "Досье / Дело",
+      "lessonId": 80,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 219,
+      "eo": "Dozo",
+      "fr": "Доза",
+      "lessonId": 79,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 220,
+      "eo": "Droni",
+      "fr": "Утонуть",
+      "lessonId": 75,
+      "category": "Глагол"
+    },
+    {
+      "id": 221,
+      "eo": "Du",
+      "fr": "Два",
+      "lessonId": 2,
+      "category": "Числительное"
+    },
+    {
+      "id": 222,
+      "eo": "Dudek",
+      "fr": "Двадцать",
+      "lessonId": 20,
+      "category": "Числительное"
+    },
+    {
+      "id": 223,
+      "eo": "Dudek du",
+      "fr": "Двадцать два",
+      "lessonId": 22,
+      "category": "Числительное"
+    },
+    {
+      "id": 224,
+      "eo": "Dudek tri",
+      "fr": "Двадцать три",
+      "lessonId": 23,
+      "category": "Числительное"
+    },
+    {
+      "id": 225,
+      "eo": "Dudek unu",
+      "fr": "Двадцать один",
+      "lessonId": 21,
+      "category": "Числительное"
+    },
+    {
+      "id": 226,
+      "eo": "Dum",
+      "fr": "В течение / Во время",
+      "lessonId": 41,
+      "category": "Предлог"
+    },
+    {
+      "id": 227,
+      "eo": "Dungi",
+      "fr": "Нанимать / Брать на работу",
+      "lessonId": 80,
+      "category": "Глагол"
+    },
+    {
+      "id": 228,
+      "eo": "Duobla",
+      "fr": "Двойной",
+      "lessonId": 78,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 229,
+      "eo": "Duono",
+      "fr": "Половина / Полу-",
+      "lessonId": 41,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 230,
+      "eo": "Duope",
+      "fr": "Вдвоём / По двое",
+      "lessonId": 78,
+      "category": "Наречие"
+    },
+    {
+      "id": 231,
+      "eo": "Ebla",
+      "fr": "Возможный",
+      "lessonId": 57,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 232,
+      "eo": "Eble",
+      "fr": "Может быть / Возможно",
+      "lessonId": 11,
+      "category": "Наречие"
+    },
+    {
+      "id": 233,
+      "eo": "Eĉ",
+      "fr": "Даже",
+      "lessonId": 68,
+      "category": "Наречие"
+    },
+    {
+      "id": 234,
+      "eo": "Efektive",
+      "fr": "В самом деле / Действительно",
+      "lessonId": 81,
+      "category": "Наречие"
+    },
+    {
+      "id": 235,
+      "eo": "Egoismo",
+      "fr": "Эгоизм",
+      "lessonId": 85,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 236,
+      "eo": "Ekaŭdi",
+      "fr": "Услышать (внезапно)",
+      "lessonId": 52,
+      "category": "Глагол"
+    },
+    {
+      "id": 237,
+      "eo": "Ekbrili",
+      "fr": "Засверкать / Вспыхнуть",
+      "lessonId": 52,
+      "category": "Глагол"
+    },
+    {
+      "id": 238,
+      "eo": "Ekde",
+      "fr": "С / Начиная с",
+      "lessonId": 65,
+      "category": "Предлог"
+    },
+    {
+      "id": 239,
+      "eo": "Ekdormi",
+      "fr": "Заснуть",
+      "lessonId": 52,
+      "category": "Глагол"
+    },
+    {
+      "id": 240,
+      "eo": "Eki",
+      "fr": "Начинать",
+      "lessonId": 52,
+      "category": "Глагол"
+    },
+    {
+      "id": 241,
+      "eo": "Ekiri",
+      "fr": "Отправляться / Уезжать",
+      "lessonId": 52,
+      "category": "Глагол"
+    },
+    {
+      "id": 242,
+      "eo": "Ekkrii",
+      "fr": "Воскликнуть",
+      "lessonId": 52,
+      "category": "Глагол"
+    },
+    {
+      "id": 243,
+      "eo": "Eksamiko",
+      "fr": "Бывший друг / Экс-друг",
+      "lessonId": 73,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 244,
+      "eo": "Ekscito",
+      "fr": "Волнение / Возбуждение",
+      "lessonId": 66,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 245,
+      "eo": "Eksdirektoro",
+      "fr": "Бывший директор / Экс-директор",
+      "lessonId": 73,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 246,
+      "eo": "Eksperto",
+      "fr": "Эксперт",
+      "lessonId": 78,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 247,
+      "eo": "Ekspozicio",
+      "fr": "Выставка / Экспозиция",
+      "lessonId": 86,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 248,
+      "eo": "Ekstari",
+      "fr": "Вскочить / Встать (резко)",
+      "lessonId": 52,
+      "category": "Глагол"
+    },
+    {
+      "id": 249,
+      "eo": "Ekster",
+      "fr": "Снаружи",
+      "lessonId": 18,
+      "category": "Предлог"
+    },
+    {
+      "id": 250,
+      "eo": "Ekvidi",
+      "fr": "Заметить / Увидеть",
+      "lessonId": 52,
+      "category": "Глагол"
+    },
+    {
+      "id": 251,
+      "eo": "Ekzamenas",
+      "fr": "Осматривать / Исследовать",
+      "lessonId": 6,
+      "category": "Глагол"
+    },
+    {
+      "id": 252,
+      "eo": "El",
+      "fr": "Из (наружу)",
+      "lessonId": 18,
+      "category": "Предлог"
+    },
+    {
+      "id": 253,
+      "eo": "Elekti",
+      "fr": "Выбирать",
+      "lessonId": 47,
+      "category": "Глагол"
+    },
+    {
+      "id": 254,
+      "eo": "Elektito",
+      "fr": "Избранный",
+      "lessonId": 47,
+      "category": "Существительное (причастие)"
+    },
+    {
+      "id": 255,
+      "eo": "Elekto",
+      "fr": "Выбор",
+      "lessonId": 32,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 256,
+      "eo": "Elektronika",
+      "fr": "Электронный(-ая)",
+      "lessonId": 86,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 257,
+      "eo": "Eliras",
+      "fr": "Выходить",
+      "lessonId": 18,
+      "category": "Глагол"
+    },
+    {
+      "id": 258,
+      "eo": "Elirejo",
+      "fr": "Выход",
+      "lessonId": 69,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 259,
+      "eo": "Elkore",
+      "fr": "От всего сердца / Сердечно",
+      "lessonId": 87,
+      "category": "Наречие"
+    },
+    {
+      "id": 260,
+      "eo": "Elsendi",
+      "fr": "Передавать в эфир / Излучать",
+      "lessonId": 71,
+      "category": "Глагол"
+    },
+    {
+      "id": 261,
+      "eo": "Enhavo",
+      "fr": "Содержимое",
+      "lessonId": 15,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 262,
+      "eo": "Enigmo",
+      "fr": "Загадка",
+      "lessonId": 40,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 263,
+      "eo": "Eniri",
+      "fr": "Войти",
+      "lessonId": 34,
+      "category": "Глагол"
+    },
+    {
+      "id": 264,
+      "eo": "Eniris",
+      "fr": "Войти (прош. вр.)",
+      "lessonId": 11,
+      "category": "Глагол"
+    },
+    {
+      "id": 265,
+      "eo": "Enmeti",
+      "fr": "Вставлять",
+      "lessonId": 34,
+      "category": "Глагол"
+    },
+    {
+      "id": 266,
+      "eo": "Entute",
+      "fr": "Всего / В общей сложности",
+      "lessonId": 78,
+      "category": "Наречие"
+    },
+    {
+      "id": 267,
+      "eo": "Eraro",
+      "fr": "Ошибка",
+      "lessonId": 89,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 268,
+      "eo": "Ereto",
+      "fr": "Частица / Крупица",
+      "lessonId": 60,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 269,
+      "eo": "Ero",
+      "fr": "Элемент / Фрагмент",
+      "lessonId": 60,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 270,
+      "eo": "Escepto",
+      "fr": "Исключение",
+      "lessonId": 85,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 271,
+      "eo": "Eskapo",
+      "fr": "Побег",
+      "lessonId": 23,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 272,
+      "eo": "Esperantisto",
+      "fr": "Эсперантист",
+      "lessonId": 89,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 273,
+      "eo": "Esperanto",
+      "fr": "Эсперанто",
+      "lessonId": 89,
+      "category": "Имя собственное"
+    },
+    {
+      "id": 274,
+      "eo": "Esplori",
+      "fr": "Исследовать / Изучать / Анализировать",
+      "lessonId": 76,
+      "category": "Глагол"
+    },
+    {
+      "id": 275,
+      "eo": "Estas",
+      "fr": "Быть (наст. вр.)",
+      "lessonId": 1,
+      "category": "Глагол"
+    },
+    {
+      "id": 276,
+      "eo": "Estingi",
+      "fr": "Гасить / Тушить",
+      "lessonId": 48,
+      "category": "Глагол"
+    },
+    {
+      "id": 277,
+      "eo": "Estonteco",
+      "fr": "Будущее",
+      "lessonId": 44,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 278,
+      "eo": "Estro",
+      "fr": "Начальник / Глава",
+      "lessonId": 47,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 279,
+      "eo": "Estu",
+      "fr": "Будь / Будьте",
+      "lessonId": 31,
+      "category": "Глагол (повелительное накл.)"
+    },
+    {
+      "id": 280,
+      "eo": "Etaĝo",
+      "fr": "Этаж",
+      "lessonId": 19,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 281,
+      "eo": "Eterna",
+      "fr": "Вечный",
+      "lessonId": 37,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 282,
+      "eo": "Eŭropo",
+      "fr": "Европа",
+      "lessonId": 22,
+      "category": "Имя собственное"
+    },
+    {
+      "id": 283,
+      "eo": "Facile",
+      "fr": "Легко",
+      "lessonId": 26,
+      "category": "Наречие"
+    },
+    {
+      "id": 284,
+      "eo": "Facileco",
+      "fr": "Лёгкость",
+      "lessonId": 89,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 285,
+      "eo": "Fadeno",
+      "fr": "Нить",
+      "lessonId": 40,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 286,
+      "eo": "Fajrero",
+      "fr": "Искра",
+      "lessonId": 60,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 287,
+      "eo": "Fakte",
+      "fr": "На самом деле / Фактически",
+      "lessonId": 81,
+      "category": "Наречие"
+    },
+    {
+      "id": 288,
+      "eo": "Falado",
+      "fr": "Падение",
+      "lessonId": 53,
+      "category": "Существительное (-AD-)"
+    },
+    {
+      "id": 289,
+      "eo": "Fali",
+      "fr": "Падать",
+      "lessonId": 53,
+      "category": "Глагол"
+    },
+    {
+      "id": 290,
+      "eo": "Falsa",
+      "fr": "Поддельный / Фальшивый",
+      "lessonId": 72,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 291,
+      "eo": "Falsado",
+      "fr": "Подделка / Фальсификация",
+      "lessonId": 76,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 292,
+      "eo": "Familio",
+      "fr": "Семья",
+      "lessonId": 17,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 293,
+      "eo": "Fantomo",
+      "fr": "Призрак",
+      "lessonId": 46,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 294,
+      "eo": "Fari",
+      "fr": "Делать",
+      "lessonId": 45,
+      "category": "Глагол"
+    },
+    {
+      "id": 295,
+      "eo": "Faris",
+      "fr": "Делать (прош. вр.)",
+      "lessonId": 11,
+      "category": "Глагол"
+    },
+    {
+      "id": 296,
+      "eo": "Farita",
+      "fr": "Сделанный",
+      "lessonId": 45,
+      "category": "Прилагательное (страд. прич.)"
+    },
+    {
+      "id": 297,
+      "eo": "Februaro",
+      "fr": "Февраль",
+      "lessonId": 43,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 298,
+      "eo": "Feliĉe",
+      "fr": "К счастью",
+      "lessonId": 75,
+      "category": "Наречие"
+    },
+    {
+      "id": 299,
+      "eo": "Feliĉo",
+      "fr": "Счастье",
+      "lessonId": 86,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 300,
+      "eo": "Fenestreto",
+      "fr": "Слуховое окно / Люкарна",
+      "lessonId": 23,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 301,
+      "eo": "Fenestro",
+      "fr": "Окно",
+      "lessonId": 4,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 302,
+      "eo": "Feraĵo",
+      "fr": "Железное изделие",
+      "lessonId": 58,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 303,
+      "eo": "Ferdeko",
+      "fr": "Палуба (корабля)",
+      "lessonId": 13,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 304,
+      "eo": "Feriado",
+      "fr": "Отпуск / Каникулы",
+      "lessonId": 90,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 305,
+      "eo": "Fermado",
+      "fr": "Закрытие / Запор",
+      "lessonId": 53,
+      "category": "Существительное (-AD-)"
+    },
+    {
+      "id": 306,
+      "eo": "Fermi",
+      "fr": "Закрывать",
+      "lessonId": 45,
+      "category": "Глагол"
+    },
+    {
+      "id": 307,
+      "eo": "Fermita",
+      "fr": "Закрытый",
+      "lessonId": 13,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 308,
+      "eo": "Fero",
+      "fr": "Железо (металл)",
+      "lessonId": 66,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 309,
+      "eo": "Festi",
+      "fr": "Праздновать / Отмечать",
+      "lessonId": 81,
+      "category": "Глагол"
+    },
+    {
+      "id": 310,
+      "eo": "Fiabo (sinistra)",
+      "fr": "Зловещий лай",
+      "lessonId": 59,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 311,
+      "eo": "Fiafero",
+      "fr": "Тёмное / Сомнительное дело",
+      "lessonId": 59,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 312,
+      "eo": "Fiaski",
+      "fr": "Провалиться / Потерпеть неудачу",
+      "lessonId": 83,
+      "category": "Глагол"
+    },
+    {
+      "id": 313,
+      "eo": "Fidi",
+      "fr": "Доверять",
+      "lessonId": 26,
+      "category": "Глагол"
+    },
+    {
+      "id": 314,
+      "eo": "Fiere",
+      "fr": "Гордо",
+      "lessonId": 18,
+      "category": "Наречие"
+    },
+    {
+      "id": 315,
+      "eo": "Fierulo",
+      "fr": "Гордец",
+      "lessonId": 82,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 316,
+      "eo": "Fihomo",
+      "fr": "Негодяй / Злодей",
+      "lessonId": 59,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 317,
+      "eo": "Filoko",
+      "fr": "Гнусное место",
+      "lessonId": 59,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 318,
+      "eo": "Financa",
+      "fr": "Финансовый(-ая)",
+      "lessonId": 80,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 319,
+      "eo": "Fine",
+      "fr": "Наконец",
+      "lessonId": 16,
+      "category": "Наречие"
+    },
+    {
+      "id": 320,
+      "eo": "Fingringo",
+      "fr": "Напёрсток",
+      "lessonId": 73,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 321,
+      "eo": "Fini",
+      "fr": "Заканчивать",
+      "lessonId": 44,
+      "category": "Глагол"
+    },
+    {
+      "id": 322,
+      "eo": "Finigi",
+      "fr": "Заканчивать",
+      "lessonId": 34,
+      "category": "Глагол"
+    },
+    {
+      "id": 323,
+      "eo": "Finiĝi",
+      "fr": "Заканчиваться / Подходить к концу",
+      "lessonId": 88,
+      "category": "Глагол"
+    },
+    {
+      "id": 324,
+      "eo": "Fino",
+      "fr": "Конец / Финал",
+      "lessonId": 75,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 325,
+      "eo": "Flakono",
+      "fr": "Флакон / Пузырёк",
+      "lessonId": 79,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 326,
+      "eo": "Flanka",
+      "fr": "Боковой",
+      "lessonId": 18,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 327,
+      "eo": "Flanko",
+      "fr": "Сторона / Фланг",
+      "lessonId": 83,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 328,
+      "eo": "Flava",
+      "fr": "Жёлтый",
+      "lessonId": 30,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 329,
+      "eo": "Floreto",
+      "fr": "Цветочек",
+      "lessonId": 23,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 330,
+      "eo": "Floro",
+      "fr": "Цветок",
+      "lessonId": 23,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 331,
+      "eo": "Flugi",
+      "fr": "Летать (о птице)",
+      "lessonId": 38,
+      "category": "Глагол"
+    },
+    {
+      "id": 332,
+      "eo": "Flui",
+      "fr": "Течь / Тонуть",
+      "lessonId": 45,
+      "category": "Глагол"
+    },
+    {
+      "id": 333,
+      "eo": "Flustri",
+      "fr": "Шептать",
+      "lessonId": 37,
+      "category": "Глагол"
+    },
+    {
+      "id": 334,
+      "eo": "Folioj",
+      "fr": "Листья",
+      "lessonId": 25,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 335,
+      "eo": "Fondi",
+      "fr": "Основывать / Создавать",
+      "lessonId": 87,
+      "category": "Глагол"
+    },
+    {
+      "id": 336,
+      "eo": "Fonduso",
+      "fr": "Фонд (финансовый / культурный)",
+      "lessonId": 87,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 337,
+      "eo": "For",
+      "fr": "Далеко (вдали)",
+      "lessonId": 64,
+      "category": "Наречие"
+    },
+    {
+      "id": 338,
+      "eo": "Forgesi",
+      "fr": "Забывать",
+      "lessonId": 27,
+      "category": "Глагол"
+    },
+    {
+      "id": 339,
+      "eo": "Forgesito",
+      "fr": "Забытый",
+      "lessonId": 47,
+      "category": "Существительное (причастие)"
+    },
+    {
+      "id": 340,
+      "eo": "Forigi",
+      "fr": "Удалять / Устранять / Убирать",
+      "lessonId": 79,
+      "category": "Глагол"
+    },
+    {
+      "id": 341,
+      "eo": "Foriras",
+      "fr": "Уходит",
+      "lessonId": 15,
+      "category": "Глагол"
+    },
+    {
+      "id": 342,
+      "eo": "Foriro",
+      "fr": "Отправление / Уход",
+      "lessonId": 31,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 343,
+      "eo": "Forĵeti",
+      "fr": "Выбросить / Отбросить прочь",
+      "lessonId": 83,
+      "category": "Глагол"
+    },
+    {
+      "id": 344,
+      "eo": "Forkuri",
+      "fr": "Убежать (прочь)",
+      "lessonId": 38,
+      "category": "Глагол"
+    },
+    {
+      "id": 345,
+      "eo": "Forkuris",
+      "fr": "Сбежать (прош. вр.)",
+      "lessonId": 11,
+      "category": "Глагол"
+    },
+    {
+      "id": 346,
+      "eo": "Forlasita",
+      "fr": "Заброшенный / Покинутый",
+      "lessonId": 25,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 347,
+      "eo": "Formo",
+      "fr": "Форма",
+      "lessonId": 34,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 348,
+      "eo": "Forta",
+      "fr": "Сильный / Громкий",
+      "lessonId": 13,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 349,
+      "eo": "Foti",
+      "fr": "Фотографировать",
+      "lessonId": 67,
+      "category": "Глагол"
+    },
+    {
+      "id": 350,
+      "eo": "Foto",
+      "fr": "Фотография",
+      "lessonId": 44,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 351,
+      "eo": "Frapado",
+      "fr": "Стук / Удар",
+      "lessonId": 53,
+      "category": "Существительное (-AD-)"
+    },
+    {
+      "id": 352,
+      "eo": "Frapi",
+      "fr": "Ударять",
+      "lessonId": 45,
+      "category": "Глагол"
+    },
+    {
+      "id": 353,
+      "eo": "Fraŭlino",
+      "fr": "Мадемуазель / Барышня",
+      "lessonId": 72,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 354,
+      "eo": "Fremda",
+      "fr": "Чужой / Иностранный",
+      "lessonId": 61,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 355,
+      "eo": "Freneza",
+      "fr": "Безумный / Сумасшедший",
+      "lessonId": 26,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 356,
+      "eo": "Freŝa",
+      "fr": "Свежий / Прохладный",
+      "lessonId": 25,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 357,
+      "eo": "Fuĝi",
+      "fr": "Бежать / Спасаться бегством",
+      "lessonId": 48,
+      "category": "Глагол"
+    },
+    {
+      "id": 358,
+      "eo": "Funkcii",
+      "fr": "Работать / Функционировать",
+      "lessonId": 66,
+      "category": "Глагол"
+    },
+    {
+      "id": 359,
+      "eo": "Gajni",
+      "fr": "Побеждать / Выигрывать",
+      "lessonId": 81,
+      "category": "Глагол"
+    },
+    {
+      "id": 360,
+      "eo": "Ganto",
+      "fr": "Перчатка",
+      "lessonId": 50,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 361,
+      "eo": "Garantii",
+      "fr": "Гарантировать",
+      "lessonId": 72,
+      "category": "Глагол"
+    },
+    {
+      "id": 362,
+      "eo": "Gardi",
+      "fr": "Хранить / Охранять",
+      "lessonId": 31,
+      "category": "Глагол"
+    },
+    {
+      "id": 363,
+      "eo": "Gardisto",
+      "fr": "Охранник / Сторож",
+      "lessonId": 8,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 364,
+      "eo": "Gardoturo",
+      "fr": "Сторожевая башня",
+      "lessonId": 65,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 365,
+      "eo": "Gasto",
+      "fr": "Гость",
+      "lessonId": 27,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 366,
+      "eo": "Geamikoj",
+      "fr": "Друзья (обоих полов)",
+      "lessonId": 55,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 367,
+      "eo": "Gefratoj",
+      "fr": "Братья и сёстры",
+      "lessonId": 55,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 368,
+      "eo": "Geinstruistoj",
+      "fr": "Учителя (обоих полов)",
+      "lessonId": 55,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 369,
+      "eo": "Genia",
+      "fr": "Гениальный / Великолепный",
+      "lessonId": 15,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 370,
+      "eo": "Gepatroj",
+      "fr": "Родители",
+      "lessonId": 55,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 371,
+      "eo": "Gesinjoroj",
+      "fr": "Дамы и господа",
+      "lessonId": 20,
+      "category": "Местоимение"
+    },
+    {
+      "id": 372,
+      "eo": "Giganta",
+      "fr": "Гигантский",
+      "lessonId": 17,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 373,
+      "eo": "Glavingo",
+      "fr": "Ножны (для меча/шпаги)",
+      "lessonId": 73,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 374,
+      "eo": "Glavo",
+      "fr": "Меч / Шпага",
+      "lessonId": 73,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 375,
+      "eo": "Gliti",
+      "fr": "Скользить / Поскользнуться",
+      "lessonId": 32,
+      "category": "Глагол"
+    },
+    {
+      "id": 376,
+      "eo": "Gliti",
+      "fr": "Скользить / Поскользнуться",
+      "lessonId": 48,
+      "category": "Глагол"
+    },
+    {
+      "id": 377,
+      "eo": "Golfeto",
+      "fr": "Бухта / Заливчик",
+      "lessonId": 65,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 378,
+      "eo": "Granda",
+      "fr": "Большой",
+      "lessonId": 2,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 379,
+      "eo": "Gratetoj",
+      "fr": "Царапины (множ. число)",
+      "lessonId": 83,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 380,
+      "eo": "Gratuli",
+      "fr": "Поздравлять",
+      "lessonId": 87,
+      "category": "Глагол"
+    },
+    {
+      "id": 381,
+      "eo": "Grava(j)",
+      "fr": "Важный",
+      "lessonId": 5,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 382,
+      "eo": "Gravi",
+      "fr": "Быть важным / Иметь значение",
+      "lessonId": 68,
+      "category": "Глагол"
+    },
+    {
+      "id": 383,
+      "eo": "Gravinda",
+      "fr": "Знатный / Значительный",
+      "lessonId": 23,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 384,
+      "eo": "Grimpado",
+      "fr": "Подъём / Восхождение",
+      "lessonId": 65,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 385,
+      "eo": "Grimpi",
+      "fr": "Карабкаться / Взбираться",
+      "lessonId": 69,
+      "category": "Глагол"
+    },
+    {
+      "id": 386,
+      "eo": "Griza",
+      "fr": "Серый",
+      "lessonId": 45,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 387,
+      "eo": "Guto",
+      "fr": "Капля",
+      "lessonId": 79,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 388,
+      "eo": "Gvidi",
+      "fr": "Вести / Направлять",
+      "lessonId": 64,
+      "category": "Глагол"
+    },
+    {
+      "id": 389,
+      "eo": "Ĝardeneto",
+      "fr": "Садик",
+      "lessonId": 23,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 390,
+      "eo": "Ĝardeno",
+      "fr": "Сад",
+      "lessonId": 19,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 391,
+      "eo": "Ĝeni",
+      "fr": "Беспокоить / Мешать",
+      "lessonId": 26,
+      "category": "Глагол"
+    },
+    {
+      "id": 392,
+      "eo": "Ĝi",
+      "fr": "Его / Её (объект)",
+      "lessonId": 2,
+      "category": "Местоимение"
+    },
+    {
+      "id": 393,
+      "eo": "Ĝis",
+      "fr": "До",
+      "lessonId": 29,
+      "category": "Предлог"
+    },
+    {
+      "id": 394,
+      "eo": "Ĝis kiam",
+      "fr": "Пока / До тех пор пока",
+      "lessonId": 80,
+      "category": "Выражение"
+    },
+    {
+      "id": 395,
+      "eo": "Ĝustatempe",
+      "fr": "Вовремя / Как раз кстати",
+      "lessonId": 75,
+      "category": "Наречие"
+    },
+    {
+      "id": 396,
+      "eo": "Halo",
+      "fr": "Зал / Холл",
+      "lessonId": 36,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 397,
+      "eo": "Halti",
+      "fr": "Останавливаться",
+      "lessonId": 40,
+      "category": "Глагол"
+    },
+    {
+      "id": 398,
+      "eo": "Haltigi",
+      "fr": "Остановить (кого-л./что-л.)",
+      "lessonId": 51,
+      "category": "Глагол"
+    },
+    {
+      "id": 399,
+      "eo": "Haltigita",
+      "fr": "Остановка / Арест",
+      "lessonId": 45,
+      "category": "Прилагательное (страд. прич.)"
+    },
+    {
+      "id": 400,
+      "eo": "Halto",
+      "fr": "Остановка",
+      "lessonId": 40,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 401,
+      "eo": "Hararo",
+      "fr": "Шевелюра / Волосы",
+      "lessonId": 17,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 402,
+      "eo": "Haro(j)(n)",
+      "fr": "Волос",
+      "lessonId": 9,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 403,
+      "eo": "Haŭto",
+      "fr": "Кожа",
+      "lessonId": 50,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 404,
+      "eo": "Havas",
+      "fr": "Иметь",
+      "lessonId": 6,
+      "category": "Глагол"
+    },
+    {
+      "id": 405,
+      "eo": "Haveno",
+      "fr": "Порт",
+      "lessonId": 12,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 406,
+      "eo": "Hela",
+      "fr": "Ясный / Светлый",
+      "lessonId": 39,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 407,
+      "eo": "Helpi",
+      "fr": "Помогать",
+      "lessonId": 11,
+      "category": "Глагол"
+    },
+    {
+      "id": 408,
+      "eo": "Heredaĵo",
+      "fr": "Наследство",
+      "lessonId": 73,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 409,
+      "eo": "Heredi",
+      "fr": "Наследовать",
+      "lessonId": 73,
+      "category": "Глагол"
+    },
+    {
+      "id": 410,
+      "eo": "Hieraŭ",
+      "fr": "Вчера",
+      "lessonId": 8,
+      "category": "Наречие"
+    },
+    {
+      "id": 411,
+      "eo": "Hodiaŭ",
+      "fr": "Сегодня",
+      "lessonId": 43,
+      "category": "Наречие"
+    },
+    {
+      "id": 412,
+      "eo": "Homo",
+      "fr": "Человек",
+      "lessonId": 18,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 413,
+      "eo": "Honoro",
+      "fr": "Честь / Почёт",
+      "lessonId": 86,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 414,
+      "eo": "Hontinda",
+      "fr": "Постыдный(-ая)",
+      "lessonId": 81,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 415,
+      "eo": "Horloĝo",
+      "fr": "Часы",
+      "lessonId": 41,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 416,
+      "eo": "Horo",
+      "fr": "Час",
+      "lessonId": 41,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 417,
+      "eo": "Humida",
+      "fr": "Влажный / Сырой",
+      "lessonId": 74,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 418,
+      "eo": "Hundego",
+      "fr": "Огромная собака / Пёс",
+      "lessonId": 19,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 419,
+      "eo": "Hundo",
+      "fr": "Собака / Пёс",
+      "lessonId": 33,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 420,
+      "eo": "Ia",
+      "fr": "Какой-то (кто-то)",
+      "lessonId": 36,
+      "category": "Прилагательное (коррелятив)"
+    },
+    {
+      "id": 421,
+      "eo": "Ial",
+      "fr": "По какой-то причине",
+      "lessonId": 27,
+      "category": "Наречие"
+    },
+    {
+      "id": 422,
+      "eo": "Iam",
+      "fr": "Иногда / Когда-то",
+      "lessonId": 25,
+      "category": "Наречие"
+    },
+    {
+      "id": 423,
+      "eo": "Idealismo",
+      "fr": "Идеализм",
+      "lessonId": 85,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 424,
+      "eo": "Ideo(n)",
+      "fr": "Идея",
+      "lessonId": 13,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 425,
+      "eo": "Ie",
+      "fr": "Где-то",
+      "lessonId": 24,
+      "category": "Наречие"
+    },
+    {
+      "id": 426,
+      "eo": "Iel",
+      "fr": "Как-то / Каким-то образом",
+      "lessonId": 26,
+      "category": "Наречие"
+    },
+    {
+      "id": 427,
+      "eo": "Ien",
+      "fr": "Куда-то (направление)",
+      "lessonId": 62,
+      "category": "Коррелятив"
+    },
+    {
+      "id": 428,
+      "eo": "Ies",
+      "fr": "Кому-то",
+      "lessonId": 30,
+      "category": "Наречие"
+    },
+    {
+      "id": 429,
+      "eo": "Igi",
+      "fr": "Делать / Заставлять",
+      "lessonId": 51,
+      "category": "Глагол"
+    },
+    {
+      "id": 430,
+      "eo": "Ignori",
+      "fr": "Игнорировать / Не принимать во внимание",
+      "lessonId": 90,
+      "category": "Глагол"
+    },
+    {
+      "id": 431,
+      "eo": "Iĝi",
+      "fr": "Становиться",
+      "lessonId": 50,
+      "category": "Глагол"
+    },
+    {
+      "id": 432,
+      "eo": "Ili",
+      "fr": "Они",
+      "lessonId": 4,
+      "category": "Местоимение"
+    },
+    {
+      "id": 433,
+      "eo": "Ilin",
+      "fr": "Их (объект)",
+      "lessonId": 9,
+      "category": "Местоимение"
+    },
+    {
+      "id": 434,
+      "eo": "Inda",
+      "fr": "Достойный",
+      "lessonId": 38,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 435,
+      "eo": "Indi",
+      "fr": "Стоить того",
+      "lessonId": 68,
+      "category": "Глагол"
+    },
+    {
+      "id": 436,
+      "eo": "Indico",
+      "fr": "Улика",
+      "lessonId": 4,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 437,
+      "eo": "Infaneco",
+      "fr": "Детство",
+      "lessonId": 44,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 438,
+      "eo": "Informi",
+      "fr": "Информировать / Сообщать",
+      "lessonId": 86,
+      "category": "Глагол"
+    },
+    {
+      "id": 439,
+      "eo": "Informo(j)(n)",
+      "fr": "Информация",
+      "lessonId": 12,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 440,
+      "eo": "Inko",
+      "fr": "Чернила",
+      "lessonId": 46,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 441,
+      "eo": "Inkujo",
+      "fr": "Чернильница",
+      "lessonId": 73,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 442,
+      "eo": "Insulo",
+      "fr": "Остров",
+      "lessonId": 62,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 443,
+      "eo": "Inteligenta",
+      "fr": "Умный",
+      "lessonId": 22,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 444,
+      "eo": "Inter",
+      "fr": "Между",
+      "lessonId": 16,
+      "category": "Предлог"
+    },
+    {
+      "id": 445,
+      "eo": "Interkompreno",
+      "fr": "Взаимопонимание",
+      "lessonId": 89,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 446,
+      "eo": "Internacia",
+      "fr": "Международный(ая)",
+      "lessonId": 89,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 447,
+      "eo": "Interogacio",
+      "fr": "Допрос",
+      "lessonId": 81,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 448,
+      "eo": "Interveni",
+      "fr": "Вмешиваться",
+      "lessonId": 83,
+      "category": "Глагол"
+    },
+    {
+      "id": 449,
+      "eo": "Intervjuo",
+      "fr": "Интервью / Беседа",
+      "lessonId": 89,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 450,
+      "eo": "Inviti",
+      "fr": "Приглашать",
+      "lessonId": 27,
+      "category": "Глагол"
+    },
+    {
+      "id": 451,
+      "eo": "Io",
+      "fr": "Что-то / Нечто",
+      "lessonId": 24,
+      "category": "Местоимение"
+    },
+    {
+      "id": 452,
+      "eo": "Iom",
+      "fr": "Немного",
+      "lessonId": 29,
+      "category": "Наречие"
+    },
+    {
+      "id": 453,
+      "eo": "Iros",
+      "fr": "Идти / Пойти (буд. вр.)",
+      "lessonId": 12,
+      "category": "Глагол"
+    },
+    {
+      "id": 454,
+      "eo": "Iu",
+      "fr": "Кто-то",
+      "lessonId": 13,
+      "category": "Местоимение"
+    },
+    {
+      "id": 455,
+      "eo": "Izolita",
+      "fr": "Уединённый / Изолированный",
+      "lessonId": 62,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 456,
+      "eo": "Ja",
+      "fr": "Действительно / Разумеется",
+      "lessonId": 68,
+      "category": "Частица"
+    },
+    {
+      "id": 457,
+      "eo": "Januaro",
+      "fr": "Январь",
+      "lessonId": 43,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 458,
+      "eo": "Jarcento",
+      "fr": "Век / Столетие",
+      "lessonId": 41,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 459,
+      "eo": "Jaro",
+      "fr": "Год",
+      "lessonId": 43,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 460,
+      "eo": "Je",
+      "fr": "(неопред. предлог)",
+      "lessonId": 32,
+      "category": "Предлог"
+    },
+    {
+      "id": 461,
+      "eo": "Jen",
+      "fr": "Вот",
+      "lessonId": 2,
+      "category": "Наречие"
+    },
+    {
+      "id": 462,
+      "eo": "Jes",
+      "fr": "Да",
+      "lessonId": 1,
+      "category": "Утверждение"
+    },
+    {
+      "id": 463,
+      "eo": "Ju",
+      "fr": "Чем (в конструкции ju pli... des pli...)",
+      "lessonId": 69,
+      "category": "Наречие"
+    },
+    {
+      "id": 464,
+      "eo": "Juĝisto",
+      "fr": "Судья",
+      "lessonId": 76,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 465,
+      "eo": "Juĝo",
+      "fr": "Судебное разбирательство / Процесс",
+      "lessonId": 85,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 466,
+      "eo": "Julio",
+      "fr": "Июль",
+      "lessonId": 43,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 467,
+      "eo": "Juna",
+      "fr": "Молодой",
+      "lessonId": 44,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 468,
+      "eo": "Junio",
+      "fr": "Июнь",
+      "lessonId": 43,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 469,
+      "eo": "Justeco",
+      "fr": "Справедливость / Правосудие (принцип)",
+      "lessonId": 85,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 470,
+      "eo": "Juvelaĵo",
+      "fr": "Украшение / Драгоценность",
+      "lessonId": 58,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 471,
+      "eo": "Juvelo",
+      "fr": "Драгоценность / Сокровище",
+      "lessonId": 34,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 472,
+      "eo": "Juvelŝtelisto",
+      "fr": "Вор драгоценностей",
+      "lessonId": 82,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 473,
+      "eo": "Ĵaŭdo",
+      "fr": "Четверг",
+      "lessonId": 43,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 474,
+      "eo": "Ĵeti",
+      "fr": "Бросать",
+      "lessonId": 54,
+      "category": "Глагол"
+    },
+    {
+      "id": 475,
+      "eo": "Ĵuri",
+      "fr": "Клясться / Приносить присягу",
+      "lessonId": 85,
+      "category": "Глагол"
+    },
+    {
+      "id": 476,
+      "eo": "Ĵurnalisto",
+      "fr": "Журналист",
+      "lessonId": 86,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 477,
+      "eo": "Ĵus",
+      "fr": "Только что / Как раз (о времени)",
+      "lessonId": 48,
+      "category": "Наречие"
+    },
+    {
+      "id": 478,
+      "eo": "Kabano",
+      "fr": "Хижина",
+      "lessonId": 25,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 479,
+      "eo": "Kabineto",
+      "fr": "Кабинет / Офис",
+      "lessonId": 46,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 480,
+      "eo": "Kabino",
+      "fr": "Каюта",
+      "lessonId": 13,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 481,
+      "eo": "Kafejo",
+      "fr": "Кафе (заведение)",
+      "lessonId": 11,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 482,
+      "eo": "Kafo",
+      "fr": "Кофе (напиток)",
+      "lessonId": 81,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 483,
+      "eo": "Kaj",
+      "fr": "И",
+      "lessonId": 2,
+      "category": "Союз"
+    },
+    {
+      "id": 484,
+      "eo": "Kajero",
+      "fr": "Тетрадь / Блокнот",
+      "lessonId": 88,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 485,
+      "eo": "Kajo",
+      "fr": "Причал / Набережная",
+      "lessonId": 61,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 486,
+      "eo": "Kalendaro",
+      "fr": "Календарь",
+      "lessonId": 43,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 487,
+      "eo": "Kalibro",
+      "fr": "Калибр",
+      "lessonId": 78,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 488,
+      "eo": "Kameno",
+      "fr": "Камин",
+      "lessonId": 27,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 489,
+      "eo": "Kanalo",
+      "fr": "Канал",
+      "lessonId": 19,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 490,
+      "eo": "Kandelabro",
+      "fr": "Канделябр",
+      "lessonId": 74,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 491,
+      "eo": "Kandelingo",
+      "fr": "Подсвечник",
+      "lessonId": 73,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 492,
+      "eo": "Kandelo",
+      "fr": "Свеча",
+      "lessonId": 46,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 493,
+      "eo": "Kapabli",
+      "fr": "Быть способным / Мочь",
+      "lessonId": 75,
+      "category": "Глагол"
+    },
+    {
+      "id": 494,
+      "eo": "Kapelo",
+      "fr": "Часовня",
+      "lessonId": 72,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 495,
+      "eo": "Kapitano",
+      "fr": "Капитан",
+      "lessonId": 12,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 496,
+      "eo": "Kapitulaci",
+      "fr": "Капитулировать / Сдаваться",
+      "lessonId": 83,
+      "category": "Глагол"
+    },
+    {
+      "id": 497,
+      "eo": "Kapo",
+      "fr": "Голова",
+      "lessonId": 16,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 498,
+      "eo": "Kapti",
+      "fr": "Схватить / Поймать",
+      "lessonId": 68,
+      "category": "Глагол"
+    },
+    {
+      "id": 499,
+      "eo": "Kaptilo",
+      "fr": "Ловушка / Капкан",
+      "lessonId": 68,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 500,
+      "eo": "Kaptita",
+      "fr": "Пленённый / Схваченный",
+      "lessonId": 45,
+      "category": "Прилагательное (страд. прич.)"
+    },
+    {
+      "id": 501,
+      "eo": "Kaptito",
+      "fr": "Пленник / Пленный",
+      "lessonId": 47,
+      "category": "Существительное (причастие)"
+    },
+    {
+      "id": 502,
+      "eo": "Kara",
+      "fr": "Дорогой / Дорогая",
+      "lessonId": 87,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 503,
+      "eo": "Kaŝas",
+      "fr": "Прятать / Скрывать",
+      "lessonId": 9,
+      "category": "Глагол"
+    },
+    {
+      "id": 504,
+      "eo": "Kaŝejo",
+      "fr": "Укрытие / Тайник",
+      "lessonId": 12,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 505,
+      "eo": "Kaŝiĝi",
+      "fr": "Прятаться",
+      "lessonId": 62,
+      "category": "Глагол"
+    },
+    {
+      "id": 506,
+      "eo": "Kaŝu",
+      "fr": "Спрячь (повелительное накл.)",
+      "lessonId": 13,
+      "category": "Глагол"
+    },
+    {
+      "id": 507,
+      "eo": "Kateno",
+      "fr": "Цепь / Оковы",
+      "lessonId": 68,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 508,
+      "eo": "Kato",
+      "fr": "Кот / Кошка",
+      "lessonId": 18,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 509,
+      "eo": "Kelo",
+      "fr": "Подвал / Погреб",
+      "lessonId": 19,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 510,
+      "eo": "Kesto",
+      "fr": "Ящик / Сундук",
+      "lessonId": 67,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 511,
+      "eo": "Kia",
+      "fr": "Какой (какого рода)",
+      "lessonId": 36,
+      "category": "Прилагательное (коррелятив)"
+    },
+    {
+      "id": 512,
+      "eo": "Kial",
+      "fr": "Зачем / Почему",
+      "lessonId": 9,
+      "category": "Вопросительное слово"
+    },
+    {
+      "id": 513,
+      "eo": "Kialo",
+      "fr": "Причина / Повод",
+      "lessonId": 27,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 514,
+      "eo": "Kiam",
+      "fr": "Когда",
+      "lessonId": 25,
+      "category": "Наречие"
+    },
+    {
+      "id": 515,
+      "eo": "Kie",
+      "fr": "Где",
+      "lessonId": 1,
+      "category": "Наречие"
+    },
+    {
+      "id": 516,
+      "eo": "Kiel",
+      "fr": "Как",
+      "lessonId": 26,
+      "category": "Наречие"
+    },
+    {
+      "id": 517,
+      "eo": "Kien?",
+      "fr": "Куда?",
+      "lessonId": 61,
+      "category": "Коррелятив"
+    },
+    {
+      "id": 518,
+      "eo": "Kies",
+      "fr": "Кому / Чей",
+      "lessonId": 30,
+      "category": "Наречие"
+    },
+    {
+      "id": 519,
+      "eo": "Kilometro",
+      "fr": "Километр",
+      "lessonId": 29,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 520,
+      "eo": "Kiom (da)",
+      "fr": "Сколько",
+      "lessonId": 29,
+      "category": "Коррелятив"
+    },
+    {
+      "id": 521,
+      "eo": "Klarigi",
+      "fr": "Объяснять / Прояснять",
+      "lessonId": 89,
+      "category": "Глагол"
+    },
+    {
+      "id": 522,
+      "eo": "Klarigo",
+      "fr": "Объяснение / Разъяснение",
+      "lessonId": 89,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 523,
+      "eo": "Klariĝi",
+      "fr": "Проясняться",
+      "lessonId": 34,
+      "category": "Глагол"
+    },
+    {
+      "id": 524,
+      "eo": "Kliento",
+      "fr": "Клиент(ка)",
+      "lessonId": 82,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 525,
+      "eo": "Klubo",
+      "fr": "Клуб",
+      "lessonId": 89,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 526,
+      "eo": "Kodo(n)",
+      "fr": "Код",
+      "lessonId": 6,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 527,
+      "eo": "Kofro",
+      "fr": "Сундук",
+      "lessonId": 29,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 528,
+      "eo": "Kolektanto(n)",
+      "fr": "Коллекционер",
+      "lessonId": 6,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 529,
+      "eo": "Kolektas",
+      "fr": "Собирать / Коллекционировать",
+      "lessonId": 9,
+      "category": "Глагол"
+    },
+    {
+      "id": 530,
+      "eo": "Kolera",
+      "fr": "Сердитый / Злой",
+      "lessonId": 27,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 531,
+      "eo": "Kolere",
+      "fr": "Сердито / Со злостью",
+      "lessonId": 10,
+      "category": "Наречие"
+    },
+    {
+      "id": 532,
+      "eo": "Komenco",
+      "fr": "Начало",
+      "lessonId": 88,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 533,
+      "eo": "Komisaro",
+      "fr": "Комиссар",
+      "lessonId": 76,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 534,
+      "eo": "Kompleta",
+      "fr": "Полный",
+      "lessonId": 20,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 535,
+      "eo": "Kompliceco",
+      "fr": "Соучастие",
+      "lessonId": 76,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 536,
+      "eo": "Komplico",
+      "fr": "Сообщник",
+      "lessonId": 76,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 537,
+      "eo": "Komprenas",
+      "fr": "Понимать",
+      "lessonId": 5,
+      "category": "Глагол"
+    },
+    {
+      "id": 538,
+      "eo": "Komuniki",
+      "fr": "Общаться",
+      "lessonId": 89,
+      "category": "Глагол"
+    },
+    {
+      "id": 539,
+      "eo": "Konato",
+      "fr": "Знакомый (человек)",
+      "lessonId": 81,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 540,
+      "eo": "Koncerto",
+      "fr": "Концерт",
+      "lessonId": 37,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 541,
+      "eo": "Kondamni",
+      "fr": "Приговаривать / Осуждать",
+      "lessonId": 80,
+      "category": "Глагол"
+    },
+    {
+      "id": 542,
+      "eo": "Kondamno",
+      "fr": "Приговор / Осуждение",
+      "lessonId": 80,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 543,
+      "eo": "Konduki",
+      "fr": "Вести / Управлять",
+      "lessonId": 32,
+      "category": "Глагол"
+    },
+    {
+      "id": 544,
+      "eo": "Konduti",
+      "fr": "Вести себя / Поступать",
+      "lessonId": 90,
+      "category": "Глагол"
+    },
+    {
+      "id": 545,
+      "eo": "Konfeso",
+      "fr": "Признание",
+      "lessonId": 81,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 546,
+      "eo": "Konfirmi",
+      "fr": "Подтверждать",
+      "lessonId": 72,
+      "category": "Глагол"
+    },
+    {
+      "id": 547,
+      "eo": "Konfuzi",
+      "fr": "Запутать / Спутать",
+      "lessonId": 54,
+      "category": "Глагол"
+    },
+    {
+      "id": 548,
+      "eo": "Koni",
+      "fr": "Знать / Быть знакомым",
+      "lessonId": 74,
+      "category": "Глагол"
+    },
+    {
+      "id": 549,
+      "eo": "Konscienco",
+      "fr": "Совесть",
+      "lessonId": 85,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 550,
+      "eo": "Konsenti",
+      "fr": "Соглашаться / Быть согласным",
+      "lessonId": 76,
+      "category": "Глагол"
+    },
+    {
+      "id": 551,
+      "eo": "Konsideri",
+      "fr": "Учитывать / Рассматривать",
+      "lessonId": 85,
+      "category": "Глагол"
+    },
+    {
+      "id": 552,
+      "eo": "Konsilo",
+      "fr": "Совет",
+      "lessonId": 31,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 553,
+      "eo": "Konstato",
+      "fr": "Констатация / Установленный факт",
+      "lessonId": 76,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 554,
+      "eo": "Konstrui",
+      "fr": "Строить",
+      "lessonId": 44,
+      "category": "Глагол"
+    },
+    {
+      "id": 555,
+      "eo": "Kontinento",
+      "fr": "Континент / Материк",
+      "lessonId": 71,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 556,
+      "eo": "Konto",
+      "fr": "Счёт (банковский)",
+      "lessonId": 73,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 557,
+      "eo": "Kontrakto",
+      "fr": "Контракт / Договор",
+      "lessonId": 80,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 558,
+      "eo": "Kontraŭ",
+      "fr": "Против",
+      "lessonId": 47,
+      "category": "Предлог"
+    },
+    {
+      "id": 559,
+      "eo": "Kontroli",
+      "fr": "Проверять / Контролировать",
+      "lessonId": 79,
+      "category": "Глагол"
+    },
+    {
+      "id": 560,
+      "eo": "Kopii",
+      "fr": "Копировать",
+      "lessonId": 72,
+      "category": "Глагол"
+    },
+    {
+      "id": 561,
+      "eo": "Kopio",
+      "fr": "Копия",
+      "lessonId": 72,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 562,
+      "eo": "Koridoreto",
+      "fr": "Коридорчик",
+      "lessonId": 23,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 563,
+      "eo": "Koridoro",
+      "fr": "Коридор",
+      "lessonId": 11,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 564,
+      "eo": "Kornico",
+      "fr": "Карниз",
+      "lessonId": 48,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 565,
+      "eo": "Koro",
+      "fr": "Сердце",
+      "lessonId": 38,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 566,
+      "eo": "Koverto(n)",
+      "fr": "Конверт",
+      "lessonId": 10,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 567,
+      "eo": "Kovrilo",
+      "fr": "Обложка / Покрывало",
+      "lessonId": 39,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 568,
+      "eo": "Kovrita",
+      "fr": "Покрытый(-ая)",
+      "lessonId": 45,
+      "category": "Прилагательное (страд. прич.)"
+    },
+    {
+      "id": 569,
+      "eo": "Krado",
+      "fr": "Решётка",
+      "lessonId": 69,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 570,
+      "eo": "Kraketi",
+      "fr": "Трещать / Потрескивать",
+      "lessonId": 75,
+      "category": "Глагол"
+    },
+    {
+      "id": 571,
+      "eo": "Kreadi / Krei",
+      "fr": "Создавать (krei)",
+      "lessonId": 89,
+      "category": "Глагол"
+    },
+    {
+      "id": 572,
+      "eo": "Kredebla",
+      "fr": "Правдоподобный / Вероятный",
+      "lessonId": 57,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 573,
+      "eo": "Kredema",
+      "fr": "Доверчивый",
+      "lessonId": 58,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 574,
+      "eo": "Kreski",
+      "fr": "Расти / Усиливаться",
+      "lessonId": 64,
+      "category": "Глагол"
+    },
+    {
+      "id": 575,
+      "eo": "Kriego",
+      "fr": "Громкий крик / Вопль",
+      "lessonId": 83,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 576,
+      "eo": "Krii",
+      "fr": "Кричать",
+      "lessonId": 27,
+      "category": "Глагол"
+    },
+    {
+      "id": 577,
+      "eo": "Krimo",
+      "fr": "Преступление",
+      "lessonId": 71,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 578,
+      "eo": "Krimulo",
+      "fr": "Преступник",
+      "lessonId": 73,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 579,
+      "eo": "Kripto",
+      "fr": "Крипта / Склеп",
+      "lessonId": 72,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 580,
+      "eo": "Krizo",
+      "fr": "Кризис",
+      "lessonId": 75,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 581,
+      "eo": "Krom",
+      "fr": "Кроме / За исключением",
+      "lessonId": 66,
+      "category": "Предлог"
+    },
+    {
+      "id": 582,
+      "eo": "Krom se",
+      "fr": "Если только не / Разве что",
+      "lessonId": 66,
+      "category": "Союзное выражение"
+    },
+    {
+      "id": 583,
+      "eo": "Kruciĝo",
+      "fr": "Перекрёсток",
+      "lessonId": 54,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 584,
+      "eo": "Kruco",
+      "fr": "Крест",
+      "lessonId": 71,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 585,
+      "eo": "Kruela",
+      "fr": "Жестокий",
+      "lessonId": 40,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 586,
+      "eo": "Krutaĵo",
+      "fr": "Утёс / Крутой обрыв",
+      "lessonId": 65,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 587,
+      "eo": "Kuglo",
+      "fr": "Пуля / Ядро",
+      "lessonId": 78,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 588,
+      "eo": "Kuirejo",
+      "fr": "Кухня",
+      "lessonId": 19,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 589,
+      "eo": "Kulpigi",
+      "fr": "Обвинять / Делать виновным",
+      "lessonId": 80,
+      "category": "Глагол"
+    },
+    {
+      "id": 590,
+      "eo": "Kulpo",
+      "fr": "Вина",
+      "lessonId": 80,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 591,
+      "eo": "Kulpulo",
+      "fr": "Виновный (человек)",
+      "lessonId": 85,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 592,
+      "eo": "Kultura",
+      "fr": "Культурный(-ая)",
+      "lessonId": 87,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 593,
+      "eo": "Kune",
+      "fr": "Вместе",
+      "lessonId": 12,
+      "category": "Наречие"
+    },
+    {
+      "id": 594,
+      "eo": "Kuniĝi",
+      "fr": "Собираться / Объединяться",
+      "lessonId": 75,
+      "category": "Глагол"
+    },
+    {
+      "id": 595,
+      "eo": "Kuracado",
+      "fr": "Лечение / Медицинский уход",
+      "lessonId": 79,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 596,
+      "eo": "Kuracilo",
+      "fr": "Лекарство / Средство",
+      "lessonId": 51,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 597,
+      "eo": "Kuracista",
+      "fr": "Медицинский(-ая)",
+      "lessonId": 79,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 598,
+      "eo": "Kuracisto",
+      "fr": "Врач",
+      "lessonId": 50,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 599,
+      "eo": "Kurado",
+      "fr": "Бег",
+      "lessonId": 53,
+      "category": "Существительное (-AD-)"
+    },
+    {
+      "id": 600,
+      "eo": "Kuraĝa",
+      "fr": "Смелый / Храбрый",
+      "lessonId": 20,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 601,
+      "eo": "Kuraĝe",
+      "fr": "Смело / Мужественно",
+      "lessonId": 83,
+      "category": "Наречие"
+    },
+    {
+      "id": 602,
+      "eo": "Kuraĝi",
+      "fr": "Осмеливаться / Сметь",
+      "lessonId": 37,
+      "category": "Глагол"
+    },
+    {
+      "id": 603,
+      "eo": "Kuraĝo",
+      "fr": "Смелость / Мужество",
+      "lessonId": 66,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 604,
+      "eo": "Kuri",
+      "fr": "Бежать",
+      "lessonId": 53,
+      "category": "Глагол"
+    },
+    {
+      "id": 605,
+      "eo": "Kurteno",
+      "fr": "Занавес / Штора",
+      "lessonId": 82,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 606,
+      "eo": "Kuŝi",
+      "fr": "Лежать",
+      "lessonId": 71,
+      "category": "Глагол"
+    },
+    {
+      "id": 607,
+      "eo": "Kvankam",
+      "fr": "Хотя",
+      "lessonId": 66,
+      "category": "Союз"
+    },
+    {
+      "id": 608,
+      "eo": "Kvar",
+      "fr": "Четыре",
+      "lessonId": 4,
+      "category": "Числительное"
+    },
+    {
+      "id": 609,
+      "eo": "Kvarono",
+      "fr": "Четверть",
+      "lessonId": 41,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 610,
+      "eo": "Kvazaŭ",
+      "fr": "Как будто / Словно",
+      "lessonId": 62,
+      "category": "Союз"
+    },
+    {
+      "id": 611,
+      "eo": "Kverelo",
+      "fr": "Ссора",
+      "lessonId": 30,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 612,
+      "eo": "Kverko",
+      "fr": "Дуб",
+      "lessonId": 24,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 613,
+      "eo": "Kvin",
+      "fr": "Пять",
+      "lessonId": 5,
+      "category": "Числительное"
+    },
+    {
+      "id": 614,
+      "eo": "La",
+      "fr": "Определённый артикль",
+      "lessonId": 1,
+      "category": "Артикль"
+    },
+    {
+      "id": 615,
+      "eo": "Laboras",
+      "fr": "Работать",
+      "lessonId": 8,
+      "category": "Глагол"
+    },
+    {
+      "id": 616,
+      "eo": "Laboratorio",
+      "fr": "Лаборатория",
+      "lessonId": 78,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 617,
+      "eo": "Laborema",
+      "fr": "Трудолюбивый / Работник",
+      "lessonId": 58,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 618,
+      "eo": "Laboristo",
+      "fr": "Рабочий",
+      "lessonId": 18,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 619,
+      "eo": "Laca",
+      "fr": "Усталый",
+      "lessonId": 37,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 620,
+      "eo": "Lace",
+      "fr": "Устало",
+      "lessonId": 8,
+      "category": "Наречие"
+    },
+    {
+      "id": 621,
+      "eo": "Lacigi",
+      "fr": "Утомлять",
+      "lessonId": 51,
+      "category": "Глагол"
+    },
+    {
+      "id": 622,
+      "eo": "Lanterno",
+      "fr": "Фонарь",
+      "lessonId": 39,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 623,
+      "eo": "Larmo",
+      "fr": "Слеза",
+      "lessonId": 46,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 624,
+      "eo": "Lasi",
+      "fr": "Оставлять",
+      "lessonId": 48,
+      "category": "Глагол"
+    },
+    {
+      "id": 625,
+      "eo": "Laŭ",
+      "fr": "Согласно / По",
+      "lessonId": 27,
+      "category": "Предлог"
+    },
+    {
+      "id": 626,
+      "eo": "Laŭdinda",
+      "fr": "Похвальный",
+      "lessonId": 23,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 627,
+      "eo": "Laŭta",
+      "fr": "Громкий (звук)",
+      "lessonId": 22,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 628,
+      "eo": "Laŭte",
+      "fr": "Громкий (шум)",
+      "lessonId": 33,
+      "category": "Наречие"
+    },
+    {
+      "id": 629,
+      "eo": "Leda",
+      "fr": "Кожаный(-ая)",
+      "lessonId": 75,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 630,
+      "eo": "Legas",
+      "fr": "Читать",
+      "lessonId": 10,
+      "category": "Глагол"
+    },
+    {
+      "id": 631,
+      "eo": "Legebla",
+      "fr": "Читаемый / Разборчивый",
+      "lessonId": 57,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 632,
+      "eo": "Legendo",
+      "fr": "Легенда",
+      "lessonId": 27,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 633,
+      "eo": "Leĝa",
+      "fr": "Законный / Юридический",
+      "lessonId": 76,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 634,
+      "eo": "Leĝo",
+      "fr": "Закон",
+      "lessonId": 76,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 635,
+      "eo": "Lernado",
+      "fr": "Обучение / Изучение",
+      "lessonId": 88,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 636,
+      "eo": "Lerni",
+      "fr": "Учить / Изучать",
+      "lessonId": 88,
+      "category": "Глагол"
+    },
+    {
+      "id": 637,
+      "eo": "Letero(n)",
+      "fr": "Письмо",
+      "lessonId": 10,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 638,
+      "eo": "Leviĝi",
+      "fr": "Подниматься (неперех.)",
+      "lessonId": 74,
+      "category": "Глагол"
+    },
+    {
+      "id": 639,
+      "eo": "Li",
+      "fr": "Он",
+      "lessonId": 3,
+      "category": "Местоимение"
+    },
+    {
+      "id": 640,
+      "eo": "Libera",
+      "fr": "Свободный",
+      "lessonId": 22,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 641,
+      "eo": "Libere",
+      "fr": "Свободно",
+      "lessonId": 75,
+      "category": "Наречие"
+    },
+    {
+      "id": 642,
+      "eo": "Libereco",
+      "fr": "Свобода",
+      "lessonId": 23,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 643,
+      "eo": "Liberigi",
+      "fr": "Освободить",
+      "lessonId": 34,
+      "category": "Глагол"
+    },
+    {
+      "id": 644,
+      "eo": "Libraro",
+      "fr": "Библиотека",
+      "lessonId": 17,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 645,
+      "eo": "Libro",
+      "fr": "Книга",
+      "lessonId": 38,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 646,
+      "eo": "Ligna",
+      "fr": "Деревянный",
+      "lessonId": 25,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 647,
+      "eo": "Lingvistiko",
+      "fr": "Лингвистика",
+      "lessonId": 89,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 648,
+      "eo": "Lingvo",
+      "fr": "Язык (речь)",
+      "lessonId": 89,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 649,
+      "eo": "Linio",
+      "fr": "Линия",
+      "lessonId": 29,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 650,
+      "eo": "Listo",
+      "fr": "Список",
+      "lessonId": 47,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 651,
+      "eo": "Lito",
+      "fr": "Кровать",
+      "lessonId": 25,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 652,
+      "eo": "Logiko",
+      "fr": "Логика",
+      "lessonId": 89,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 653,
+      "eo": "Loĝanto",
+      "fr": "Житель / Обитатель",
+      "lessonId": 46,
+      "category": "Существительное (причастие)"
+    },
+    {
+      "id": 654,
+      "eo": "Loĝas",
+      "fr": "Жить / Проживать",
+      "lessonId": 17,
+      "category": "Глагол"
+    },
+    {
+      "id": 655,
+      "eo": "Loko",
+      "fr": "Место / Площадь",
+      "lessonId": 2,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 656,
+      "eo": "Longa",
+      "fr": "Длинный",
+      "lessonId": 12,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 657,
+      "eo": "Longo",
+      "fr": "Длина",
+      "lessonId": 65,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 658,
+      "eo": "Ludado",
+      "fr": "Игра",
+      "lessonId": 37,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 659,
+      "eo": "Ludo",
+      "fr": "Игра",
+      "lessonId": 37,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 660,
+      "eo": "Lumigi",
+      "fr": "Зажигать",
+      "lessonId": 39,
+      "category": "Глагол"
+    },
+    {
+      "id": 661,
+      "eo": "Lumo",
+      "fr": "Свет",
+      "lessonId": 18,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 662,
+      "eo": "Lumturo",
+      "fr": "Маяк",
+      "lessonId": 64,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 663,
+      "eo": "Lundo",
+      "fr": "Понедельник",
+      "lessonId": 43,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 664,
+      "eo": "Lupo",
+      "fr": "Волк",
+      "lessonId": 33,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 665,
+      "eo": "Majo",
+      "fr": "Май",
+      "lessonId": 43,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 666,
+      "eo": "Makulo",
+      "fr": "Пятно",
+      "lessonId": 46,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 667,
+      "eo": "Malamiko",
+      "fr": "Враг",
+      "lessonId": 24,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 668,
+      "eo": "Malantaŭ",
+      "fr": "За / Позади",
+      "lessonId": 13,
+      "category": "Предлог"
+    },
+    {
+      "id": 669,
+      "eo": "Malaperi",
+      "fr": "Исчезать",
+      "lessonId": 64,
+      "category": "Глагол"
+    },
+    {
+      "id": 670,
+      "eo": "Malbenaĵo",
+      "fr": "Проклятие",
+      "lessonId": 45,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 671,
+      "eo": "Malcerte",
+      "fr": "Неуверенно",
+      "lessonId": 8,
+      "category": "Наречие"
+    },
+    {
+      "id": 672,
+      "eo": "Maldekstren",
+      "fr": "Налево (куда)",
+      "lessonId": 61,
+      "category": "Наречие"
+    },
+    {
+      "id": 673,
+      "eo": "Malermiĝi",
+      "fr": "Открыться",
+      "lessonId": 34,
+      "category": "Глагол"
+    },
+    {
+      "id": 674,
+      "eo": "Malesperu",
+      "fr": "Отчаиваться",
+      "lessonId": 11,
+      "category": "Глагол"
+    },
+    {
+      "id": 675,
+      "eo": "Malfacile",
+      "fr": "С трудом / Трудно",
+      "lessonId": 8,
+      "category": "Наречие"
+    },
+    {
+      "id": 676,
+      "eo": "Malferminda",
+      "fr": "Который нужно открыть",
+      "lessonId": 23,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 677,
+      "eo": "Malfermis",
+      "fr": "Открыть (прош. вр.)",
+      "lessonId": 11,
+      "category": "Глагол"
+    },
+    {
+      "id": 678,
+      "eo": "Malfermu",
+      "fr": "Откройте (повелительное накл.)",
+      "lessonId": 10,
+      "category": "Глагол"
+    },
+    {
+      "id": 679,
+      "eo": "Malforta",
+      "fr": "Слабый",
+      "lessonId": 24,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 680,
+      "eo": "Malfrue",
+      "fr": "Поздно",
+      "lessonId": 20,
+      "category": "Наречие"
+    },
+    {
+      "id": 681,
+      "eo": "Malgranda",
+      "fr": "Маленький",
+      "lessonId": 4,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 682,
+      "eo": "Malgraŭ",
+      "fr": "Несмотря на",
+      "lessonId": 66,
+      "category": "Предлог"
+    },
+    {
+      "id": 683,
+      "eo": "Malĝoja",
+      "fr": "Грустный",
+      "lessonId": 36,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 684,
+      "eo": "Malhela",
+      "fr": "Тёмный",
+      "lessonId": 39,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 685,
+      "eo": "Malhelpi",
+      "fr": "Препятствовать / Мешать",
+      "lessonId": 79,
+      "category": "Глагол"
+    },
+    {
+      "id": 686,
+      "eo": "Maljuna",
+      "fr": "Старый",
+      "lessonId": 44,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 687,
+      "eo": "Malkovro",
+      "fr": "Открытие / Обнаружение",
+      "lessonId": 68,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 688,
+      "eo": "Mallarĝa",
+      "fr": "Узкий",
+      "lessonId": 24,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 689,
+      "eo": "Mallarĝe",
+      "fr": "Тесно / В тесноте",
+      "lessonId": 69,
+      "category": "Наречие"
+    },
+    {
+      "id": 690,
+      "eo": "Mallaŭte",
+      "fr": "Низко / Подло",
+      "lessonId": 20,
+      "category": "Наречие"
+    },
+    {
+      "id": 691,
+      "eo": "Malliberejo",
+      "fr": "Тюрьма",
+      "lessonId": 85,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 692,
+      "eo": "Malluma",
+      "fr": "Тёмный",
+      "lessonId": 22,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 693,
+      "eo": "Mallumo",
+      "fr": "Темнота",
+      "lessonId": 39,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 694,
+      "eo": "Malnova",
+      "fr": "Старый",
+      "lessonId": 17,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 695,
+      "eo": "Malofta(j)",
+      "fr": "Редкий",
+      "lessonId": 5,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 696,
+      "eo": "Malplena",
+      "fr": "Пустой / Пустая",
+      "lessonId": 2,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 697,
+      "eo": "Malproksime",
+      "fr": "Далеко / Вдали",
+      "lessonId": 64,
+      "category": "Наречие"
+    },
+    {
+      "id": 698,
+      "eo": "Malpura",
+      "fr": "Грязный",
+      "lessonId": 10,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 699,
+      "eo": "Malrapide",
+      "fr": "Медленно",
+      "lessonId": 33,
+      "category": "Наречие"
+    },
+    {
+      "id": 700,
+      "eo": "Malsaĝa",
+      "fr": "Глупый / Идиот",
+      "lessonId": 20,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 701,
+      "eo": "Malsama",
+      "fr": "Другой / Отличающийся",
+      "lessonId": 40,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 702,
+      "eo": "Malsaniĝi",
+      "fr": "Заболеть",
+      "lessonId": 50,
+      "category": "Глагол"
+    },
+    {
+      "id": 703,
+      "eo": "Malsanulejo",
+      "fr": "Больница",
+      "lessonId": 79,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 704,
+      "eo": "Malseka",
+      "fr": "Влажный / Сырой",
+      "lessonId": 12,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 705,
+      "eo": "Malsupre",
+      "fr": "Внизу / Вниз",
+      "lessonId": 13,
+      "category": "Наречие"
+    },
+    {
+      "id": 706,
+      "eo": "Malsupren",
+      "fr": "Вниз",
+      "lessonId": 61,
+      "category": "Наречие"
+    },
+    {
+      "id": 707,
+      "eo": "Malsupren",
+      "fr": "Вниз",
+      "lessonId": 32,
+      "category": "Наречие"
+    },
+    {
+      "id": 708,
+      "eo": "Malvarma",
+      "fr": "Холодный",
+      "lessonId": 12,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 709,
+      "eo": "Malvarmiĝi",
+      "fr": "Остывать / Холодеть",
+      "lessonId": 50,
+      "category": "Глагол"
+    },
+    {
+      "id": 710,
+      "eo": "Manĝaĵo",
+      "fr": "Еда / Пища",
+      "lessonId": 29,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 711,
+      "eo": "Manĝi",
+      "fr": "Есть",
+      "lessonId": 29,
+      "category": "Глагол"
+    },
+    {
+      "id": 712,
+      "eo": "Maniero",
+      "fr": "Способ / Манера",
+      "lessonId": 26,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 713,
+      "eo": "Mankas",
+      "fr": "Не хватать / Пропускать",
+      "lessonId": 8,
+      "category": "Глагол"
+    },
+    {
+      "id": 714,
+      "eo": "Mankatenoj",
+      "fr": "Наручники",
+      "lessonId": 83,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 715,
+      "eo": "Mano",
+      "fr": "Рука (кисть)",
+      "lessonId": 18,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 716,
+      "eo": "Manpafilo",
+      "fr": "Пистолет / Короткоствольное оружие",
+      "lessonId": 82,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 717,
+      "eo": "Mantelo",
+      "fr": "Пальто",
+      "lessonId": 69,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 718,
+      "eo": "Manuskripto",
+      "fr": "Рукопись",
+      "lessonId": 90,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 719,
+      "eo": "Mapo",
+      "fr": "Карта",
+      "lessonId": 27,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 720,
+      "eo": "Marbordo",
+      "fr": "Морской берег / Побережье",
+      "lessonId": 74,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 721,
+      "eo": "Mardo",
+      "fr": "Вторник",
+      "lessonId": 43,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 722,
+      "eo": "Marfluo",
+      "fr": "Морское течение",
+      "lessonId": 74,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 723,
+      "eo": "Maristo",
+      "fr": "Моряк",
+      "lessonId": 62,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 724,
+      "eo": "Marnivelo",
+      "fr": "Уровень моря",
+      "lessonId": 74,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 725,
+      "eo": "Maro",
+      "fr": "Море",
+      "lessonId": 62,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 726,
+      "eo": "Marŝas",
+      "fr": "Идти пешком / Шагать",
+      "lessonId": 18,
+      "category": "Глагол"
+    },
+    {
+      "id": 727,
+      "eo": "Marto",
+      "fr": "Март",
+      "lessonId": 43,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 728,
+      "eo": "Mateno",
+      "fr": "Утро",
+      "lessonId": 41,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 729,
+      "eo": "Megafono",
+      "fr": "Мегафон",
+      "lessonId": 83,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 730,
+      "eo": "Mekanismo",
+      "fr": "Механизм",
+      "lessonId": 34,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 731,
+      "eo": "Mem",
+      "fr": "Даже",
+      "lessonId": 17,
+      "category": "Наречие"
+    },
+    {
+      "id": 732,
+      "eo": "Memori",
+      "fr": "Помнить / Запоминать",
+      "lessonId": 88,
+      "category": "Глагол"
+    },
+    {
+      "id": 733,
+      "eo": "Memorinda",
+      "fr": "Памятный / Достойный памяти",
+      "lessonId": 57,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 734,
+      "eo": "Memoro",
+      "fr": "Память",
+      "lessonId": 44,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 735,
+      "eo": "Mencii",
+      "fr": "Упоминать",
+      "lessonId": 81,
+      "category": "Глагол"
+    },
+    {
+      "id": 736,
+      "eo": "Menskribo",
+      "fr": "Рукопись",
+      "lessonId": 40,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 737,
+      "eo": "Mensogema",
+      "fr": "Лжец",
+      "lessonId": 58,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 738,
+      "eo": "Merkredo",
+      "fr": "Среда",
+      "lessonId": 43,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 739,
+      "eo": "Mesaĝo",
+      "fr": "Сообщение",
+      "lessonId": 71,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 740,
+      "eo": "Metala",
+      "fr": "Металлический",
+      "lessonId": 66,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 741,
+      "eo": "Meti",
+      "fr": "Класть / Ставить",
+      "lessonId": 48,
+      "category": "Глагол"
+    },
+    {
+      "id": 742,
+      "eo": "Metro",
+      "fr": "Метр",
+      "lessonId": 65,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 743,
+      "eo": "Metu",
+      "fr": "Положить (повелительное накл.)",
+      "lessonId": 16,
+      "category": "Глагол"
+    },
+    {
+      "id": 744,
+      "eo": "Meze de",
+      "fr": "Посреди",
+      "lessonId": 24,
+      "category": "Выражение"
+    },
+    {
+      "id": 745,
+      "eo": "Mi",
+      "fr": "Я",
+      "lessonId": 1,
+      "category": "Местоимение"
+    },
+    {
+      "id": 746,
+      "eo": "Mia(n)",
+      "fr": "Мой / Моя",
+      "lessonId": 10,
+      "category": "Притяжательное прил."
+    },
+    {
+      "id": 747,
+      "eo": "Mikroskopo",
+      "fr": "Микроскоп",
+      "lessonId": 78,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 748,
+      "eo": "Minaci",
+      "fr": "Угрожать",
+      "lessonId": 27,
+      "category": "Глагол"
+    },
+    {
+      "id": 749,
+      "eo": "Minuto",
+      "fr": "Минута",
+      "lessonId": 41,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 750,
+      "eo": "Mirinda",
+      "fr": "Чудесный",
+      "lessonId": 36,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 751,
+      "eo": "Miro",
+      "fr": "Удивление / Изумление",
+      "lessonId": 62,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 752,
+      "eo": "Misagi",
+      "fr": "Поступать дурно",
+      "lessonId": 59,
+      "category": "Глагол"
+    },
+    {
+      "id": 753,
+      "eo": "Misas",
+      "fr": "Идти плохо / Не ладиться",
+      "lessonId": 59,
+      "category": "Глагол"
+    },
+    {
+      "id": 754,
+      "eo": "Miskompreni",
+      "fr": "Неправильно понять",
+      "lessonId": 59,
+      "category": "Глагол"
+    },
+    {
+      "id": 755,
+      "eo": "Miskonduki",
+      "fr": "Сбивать с пути / Вводить в заблуждение",
+      "lessonId": 59,
+      "category": "Глагол"
+    },
+    {
+      "id": 756,
+      "eo": "Misloki",
+      "fr": "Положить не на место",
+      "lessonId": 59,
+      "category": "Глагол"
+    },
+    {
+      "id": 757,
+      "eo": "Mispaŝi",
+      "fr": "Оступиться / Совершить ошибку",
+      "lessonId": 59,
+      "category": "Глагол"
+    },
+    {
+      "id": 758,
+      "eo": "Misuzi",
+      "fr": "Злоупотреблять",
+      "lessonId": 59,
+      "category": "Глагол"
+    },
+    {
+      "id": 759,
+      "eo": "Modifi",
+      "fr": "Изменять / Модифицировать",
+      "lessonId": 76,
+      "category": "Глагол"
+    },
+    {
+      "id": 760,
+      "eo": "Momento",
+      "fr": "Момент / Мгновение",
+      "lessonId": 31,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 761,
+      "eo": "Monato",
+      "fr": "Месяц",
+      "lessonId": 43,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 762,
+      "eo": "Mondo",
+      "fr": "Мир",
+      "lessonId": 22,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 763,
+      "eo": "Monero",
+      "fr": "Монета",
+      "lessonId": 60,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 764,
+      "eo": "Mono",
+      "fr": "Деньги",
+      "lessonId": 29,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 765,
+      "eo": "Montri",
+      "fr": "Показывать",
+      "lessonId": 29,
+      "category": "Глагол"
+    },
+    {
+      "id": 766,
+      "eo": "Montrilo",
+      "fr": "Стрелка (часов)",
+      "lessonId": 41,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 767,
+      "eo": "Morgaŭ",
+      "fr": "Завтра",
+      "lessonId": 11,
+      "category": "Наречие"
+    },
+    {
+      "id": 768,
+      "eo": "Morta",
+      "fr": "Мёртвый / Смерть",
+      "lessonId": 40,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 769,
+      "eo": "Mortiga",
+      "fr": "Смертельный(-ая)",
+      "lessonId": 79,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 770,
+      "eo": "Mortigi",
+      "fr": "Убивать",
+      "lessonId": 51,
+      "category": "Глагол"
+    },
+    {
+      "id": 771,
+      "eo": "Mortinto",
+      "fr": "Мёртвый (умерший)",
+      "lessonId": 47,
+      "category": "Существительное (причастие)"
+    },
+    {
+      "id": 772,
+      "eo": "Movi",
+      "fr": "Двигать(ся)",
+      "lessonId": 33,
+      "category": "Глагол"
+    },
+    {
+      "id": 773,
+      "eo": "Mozaiko",
+      "fr": "Мозаика",
+      "lessonId": 43,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 774,
+      "eo": "Multe (da)",
+      "fr": "Много",
+      "lessonId": 29,
+      "category": "Наречие"
+    },
+    {
+      "id": 775,
+      "eo": "Murdi",
+      "fr": "Убивать (совершать убийство)",
+      "lessonId": 47,
+      "category": "Глагол"
+    },
+    {
+      "id": 776,
+      "eo": "Murdito",
+      "fr": "Жертва (убийства)",
+      "lessonId": 47,
+      "category": "Существительное (причастие)"
+    },
+    {
+      "id": 777,
+      "eo": "Muro",
+      "fr": "Стена",
+      "lessonId": 16,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 778,
+      "eo": "Muzeo",
+      "fr": "Музей",
+      "lessonId": 3,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 779,
+      "eo": "Muzikisto",
+      "fr": "Музыкант",
+      "lessonId": 37,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 780,
+      "eo": "Muziko",
+      "fr": "Музыка",
+      "lessonId": 36,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 781,
+      "eo": "Naskiĝtago",
+      "fr": "День рождения",
+      "lessonId": 43,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 782,
+      "eo": "Naŭ",
+      "fr": "Девять",
+      "lessonId": 9,
+      "category": "Числительное"
+    },
+    {
+      "id": 783,
+      "eo": "Navigi",
+      "fr": "Плавать (на судне) / Управлять судном",
+      "lessonId": 64,
+      "category": "Глагол"
+    },
+    {
+      "id": 784,
+      "eo": "Naztuko",
+      "fr": "Носовой платок",
+      "lessonId": 51,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 785,
+      "eo": "Ne",
+      "fr": "Не (отрицание)",
+      "lessonId": 2,
+      "category": "Наречие"
+    },
+    {
+      "id": 786,
+      "eo": "Nebulo",
+      "fr": "Туман",
+      "lessonId": 62,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 787,
+      "eo": "Necesa",
+      "fr": "Необходимый",
+      "lessonId": 24,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 788,
+      "eo": "Necesa",
+      "fr": "Необходимый",
+      "lessonId": 48,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 789,
+      "eo": "Neĝero",
+      "fr": "Снежинка",
+      "lessonId": 60,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 790,
+      "eo": "Nei",
+      "fr": "Отрицать",
+      "lessonId": 81,
+      "category": "Глагол"
+    },
+    {
+      "id": 791,
+      "eo": "Nek",
+      "fr": "Ни",
+      "lessonId": 66,
+      "category": "Союз"
+    },
+    {
+      "id": 792,
+      "eo": "Neklara",
+      "fr": "Неясный / Расплывчатый",
+      "lessonId": 67,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 793,
+      "eo": "Nekredeble",
+      "fr": "Невероятно",
+      "lessonId": 20,
+      "category": "Наречие"
+    },
+    {
+      "id": 794,
+      "eo": "Nenia",
+      "fr": "Никакой",
+      "lessonId": 36,
+      "category": "Прилагательное (коррелятив)"
+    },
+    {
+      "id": 795,
+      "eo": "Nenial",
+      "fr": "Ни по какой причине",
+      "lessonId": 27,
+      "category": "Наречие"
+    },
+    {
+      "id": 796,
+      "eo": "Neniam",
+      "fr": "Никогда",
+      "lessonId": 25,
+      "category": "Наречие"
+    },
+    {
+      "id": 797,
+      "eo": "Nenie",
+      "fr": "Нигде",
+      "lessonId": 13,
+      "category": "Наречие"
+    },
+    {
+      "id": 798,
+      "eo": "Neniel",
+      "fr": "Никак / Никоим образом",
+      "lessonId": 26,
+      "category": "Наречие"
+    },
+    {
+      "id": 799,
+      "eo": "Nenien",
+      "fr": "Никуда (направление)",
+      "lessonId": 62,
+      "category": "Коррелятив"
+    },
+    {
+      "id": 800,
+      "eo": "Nenies",
+      "fr": "Никому",
+      "lessonId": 30,
+      "category": "Наречие"
+    },
+    {
+      "id": 801,
+      "eo": "Neniom",
+      "fr": "Нисколько / Ничего (количество)",
+      "lessonId": 29,
+      "category": "Наречие"
+    },
+    {
+      "id": 802,
+      "eo": "Neniu",
+      "fr": "Никто",
+      "lessonId": 15,
+      "category": "Местоимение/прил."
+    },
+    {
+      "id": 803,
+      "eo": "Nervoza",
+      "fr": "Нервный",
+      "lessonId": 5,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 804,
+      "eo": "Neŭtrala",
+      "fr": "Нейтральный",
+      "lessonId": 89,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 805,
+      "eo": "Nevideblaĵo",
+      "fr": "Невидимая вещь",
+      "lessonId": 47,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 806,
+      "eo": "Nevino",
+      "fr": "Племянница",
+      "lessonId": 87,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 807,
+      "eo": "Ni",
+      "fr": "Мы",
+      "lessonId": 4,
+      "category": "Местоимение"
+    },
+    {
+      "id": 808,
+      "eo": "Nigra",
+      "fr": "Чёрный",
+      "lessonId": 18,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 809,
+      "eo": "Nokta",
+      "fr": "Ночной",
+      "lessonId": 8,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 810,
+      "eo": "Noktgardisto",
+      "fr": "Ночной сторож",
+      "lessonId": 82,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 811,
+      "eo": "Nokto",
+      "fr": "Ночь",
+      "lessonId": 41,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 812,
+      "eo": "Noktomezo",
+      "fr": "Полночь",
+      "lessonId": 41,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 813,
+      "eo": "Nome",
+      "fr": "А именно / То есть",
+      "lessonId": 81,
+      "category": "Наречие"
+    },
+    {
+      "id": 814,
+      "eo": "Nomo",
+      "fr": "Имя / Название",
+      "lessonId": 47,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 815,
+      "eo": "Norda",
+      "fr": "Северный",
+      "lessonId": 65,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 816,
+      "eo": "Normala",
+      "fr": "Нормальный",
+      "lessonId": 36,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 817,
+      "eo": "Noto",
+      "fr": "Заметка",
+      "lessonId": 30,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 818,
+      "eo": "Nova",
+      "fr": "Новый",
+      "lessonId": 2,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 819,
+      "eo": "Novaĵo",
+      "fr": "Новость (сообщение)",
+      "lessonId": 90,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 820,
+      "eo": "Novembro",
+      "fr": "Ноябрь",
+      "lessonId": 43,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 821,
+      "eo": "Nubo",
+      "fr": "Облако / Туча",
+      "lessonId": 64,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 822,
+      "eo": "Numero",
+      "fr": "Номер",
+      "lessonId": 13,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 823,
+      "eo": "Nun",
+      "fr": "Сейчас / Теперь",
+      "lessonId": 6,
+      "category": "Наречие"
+    },
+    {
+      "id": 824,
+      "eo": "Objekto",
+      "fr": "Предмет / Объект",
+      "lessonId": 4,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 825,
+      "eo": "Oficejo",
+      "fr": "Офис / Кабинет (место)",
+      "lessonId": 16,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 826,
+      "eo": "Ok",
+      "fr": "Восемь",
+      "lessonId": 8,
+      "category": "Числительное"
+    },
+    {
+      "id": 827,
+      "eo": "Okazis",
+      "fr": "Произойти / Случиться (прош. вр.)",
+      "lessonId": 11,
+      "category": "Глагол"
+    },
+    {
+      "id": 828,
+      "eo": "Okazo(n)",
+      "fr": "Возможность / Случай",
+      "lessonId": 11,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 829,
+      "eo": "Oktobro",
+      "fr": "Октябрь",
+      "lessonId": 43,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 830,
+      "eo": "Okulo(j)",
+      "fr": "Глаз",
+      "lessonId": 6,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 831,
+      "eo": "Ol",
+      "fr": "Чем (сравнение)",
+      "lessonId": 22,
+      "category": "Союз"
+    },
+    {
+      "id": 832,
+      "eo": "Ombro",
+      "fr": "Тень",
+      "lessonId": 20,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 833,
+      "eo": "Ondo",
+      "fr": "Волна",
+      "lessonId": 64,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 834,
+      "eo": "Oni",
+      "fr": "Неопределённо-личное местоимение (соответствует русским безличным конструкциям: «говорят», «делают»)",
+      "lessonId": 64,
+      "category": "Местоимение"
+    },
+    {
+      "id": 835,
+      "eo": "Operacio",
+      "fr": "Операция (хирургическая / военная)",
+      "lessonId": 79,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 836,
+      "eo": "Ora",
+      "fr": "Золотой",
+      "lessonId": 16,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 837,
+      "eo": "Ordoni",
+      "fr": "Приказывать",
+      "lessonId": 64,
+      "category": "Глагол"
+    },
+    {
+      "id": 838,
+      "eo": "Orelo",
+      "fr": "Ухо",
+      "lessonId": 33,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 839,
+      "eo": "Paca",
+      "fr": "Мирный / Спокойный",
+      "lessonId": 88,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 840,
+      "eo": "Pacienco",
+      "fr": "Терпение",
+      "lessonId": 86,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 841,
+      "eo": "Paciento",
+      "fr": "Пациент(ка)",
+      "lessonId": 79,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 842,
+      "eo": "Paco",
+      "fr": "Мир / Покой",
+      "lessonId": 25,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 843,
+      "eo": "Pado",
+      "fr": "Тропинка",
+      "lessonId": 65,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 844,
+      "eo": "Pafado",
+      "fr": "Перестрелка",
+      "lessonId": 53,
+      "category": "Существительное (-AD-)"
+    },
+    {
+      "id": 845,
+      "eo": "Pafaĵo",
+      "fr": "Снаряд / Боеприпас",
+      "lessonId": 78,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 846,
+      "eo": "Pafi",
+      "fr": "Тянуть",
+      "lessonId": 53,
+      "category": "Глагол"
+    },
+    {
+      "id": 847,
+      "eo": "Pafilo",
+      "fr": "Огнестрельное оружие / Ружьё",
+      "lessonId": 69,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 848,
+      "eo": "Pafisto",
+      "fr": "Стрелок",
+      "lessonId": 78,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 849,
+      "eo": "Pafo",
+      "fr": "Выстрел",
+      "lessonId": 53,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 850,
+      "eo": "Paĝo",
+      "fr": "Страница",
+      "lessonId": 17,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 851,
+      "eo": "Palaco",
+      "fr": "Дворец",
+      "lessonId": 67,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 852,
+      "eo": "Paliĝi",
+      "fr": "Бледнеть",
+      "lessonId": 47,
+      "category": "Глагол"
+    },
+    {
+      "id": 853,
+      "eo": "Palpeble",
+      "fr": "Ощутимо / Явно",
+      "lessonId": 72,
+      "category": "Наречие"
+    },
+    {
+      "id": 854,
+      "eo": "Pano",
+      "fr": "Хлеб",
+      "lessonId": 25,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 855,
+      "eo": "Papero",
+      "fr": "Бумага",
+      "lessonId": 16,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 856,
+      "eo": "Parolado",
+      "fr": "Речь / Выступление",
+      "lessonId": 53,
+      "category": "Существительное (-AD-)"
+    },
+    {
+      "id": 857,
+      "eo": "Parolas",
+      "fr": "Говорит",
+      "lessonId": 3,
+      "category": "Глагол"
+    },
+    {
+      "id": 858,
+      "eo": "Parolema",
+      "fr": "Болтливый",
+      "lessonId": 58,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 859,
+      "eo": "Parto",
+      "fr": "Часть",
+      "lessonId": 39,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 860,
+      "eo": "Pasejo",
+      "fr": "Проход / Переход",
+      "lessonId": 39,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 861,
+      "eo": "Pasi",
+      "fr": "Проходить / Миновать",
+      "lessonId": 33,
+      "category": "Глагол"
+    },
+    {
+      "id": 862,
+      "eo": "Pasiĝi",
+      "fr": "Происходить / Случаться",
+      "lessonId": 50,
+      "category": "Глагол"
+    },
+    {
+      "id": 863,
+      "eo": "Pasinta",
+      "fr": "Прошлое",
+      "lessonId": 11,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 864,
+      "eo": "Pasinteco",
+      "fr": "Прошлое",
+      "lessonId": 44,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 865,
+      "eo": "Paŝadi",
+      "fr": "Шагать / Идти ровным шагом",
+      "lessonId": 65,
+      "category": "Глагол"
+    },
+    {
+      "id": 866,
+      "eo": "Paŝado",
+      "fr": "Топот шагов / Походка",
+      "lessonId": 68,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 867,
+      "eo": "Paŝo",
+      "fr": "Шаг",
+      "lessonId": 25,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 868,
+      "eo": "Paŝo",
+      "fr": "Шаг",
+      "lessonId": 48,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 869,
+      "eo": "Patro",
+      "fr": "Отец",
+      "lessonId": 30,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 870,
+      "eo": "Patrujo",
+      "fr": "Родина / Отечество",
+      "lessonId": 73,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 871,
+      "eo": "Paŭzo",
+      "fr": "Пауза / Перерыв",
+      "lessonId": 37,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 872,
+      "eo": "Peceto",
+      "fr": "Маленький кусочек",
+      "lessonId": 15,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 873,
+      "eo": "Pensado",
+      "fr": "Размышление",
+      "lessonId": 53,
+      "category": "Существительное (-AD-)"
+    },
+    {
+      "id": 874,
+      "eo": "Pensas",
+      "fr": "Думать",
+      "lessonId": 11,
+      "category": "Глагол"
+    },
+    {
+      "id": 875,
+      "eo": "Penso",
+      "fr": "Мысль",
+      "lessonId": 53,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 876,
+      "eo": "Pentraĵo",
+      "fr": "Живопись / Картина",
+      "lessonId": 39,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 877,
+      "eo": "Pentri",
+      "fr": "Рисовать / Писать красками",
+      "lessonId": 39,
+      "category": "Глагол"
+    },
+    {
+      "id": 878,
+      "eo": "Perfidi",
+      "fr": "Предавать",
+      "lessonId": 67,
+      "category": "Глагол"
+    },
+    {
+      "id": 879,
+      "eo": "Perfido",
+      "fr": "Предательство",
+      "lessonId": 67,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 880,
+      "eo": "Petas",
+      "fr": "Просить",
+      "lessonId": 14,
+      "category": "Глагол"
+    },
+    {
+      "id": 881,
+      "eo": "Peza",
+      "fr": "Тяжёлый",
+      "lessonId": 15,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 882,
+      "eo": "Pezeco",
+      "fr": "Тяжесть / Вес",
+      "lessonId": 72,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 883,
+      "eo": "Piedon",
+      "fr": "Нога / Ступня",
+      "lessonId": 32,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 884,
+      "eo": "Pinto",
+      "fr": "Кончик / Остриё",
+      "lessonId": 33,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 885,
+      "eo": "Placo",
+      "fr": "Площадь (общественная)",
+      "lessonId": 90,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 886,
+      "eo": "Plafono",
+      "fr": "Потолок",
+      "lessonId": 68,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 887,
+      "eo": "Plankon",
+      "fr": "Пол / Земля",
+      "lessonId": 4,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 888,
+      "eo": "Plano",
+      "fr": "План",
+      "lessonId": 18,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 889,
+      "eo": "Plej",
+      "fr": "Самый / Наиболее",
+      "lessonId": 22,
+      "category": "Наречие"
+    },
+    {
+      "id": 890,
+      "eo": "Plena",
+      "fr": "Полный",
+      "lessonId": 20,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 891,
+      "eo": "Plenumi",
+      "fr": "Выполнять / Наполнять",
+      "lessonId": 67,
+      "category": "Глагол"
+    },
+    {
+      "id": 892,
+      "eo": "Pli",
+      "fr": "Более / Больше",
+      "lessonId": 22,
+      "category": "Наречие"
+    },
+    {
+      "id": 893,
+      "eo": "Plori",
+      "fr": "Плакать",
+      "lessonId": 44,
+      "category": "Глагол"
+    },
+    {
+      "id": 894,
+      "eo": "Plu",
+      "fr": "Больше / Дольше (длительность)",
+      "lessonId": 64,
+      "category": "Наречие"
+    },
+    {
+      "id": 895,
+      "eo": "Plumo",
+      "fr": "Перо",
+      "lessonId": 46,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 896,
+      "eo": "Pluvado",
+      "fr": "Затяжной дождь / Продолжительный ливень",
+      "lessonId": 88,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 897,
+      "eo": "Pluvero",
+      "fr": "Капля дождя",
+      "lessonId": 60,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 898,
+      "eo": "Pluvguto",
+      "fr": "Капля дождя",
+      "lessonId": 82,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 899,
+      "eo": "Pluvmantelo",
+      "fr": "Плащ-дождевик",
+      "lessonId": 88,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 900,
+      "eo": "Po",
+      "fr": "По (распределительный предлог)",
+      "lessonId": 78,
+      "category": "Предлог"
+    },
+    {
+      "id": 901,
+      "eo": "Policano",
+      "fr": "Полицейский",
+      "lessonId": 74,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 902,
+      "eo": "Policaŭto",
+      "fr": "Полицейская машина",
+      "lessonId": 82,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 903,
+      "eo": "Polico",
+      "fr": "Полиция",
+      "lessonId": 71,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 904,
+      "eo": "Polvero",
+      "fr": "Пылинка",
+      "lessonId": 60,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 905,
+      "eo": "Polvo",
+      "fr": "Пыль",
+      "lessonId": 44,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 906,
+      "eo": "Ponto",
+      "fr": "Мост",
+      "lessonId": 32,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 907,
+      "eo": "Pordego",
+      "fr": "Ворота / Портал",
+      "lessonId": 18,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 908,
+      "eo": "Pordotenilo",
+      "fr": "Дверная ручка",
+      "lessonId": 82,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 909,
+      "eo": "Por ke",
+      "fr": "Чтобы",
+      "lessonId": 31,
+      "category": "Союз"
+    },
+    {
+      "id": 910,
+      "eo": "Portas",
+      "fr": "Нести / Носить",
+      "lessonId": 18,
+      "category": "Глагол"
+    },
+    {
+      "id": 911,
+      "eo": "Portreto",
+      "fr": "Портрет",
+      "lessonId": 55,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 912,
+      "eo": "Post",
+      "fr": "После",
+      "lessonId": 41,
+      "category": "Предлог"
+    },
+    {
+      "id": 913,
+      "eo": "Poste",
+      "fr": "После",
+      "lessonId": 11,
+      "category": "Наречие"
+    },
+    {
+      "id": 914,
+      "eo": "Posten",
+      "fr": "Назад",
+      "lessonId": 62,
+      "category": "Наречие"
+    },
+    {
+      "id": 915,
+      "eo": "Post kiam",
+      "fr": "После того как",
+      "lessonId": 80,
+      "category": "Выражение"
+    },
+    {
+      "id": 916,
+      "eo": "Posttagmezo",
+      "fr": "Вторая половина дня / После полудня",
+      "lessonId": 41,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 917,
+      "eo": "Postuli",
+      "fr": "Требовать",
+      "lessonId": 85,
+      "category": "Глагол"
+    },
+    {
+      "id": 918,
+      "eo": "Poŝlampo",
+      "fr": "Карманный фонарик",
+      "lessonId": 69,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 919,
+      "eo": "Poŝo",
+      "fr": "Карман",
+      "lessonId": 12,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 920,
+      "eo": "Poŝtmarko",
+      "fr": "Почтовая марка",
+      "lessonId": 87,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 921,
+      "eo": "Poŝto",
+      "fr": "Почта",
+      "lessonId": 87,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 922,
+      "eo": "Potenco",
+      "fr": "Мощь / Сила",
+      "lessonId": 27,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 923,
+      "eo": "Povo",
+      "fr": "Мочь",
+      "lessonId": 30,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 924,
+      "eo": "Povus",
+      "fr": "Мог бы",
+      "lessonId": 38,
+      "category": "Глагол (условное накл.)"
+    },
+    {
+      "id": 925,
+      "eo": "Praavo",
+      "fr": "Прадед",
+      "lessonId": 73,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 926,
+      "eo": "Prago",
+      "fr": "Прага",
+      "lessonId": 90,
+      "category": "Имя собственное"
+    },
+    {
+      "id": 927,
+      "eo": "Pratempo",
+      "fr": "Древние времена / Предыстория",
+      "lessonId": 73,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 928,
+      "eo": "Prava",
+      "fr": "Быть правым",
+      "lessonId": 5,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 929,
+      "eo": "Precipe",
+      "fr": "Особенно / Главным образом",
+      "lessonId": 86,
+      "category": "Наречие"
+    },
+    {
+      "id": 930,
+      "eo": "Precize",
+      "fr": "Точно / Именно",
+      "lessonId": 24,
+      "category": "Наречие"
+    },
+    {
+      "id": 931,
+      "eo": "Preferi",
+      "fr": "Предпочитать",
+      "lessonId": 32,
+      "category": "Глагол"
+    },
+    {
+      "id": 932,
+      "eo": "Preĝejo",
+      "fr": "Церковь",
+      "lessonId": 74,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 933,
+      "eo": "Premu",
+      "fr": "Нажать (повелительное накл.)",
+      "lessonId": 16,
+      "category": "Глагол"
+    },
+    {
+      "id": 934,
+      "eo": "Preni",
+      "fr": "Брать",
+      "lessonId": 48,
+      "category": "Глагол"
+    },
+    {
+      "id": 935,
+      "eo": "Prenis",
+      "fr": "Взять (прош. вр.)",
+      "lessonId": 11,
+      "category": "Глагол"
+    },
+    {
+      "id": 936,
+      "eo": "Preskaŭ",
+      "fr": "Почти",
+      "lessonId": 25,
+      "category": "Наречие"
+    },
+    {
+      "id": 937,
+      "eo": "Preta",
+      "fr": "Готовый",
+      "lessonId": 3,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 938,
+      "eo": "Preteksto",
+      "fr": "Предлог / Отговорка",
+      "lessonId": 81,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 939,
+      "eo": "Pri",
+      "fr": "О / Насчёт",
+      "lessonId": 39,
+      "category": "Предлог"
+    },
+    {
+      "id": 940,
+      "eo": "Pridemandi",
+      "fr": "Допрашивать / Расспрашивать",
+      "lessonId": 76,
+      "category": "Глагол"
+    },
+    {
+      "id": 941,
+      "eo": "Princino",
+      "fr": "Принцесса",
+      "lessonId": 36,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 942,
+      "eo": "Printempo",
+      "fr": "Весна",
+      "lessonId": 43,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 943,
+      "eo": "Priskribo",
+      "fr": "Описание",
+      "lessonId": 40,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 944,
+      "eo": "Profitegulo",
+      "fr": "Крупный делец / Хапуга",
+      "lessonId": 82,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 945,
+      "eo": "Proksimiĝi",
+      "fr": "Приближаться",
+      "lessonId": 48,
+      "category": "Глагол"
+    },
+    {
+      "id": 946,
+      "eo": "Proksimume",
+      "fr": "Около / Приблизительно",
+      "lessonId": 29,
+      "category": "Наречие"
+    },
+    {
+      "id": 947,
+      "eo": "Prokuroro",
+      "fr": "Прокурор",
+      "lessonId": 85,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 948,
+      "eo": "Propra",
+      "fr": "Чистый / Чистая",
+      "lessonId": 30,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 949,
+      "eo": "Protekto",
+      "fr": "Защита",
+      "lessonId": 83,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 950,
+      "eo": "Pro tio, ke",
+      "fr": "Потому что / Из-за того что",
+      "lessonId": 71,
+      "category": "Союзное выражение"
+    },
+    {
+      "id": 951,
+      "eo": "Protokolo",
+      "fr": "Протокол",
+      "lessonId": 76,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 952,
+      "eo": "Proverbo",
+      "fr": "Пословица",
+      "lessonId": 88,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 953,
+      "eo": "Provos",
+      "fr": "Пытаться / Пробовать",
+      "lessonId": 13,
+      "category": "Глагол"
+    },
+    {
+      "id": 954,
+      "eo": "Prudenta",
+      "fr": "Осторожный",
+      "lessonId": 31,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 955,
+      "eo": "Pruvaĵo",
+      "fr": "Улика / Вещественное доказательство",
+      "lessonId": 78,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 956,
+      "eo": "Pruvi",
+      "fr": "Доказывать",
+      "lessonId": 67,
+      "category": "Глагол"
+    },
+    {
+      "id": 957,
+      "eo": "Pruvo",
+      "fr": "Доказательство",
+      "lessonId": 67,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 958,
+      "eo": "Publiko",
+      "fr": "Публика (зрители)",
+      "lessonId": 86,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 959,
+      "eo": "Pulso",
+      "fr": "Пульс",
+      "lessonId": 79,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 960,
+      "eo": "Pulvo",
+      "fr": "Порох",
+      "lessonId": 78,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 961,
+      "eo": "Puno",
+      "fr": "Наказание / Кара",
+      "lessonId": 85,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 962,
+      "eo": "Pura",
+      "fr": "Чистый / Чистая",
+      "lessonId": 4,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 963,
+      "eo": "Purigi",
+      "fr": "Чистить / Очищать",
+      "lessonId": 51,
+      "category": "Глагол"
+    },
+    {
+      "id": 964,
+      "eo": "Puŝi",
+      "fr": "Толкать",
+      "lessonId": 26,
+      "category": "Глагол"
+    },
+    {
+      "id": 965,
+      "eo": "Putra",
+      "fr": "Гнилой",
+      "lessonId": 32,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 966,
+      "eo": "Radiko",
+      "fr": "Корень (слова / дерева)",
+      "lessonId": 89,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 967,
+      "eo": "Radio",
+      "fr": "Радио / Рация",
+      "lessonId": 13,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 968,
+      "eo": "Rajti",
+      "fr": "Иметь право",
+      "lessonId": 75,
+      "category": "Глагол"
+    },
+    {
+      "id": 969,
+      "eo": "Rajto(n)",
+      "fr": "Прямой / Право",
+      "lessonId": 10,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 970,
+      "eo": "Rakontanto",
+      "fr": "Рассказчик",
+      "lessonId": 46,
+      "category": "Существительное (причастие)"
+    },
+    {
+      "id": 971,
+      "eo": "Rakonti",
+      "fr": "Рассказывать",
+      "lessonId": 46,
+      "category": "Глагол"
+    },
+    {
+      "id": 972,
+      "eo": "Rampi",
+      "fr": "Ползти",
+      "lessonId": 69,
+      "category": "Глагол"
+    },
+    {
+      "id": 973,
+      "eo": "Rando",
+      "fr": "Край / Выступ",
+      "lessonId": 69,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 974,
+      "eo": "Rapidaj",
+      "fr": "Быстрые",
+      "lessonId": 4,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 975,
+      "eo": "Rapidigi",
+      "fr": "Ускорять",
+      "lessonId": 51,
+      "category": "Глагол"
+    },
+    {
+      "id": 976,
+      "eo": "Reala",
+      "fr": "Реальный / Подлинный",
+      "lessonId": 72,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 977,
+      "eo": "Rebrili",
+      "fr": "Отражать",
+      "lessonId": 52,
+      "category": "Глагол"
+    },
+    {
+      "id": 978,
+      "eo": "Redoni",
+      "fr": "Возвращать / Отдавать",
+      "lessonId": 52,
+      "category": "Глагол"
+    },
+    {
+      "id": 979,
+      "eo": "Reflekto",
+      "fr": "Отражение",
+      "lessonId": 36,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 980,
+      "eo": "Regulo",
+      "fr": "Правило / Регламент",
+      "lessonId": 86,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 981,
+      "eo": "Reiri",
+      "fr": "Возвращаться",
+      "lessonId": 52,
+      "category": "Глагол"
+    },
+    {
+      "id": 982,
+      "eo": "Rekompenco",
+      "fr": "Награда / Вознаграждение",
+      "lessonId": 86,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 983,
+      "eo": "Rekta",
+      "fr": "Прямой",
+      "lessonId": 29,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 984,
+      "eo": "Rekte",
+      "fr": "Прямо / Непосредственно",
+      "lessonId": 61,
+      "category": "Наречие"
+    },
+    {
+      "id": 985,
+      "eo": "Relegadi",
+      "fr": "Перечитывать неоднократно / регулярно",
+      "lessonId": 88,
+      "category": "Глагол"
+    },
+    {
+      "id": 986,
+      "eo": "Relegi",
+      "fr": "Перечитывать",
+      "lessonId": 52,
+      "category": "Глагол"
+    },
+    {
+      "id": 987,
+      "eo": "Relikvujo",
+      "fr": "Реликварий",
+      "lessonId": 74,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 988,
+      "eo": "Remi",
+      "fr": "Грести",
+      "lessonId": 64,
+      "category": "Глагол"
+    },
+    {
+      "id": 989,
+      "eo": "Renaskiĝi",
+      "fr": "Возродиться / Родиться заново",
+      "lessonId": 52,
+      "category": "Глагол"
+    },
+    {
+      "id": 990,
+      "eo": "Renkonti",
+      "fr": "Встречать",
+      "lessonId": 52,
+      "category": "Глагол"
+    },
+    {
+      "id": 991,
+      "eo": "Resaniĝi",
+      "fr": "Выздоравливать (неперех.)",
+      "lessonId": 50,
+      "category": "Глагол"
+    },
+    {
+      "id": 992,
+      "eo": "Resaniĝo",
+      "fr": "Выздоровление",
+      "lessonId": 79,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 993,
+      "eo": "Respondi",
+      "fr": "Отвечать",
+      "lessonId": 27,
+      "category": "Глагол"
+    },
+    {
+      "id": 994,
+      "eo": "Resti",
+      "fr": "Оставаться",
+      "lessonId": 26,
+      "category": "Глагол"
+    },
+    {
+      "id": 995,
+      "eo": "Reto",
+      "fr": "Сеть",
+      "lessonId": 68,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 996,
+      "eo": "Reveni",
+      "fr": "Возвращаться (приходить назад)",
+      "lessonId": 52,
+      "category": "Глагол"
+    },
+    {
+      "id": 997,
+      "eo": "Revidi",
+      "fr": "Увидеть снова",
+      "lessonId": 52,
+      "category": "Глагол"
+    },
+    {
+      "id": 998,
+      "eo": "Revolvero",
+      "fr": "Револьвер",
+      "lessonId": 24,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 999,
+      "eo": "Riĉulo",
+      "fr": "Богатый (о чел.)",
+      "lessonId": 17,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1000,
+      "eo": "Ridar",
+      "fr": "Смеяться",
+      "lessonId": 20,
+      "category": "Глагол"
+    },
+    {
+      "id": 1001,
+      "eo": "Ridinda",
+      "fr": "Смешной / Смехотворный",
+      "lessonId": 23,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1002,
+      "eo": "Rifuĝejo",
+      "fr": "Убежище / Логово",
+      "lessonId": 67,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1003,
+      "eo": "Rifuĝo",
+      "fr": "Убежище",
+      "lessonId": 25,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1004,
+      "eo": "Rigardas",
+      "fr": "Смотрит",
+      "lessonId": 4,
+      "category": "Глагол"
+    },
+    {
+      "id": 1005,
+      "eo": "Rigardo",
+      "fr": "Взгляд",
+      "lessonId": 40,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1006,
+      "eo": "Rilati (al)",
+      "fr": "Относиться к / Касаться",
+      "lessonId": 72,
+      "category": "Глагол"
+    },
+    {
+      "id": 1007,
+      "eo": "Ripetado",
+      "fr": "Повторение",
+      "lessonId": 37,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1008,
+      "eo": "Ripozo",
+      "fr": "Отдых",
+      "lessonId": 88,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1009,
+      "eo": "Riproĉi",
+      "fr": "Упрекать",
+      "lessonId": 81,
+      "category": "Глагол"
+    },
+    {
+      "id": 1010,
+      "eo": "Rivero",
+      "fr": "Река",
+      "lessonId": 17,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1011,
+      "eo": "Robo",
+      "fr": "Платье",
+      "lessonId": 36,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1012,
+      "eo": "Roko",
+      "fr": "Скала / Утёс",
+      "lessonId": 64,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1013,
+      "eo": "Rompi",
+      "fr": "Ломать / Разбивать",
+      "lessonId": 45,
+      "category": "Глагол"
+    },
+    {
+      "id": 1014,
+      "eo": "Rompiĝas",
+      "fr": "Ломаться / Разбиваться",
+      "lessonId": 32,
+      "category": "Глагол"
+    },
+    {
+      "id": 1015,
+      "eo": "Rompita",
+      "fr": "Сломанный / Разбитый",
+      "lessonId": 45,
+      "category": "Прилагательное (страд. прич.)"
+    },
+    {
+      "id": 1016,
+      "eo": "Ronda",
+      "fr": "Круглый(-ая)",
+      "lessonId": 71,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1017,
+      "eo": "Ruĝa",
+      "fr": "Красный",
+      "lessonId": 50,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1018,
+      "eo": "Ruĝiĝi",
+      "fr": "Краснеть",
+      "lessonId": 50,
+      "category": "Глагол"
+    },
+    {
+      "id": 1019,
+      "eo": "Rustita",
+      "fr": "Ржавый / Проржавевший",
+      "lessonId": 66,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1020,
+      "eo": "Sabato",
+      "fr": "Суббота",
+      "lessonId": 43,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1021,
+      "eo": "Sablo",
+      "fr": "Песок",
+      "lessonId": 45,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1022,
+      "eo": "Sablohorloĝo",
+      "fr": "Песочные часы",
+      "lessonId": 45,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1023,
+      "eo": "Saĝa",
+      "fr": "Мудрый",
+      "lessonId": 20,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1024,
+      "eo": "Saĝo",
+      "fr": "Мудрость",
+      "lessonId": 38,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1025,
+      "eo": "Sako",
+      "fr": "Мешок / Сумка",
+      "lessonId": 18,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1026,
+      "eo": "Sakstrato",
+      "fr": "Тупик",
+      "lessonId": 54,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1027,
+      "eo": "Saleta",
+      "fr": "Солёный",
+      "lessonId": 61,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1028,
+      "eo": "Saloni",
+      "fr": "Прыгать",
+      "lessonId": 19,
+      "category": "Глагол"
+    },
+    {
+      "id": 1029,
+      "eo": "Salono",
+      "fr": "Гостиная / Зал",
+      "lessonId": 4,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1030,
+      "eo": "Salti",
+      "fr": "Прыгать",
+      "lessonId": 48,
+      "category": "Глагол"
+    },
+    {
+      "id": 1031,
+      "eo": "Saluti",
+      "fr": "Приветствовать",
+      "lessonId": 87,
+      "category": "Глагол"
+    },
+    {
+      "id": 1032,
+      "eo": "Saluton",
+      "fr": "Привет / Приветствие",
+      "lessonId": 1,
+      "category": "Приветствие"
+    },
+    {
+      "id": 1033,
+      "eo": "Sama",
+      "fr": "Тот же / Одинаковый",
+      "lessonId": 71,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1034,
+      "eo": "Samtempe",
+      "fr": "Одновременно / В то же время",
+      "lessonId": 48,
+      "category": "Наречие"
+    },
+    {
+      "id": 1035,
+      "eo": "Sangi",
+      "fr": "Кровоточить",
+      "lessonId": 75,
+      "category": "Глагол"
+    },
+    {
+      "id": 1036,
+      "eo": "Sangmakulo",
+      "fr": "Пятно крови",
+      "lessonId": 82,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1037,
+      "eo": "Sango",
+      "fr": "Кровь",
+      "lessonId": 46,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1038,
+      "eo": "Sanigi",
+      "fr": "Лечить / Исцелять (перех.)",
+      "lessonId": 51,
+      "category": "Глагол"
+    },
+    {
+      "id": 1039,
+      "eo": "Sankta",
+      "fr": "Священный(-ая) / Святой(-ая)",
+      "lessonId": 74,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1040,
+      "eo": "Savi",
+      "fr": "Спасать",
+      "lessonId": 64,
+      "category": "Глагол"
+    },
+    {
+      "id": 1041,
+      "eo": "Saviĝi",
+      "fr": "Спастись / Сбежать",
+      "lessonId": 68,
+      "category": "Глагол"
+    },
+    {
+      "id": 1042,
+      "eo": "Savita",
+      "fr": "Спасённый(-ая)",
+      "lessonId": 75,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1043,
+      "eo": "Sciigi",
+      "fr": "Уведомлять / Объявлять",
+      "lessonId": 86,
+      "category": "Глагол"
+    },
+    {
+      "id": 1044,
+      "eo": "Scio",
+      "fr": "Знание (сущ.)",
+      "lessonId": 38,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1045,
+      "eo": "Scios",
+      "fr": "Знать (буд. вр.)",
+      "lessonId": 12,
+      "category": "Глагол"
+    },
+    {
+      "id": 1046,
+      "eo": "Se",
+      "fr": "Если",
+      "lessonId": 38,
+      "category": "Союз"
+    },
+    {
+      "id": 1047,
+      "eo": "Seĝo(n)",
+      "fr": "Стул",
+      "lessonId": 9,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1048,
+      "eo": "Seka",
+      "fr": "Сухой",
+      "lessonId": 25,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1049,
+      "eo": "Sekreta(j)(n)",
+      "fr": "Тайна / Секрет",
+      "lessonId": 10,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1050,
+      "eo": "Sekreto",
+      "fr": "Секрет / Тайна (сущ.)",
+      "lessonId": 40,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1051,
+      "eo": "Sekundo",
+      "fr": "Секунда",
+      "lessonId": 41,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1052,
+      "eo": "Sekura",
+      "fr": "Надёжный / Уверенный",
+      "lessonId": 5,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1053,
+      "eo": "Sekure",
+      "fr": "Безопасно / Надёжно",
+      "lessonId": 69,
+      "category": "Наречие"
+    },
+    {
+      "id": 1054,
+      "eo": "Sekureco",
+      "fr": "Безопасность",
+      "lessonId": 86,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1055,
+      "eo": "Sekvi",
+      "fr": "Следовать",
+      "lessonId": 48,
+      "category": "Глагол"
+    },
+    {
+      "id": 1056,
+      "eo": "Sekvi",
+      "fr": "Следовать",
+      "lessonId": 31,
+      "category": "Глагол"
+    },
+    {
+      "id": 1057,
+      "eo": "Semajno",
+      "fr": "Неделя",
+      "lessonId": 43,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1058,
+      "eo": "Sen",
+      "fr": "Без",
+      "lessonId": 74,
+      "category": "Предлог"
+    },
+    {
+      "id": 1059,
+      "eo": "Senarmigi",
+      "fr": "Обезоруживать",
+      "lessonId": 83,
+      "category": "Глагол"
+    },
+    {
+      "id": 1060,
+      "eo": "Sendi",
+      "fr": "Отправлять / Посылать",
+      "lessonId": 47,
+      "category": "Глагол"
+    },
+    {
+      "id": 1061,
+      "eo": "Sendilo",
+      "fr": "Передатчик",
+      "lessonId": 71,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1062,
+      "eo": "Sendito",
+      "fr": "Посланный / Отправленный",
+      "lessonId": 47,
+      "category": "Существительное (причастие)"
+    },
+    {
+      "id": 1063,
+      "eo": "Senespera",
+      "fr": "Отчаявшийся(-ая) / Безнадёжный",
+      "lessonId": 67,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1064,
+      "eo": "Senfina",
+      "fr": "Бесконечный",
+      "lessonId": 37,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1065,
+      "eo": "Senkulpa",
+      "fr": "Невиновный",
+      "lessonId": 9,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1066,
+      "eo": "Senkulpeco",
+      "fr": "Невиновность",
+      "lessonId": 80,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1067,
+      "eo": "Senkuraĝa",
+      "fr": "Малодушный / Упавший духом",
+      "lessonId": 67,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1068,
+      "eo": "Senluma",
+      "fr": "Без света / Тёмный",
+      "lessonId": 89,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1069,
+      "eo": "Senmaskigi",
+      "fr": "Разоблачать",
+      "lessonId": 81,
+      "category": "Глагол"
+    },
+    {
+      "id": 1070,
+      "eo": "Senpage",
+      "fr": "Бесплатно",
+      "lessonId": 29,
+      "category": "Наречие"
+    },
+    {
+      "id": 1071,
+      "eo": "Sentaŭga",
+      "fr": "Бесполезный / Никчёмный",
+      "lessonId": 66,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1072,
+      "eo": "Sep",
+      "fr": "Семь",
+      "lessonId": 7,
+      "category": "Числительное"
+    },
+    {
+      "id": 1073,
+      "eo": "Septembro",
+      "fr": "Сентябрь",
+      "lessonId": 43,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1074,
+      "eo": "Serĉas",
+      "fr": "Ищет",
+      "lessonId": 4,
+      "category": "Глагол"
+    },
+    {
+      "id": 1075,
+      "eo": "Serĉinda",
+      "fr": "Достойный поиска",
+      "lessonId": 57,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1076,
+      "eo": "Seruro",
+      "fr": "Замок",
+      "lessonId": 22,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1077,
+      "eo": "Servisto",
+      "fr": "Слуга",
+      "lessonId": 17,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1078,
+      "eo": "Ses",
+      "fr": "Шесть",
+      "lessonId": 6,
+      "category": "Числительное"
+    },
+    {
+      "id": 1079,
+      "eo": "Severa",
+      "fr": "Суровый / Строгий",
+      "lessonId": 26,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1080,
+      "eo": "Sezono",
+      "fr": "Время года / Сезон",
+      "lessonId": 43,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1081,
+      "eo": "Sia",
+      "fr": "Свой (возвратное)",
+      "lessonId": 32,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1082,
+      "eo": "Sidos",
+      "fr": "Сидеть",
+      "lessonId": 11,
+      "category": "Глагол"
+    },
+    {
+      "id": 1083,
+      "eo": "Sigeli",
+      "fr": "Опечатывать / Запечатывать",
+      "lessonId": 76,
+      "category": "Глагол"
+    },
+    {
+      "id": 1084,
+      "eo": "Sigelilo",
+      "fr": "Печать / Штамп",
+      "lessonId": 74,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1085,
+      "eo": "Sigelita",
+      "fr": "Запечатанный(-ая)",
+      "lessonId": 74,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1086,
+      "eo": "Signalo",
+      "fr": "Сигнал",
+      "lessonId": 71,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1087,
+      "eo": "Signifi",
+      "fr": "Значить / Означать",
+      "lessonId": 30,
+      "category": "Глагол"
+    },
+    {
+      "id": 1088,
+      "eo": "Signo",
+      "fr": "Знак / Метка",
+      "lessonId": 62,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1089,
+      "eo": "Silenta",
+      "fr": "Тихий / Молчаливый",
+      "lessonId": 31,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1090,
+      "eo": "Silentis",
+      "fr": "Молчать / Замолчать (прош. вр.)",
+      "lessonId": 11,
+      "category": "Глагол"
+    },
+    {
+      "id": 1091,
+      "eo": "Silento",
+      "fr": "Тишина",
+      "lessonId": 38,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1092,
+      "eo": "Simila",
+      "fr": "Похожий",
+      "lessonId": 14,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1093,
+      "eo": "Simple",
+      "fr": "Просто",
+      "lessonId": 26,
+      "category": "Наречие"
+    },
+    {
+      "id": 1094,
+      "eo": "Simptomo",
+      "fr": "Симптом",
+      "lessonId": 79,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1095,
+      "eo": "Sincera",
+      "fr": "Искренний(-яя)",
+      "lessonId": 87,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1096,
+      "eo": "Singarda",
+      "fr": "Осторожный",
+      "lessonId": 19,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1097,
+      "eo": "Singardema",
+      "fr": "Осторожный",
+      "lessonId": 58,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1098,
+      "eo": "Sireno",
+      "fr": "Сирена",
+      "lessonId": 73,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1099,
+      "eo": "Siringo",
+      "fr": "Шприц",
+      "lessonId": 79,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1100,
+      "eo": "Si (Sin)",
+      "fr": "Себя (возвратное)",
+      "lessonId": 32,
+      "category": "Местоимение"
+    },
+    {
+      "id": 1101,
+      "eo": "Sistemo",
+      "fr": "Система",
+      "lessonId": 89,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1102,
+      "eo": "Skatolo(j)(n)",
+      "fr": "Коробка / Шкатулка",
+      "lessonId": 13,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1103,
+      "eo": "Skribaĉo",
+      "fr": "Каракули",
+      "lessonId": 67,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1104,
+      "eo": "Skribaĵo",
+      "fr": "Надпись",
+      "lessonId": 58,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1105,
+      "eo": "Skribaĵo",
+      "fr": "Надпись",
+      "lessonId": 34,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1106,
+      "eo": "Skribo",
+      "fr": "Письмо / Написание",
+      "lessonId": 30,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1107,
+      "eo": "Skribotablo",
+      "fr": "Письменный стол",
+      "lessonId": 46,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1108,
+      "eo": "Skui",
+      "fr": "Трясти / Качать",
+      "lessonId": 90,
+      "category": "Глагол"
+    },
+    {
+      "id": 1109,
+      "eo": "Smeraldo",
+      "fr": "Изумруд",
+      "lessonId": 1,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1110,
+      "eo": "Sojlo",
+      "fr": "Порог",
+      "lessonId": 72,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1111,
+      "eo": "Sola(j)",
+      "fr": "Один / Одинокий",
+      "lessonId": 14,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1112,
+      "eo": "Solena",
+      "fr": "Торжественный(-ая)",
+      "lessonId": 86,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1113,
+      "eo": "Solida",
+      "fr": "Прочный / Твёрдый",
+      "lessonId": 32,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1114,
+      "eo": "Solvi",
+      "fr": "Решать / Раскрывать (загадку)",
+      "lessonId": 81,
+      "category": "Глагол"
+    },
+    {
+      "id": 1115,
+      "eo": "Somero",
+      "fr": "Лето",
+      "lessonId": 43,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1116,
+      "eo": "Sonĝi",
+      "fr": "Видеть сны / Мечтать",
+      "lessonId": 33,
+      "category": "Глагол"
+    },
+    {
+      "id": 1117,
+      "eo": "Sono",
+      "fr": "Звук",
+      "lessonId": 44,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1118,
+      "eo": "Sonori",
+      "fr": "Звонить / Звенеть",
+      "lessonId": 90,
+      "category": "Глагол"
+    },
+    {
+      "id": 1119,
+      "eo": "Speguli",
+      "fr": "Отражать / Зеркалить",
+      "lessonId": 72,
+      "category": "Глагол"
+    },
+    {
+      "id": 1120,
+      "eo": "Spegulo",
+      "fr": "Зеркало",
+      "lessonId": 36,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1121,
+      "eo": "Spioni",
+      "fr": "Шпионить / Выслеживать",
+      "lessonId": 69,
+      "category": "Глагол"
+    },
+    {
+      "id": 1122,
+      "eo": "Spirado",
+      "fr": "Дыхание",
+      "lessonId": 53,
+      "category": "Существительное (-AD-)"
+    },
+    {
+      "id": 1123,
+      "eo": "Spiri",
+      "fr": "Дышать",
+      "lessonId": 48,
+      "category": "Глагол"
+    },
+    {
+      "id": 1124,
+      "eo": "Spiri",
+      "fr": "Дышать",
+      "lessonId": 24,
+      "category": "Глагол"
+    },
+    {
+      "id": 1125,
+      "eo": "Splenda",
+      "fr": "Великолепный / Роскошный",
+      "lessonId": 75,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1126,
+      "eo": "Spuri",
+      "fr": "Выслеживать / Идти по следу",
+      "lessonId": 78,
+      "category": "Глагол"
+    },
+    {
+      "id": 1127,
+      "eo": "Spuro(j)(n)",
+      "fr": "След",
+      "lessonId": 11,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1128,
+      "eo": "Stari",
+      "fr": "Стоять",
+      "lessonId": 31,
+      "category": "Глагол"
+    },
+    {
+      "id": 1129,
+      "eo": "Stariĝi",
+      "fr": "Вставать / Подниматься на ноги",
+      "lessonId": 82,
+      "category": "Глагол"
+    },
+    {
+      "id": 1130,
+      "eo": "Statuo",
+      "fr": "Статуя",
+      "lessonId": 45,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1131,
+      "eo": "Stelaro",
+      "fr": "Созвездие / Звёздное небо",
+      "lessonId": 64,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1132,
+      "eo": "Stelo",
+      "fr": "Звезда",
+      "lessonId": 12,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1133,
+      "eo": "Stipendio",
+      "fr": "Стипендия",
+      "lessonId": 87,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1134,
+      "eo": "Stranga(j)",
+      "fr": "Странный",
+      "lessonId": 6,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1135,
+      "eo": "Stratangulo",
+      "fr": "Угол улицы",
+      "lessonId": 82,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1136,
+      "eo": "Studinda",
+      "fr": "Достойный изучения",
+      "lessonId": 57,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1137,
+      "eo": "Sub",
+      "fr": "Под",
+      "lessonId": 16,
+      "category": "Предлог"
+    },
+    {
+      "id": 1138,
+      "eo": "Subite",
+      "fr": "Внезапно",
+      "lessonId": 32,
+      "category": "Наречие"
+    },
+    {
+      "id": 1139,
+      "eo": "Subskribi",
+      "fr": "Подписывать",
+      "lessonId": 80,
+      "category": "Глагол"
+    },
+    {
+      "id": 1140,
+      "eo": "Subskribo",
+      "fr": "Подпись",
+      "lessonId": 80,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1141,
+      "eo": "Subteni",
+      "fr": "Поддерживать",
+      "lessonId": 87,
+      "category": "Глагол"
+    },
+    {
+      "id": 1142,
+      "eo": "Subtera",
+      "fr": "Подземный(-ая)",
+      "lessonId": 67,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1143,
+      "eo": "Suferi",
+      "fr": "Страдать",
+      "lessonId": 51,
+      "category": "Глагол"
+    },
+    {
+      "id": 1144,
+      "eo": "Suferigi",
+      "fr": "Заставлять страдать / Мучить",
+      "lessonId": 51,
+      "category": "Глагол"
+    },
+    {
+      "id": 1145,
+      "eo": "Sufiĉe (da)",
+      "fr": "Достаточно",
+      "lessonId": 29,
+      "category": "Наречие"
+    },
+    {
+      "id": 1146,
+      "eo": "Sukcesi",
+      "fr": "Преуспеть / Получиться",
+      "lessonId": 33,
+      "category": "Глагол"
+    },
+    {
+      "id": 1147,
+      "eo": "Sukceso",
+      "fr": "Успех / Удача",
+      "lessonId": 66,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1148,
+      "eo": "Suno",
+      "fr": "Солнце",
+      "lessonId": 88,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1149,
+      "eo": "Super",
+      "fr": "Над / Поверх",
+      "lessonId": 16,
+      "category": "Предлог"
+    },
+    {
+      "id": 1150,
+      "eo": "Supren",
+      "fr": "Вверх",
+      "lessonId": 62,
+      "category": "Наречие"
+    },
+    {
+      "id": 1151,
+      "eo": "Sur",
+      "fr": "На",
+      "lessonId": 5,
+      "category": "Предлог"
+    },
+    {
+      "id": 1152,
+      "eo": "Suspektato",
+      "fr": "Подозреваемый (подозреваемое лицо)",
+      "lessonId": 76,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1153,
+      "eo": "Suspektinda",
+      "fr": "Подозрительный / Подозреваемый",
+      "lessonId": 13,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1154,
+      "eo": "Suspekto",
+      "fr": "Подозрение",
+      "lessonId": 11,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1155,
+      "eo": "Svislando",
+      "fr": "Швейцария",
+      "lessonId": 71,
+      "category": "Имя собственное"
+    },
+    {
+      "id": 1156,
+      "eo": "Ŝajni",
+      "fr": "Казаться",
+      "lessonId": 26,
+      "category": "Глагол"
+    },
+    {
+      "id": 1157,
+      "eo": "Ŝajnigi",
+      "fr": "Делать вид / Притворяться",
+      "lessonId": 72,
+      "category": "Глагол"
+    },
+    {
+      "id": 1158,
+      "eo": "Ŝanĝi",
+      "fr": "Менять",
+      "lessonId": 30,
+      "category": "Глагол"
+    },
+    {
+      "id": 1159,
+      "eo": "Ŝanĝiĝi",
+      "fr": "Меняться (неперех.)",
+      "lessonId": 50,
+      "category": "Глагол"
+    },
+    {
+      "id": 1160,
+      "eo": "Ŝanĝo",
+      "fr": "Изменение / Перемена",
+      "lessonId": 50,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1161,
+      "eo": "Ŝi",
+      "fr": "Она (о человеке)",
+      "lessonId": 2,
+      "category": "Местоимение"
+    },
+    {
+      "id": 1162,
+      "eo": "Ŝildo",
+      "fr": "Щит",
+      "lessonId": 83,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1163,
+      "eo": "Ŝiparo",
+      "fr": "Флот",
+      "lessonId": 60,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1164,
+      "eo": "Ŝipestro",
+      "fr": "Капитан корабля",
+      "lessonId": 73,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1165,
+      "eo": "Ŝipeto",
+      "fr": "Лодка / Небольшое судно",
+      "lessonId": 62,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1166,
+      "eo": "Ŝipo",
+      "fr": "Корабль / Судно",
+      "lessonId": 62,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1167,
+      "eo": "Ŝiri",
+      "fr": "Разорвать / Порвать",
+      "lessonId": 54,
+      "category": "Глагол"
+    },
+    {
+      "id": 1168,
+      "eo": "Ŝlosila",
+      "fr": "Ключ",
+      "lessonId": 16,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1169,
+      "eo": "Ŝlosilaro",
+      "fr": "Связка ключей",
+      "lessonId": 60,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1170,
+      "eo": "Ŝlosita",
+      "fr": "Запертый на засов / Замкнутый",
+      "lessonId": 26,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1171,
+      "eo": "Ŝnuro",
+      "fr": "Верёвка",
+      "lessonId": 32,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1172,
+      "eo": "Ŝranketo",
+      "fr": "Сейф / Небольшой шкафчик",
+      "lessonId": 71,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1173,
+      "eo": "Ŝranko",
+      "fr": "Шкаф",
+      "lessonId": 68,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1174,
+      "eo": "Ŝtala",
+      "fr": "Стальной(-ая)",
+      "lessonId": 71,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1175,
+      "eo": "Ŝteli",
+      "fr": "Красть / Похищать",
+      "lessonId": 68,
+      "category": "Глагол"
+    },
+    {
+      "id": 1176,
+      "eo": "Ŝtelisto",
+      "fr": "Вор",
+      "lessonId": 11,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1177,
+      "eo": "Ŝtelo",
+      "fr": "Кража / Хищение",
+      "lessonId": 68,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1178,
+      "eo": "Ŝtelplano",
+      "fr": "План кражи",
+      "lessonId": 82,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1179,
+      "eo": "Ŝtoniĝi",
+      "fr": "Окаменеть / Застыть",
+      "lessonId": 75,
+      "category": "Глагол"
+    },
+    {
+      "id": 1180,
+      "eo": "Ŝtono",
+      "fr": "Камень",
+      "lessonId": 30,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1181,
+      "eo": "Ŝtormo",
+      "fr": "Буря / Шторм",
+      "lessonId": 64,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1182,
+      "eo": "Ŝtupareto",
+      "fr": "Небольшая лестница / Лесенка",
+      "lessonId": 74,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1183,
+      "eo": "Ŝtuparo",
+      "fr": "Лестница",
+      "lessonId": 19,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1184,
+      "eo": "Ŝtupo",
+      "fr": "Ступень (лестницы)",
+      "lessonId": 65,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1185,
+      "eo": "Ŝuldo",
+      "fr": "Долг",
+      "lessonId": 80,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1186,
+      "eo": "Ŝultro",
+      "fr": "Плечо",
+      "lessonId": 47,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1187,
+      "eo": "Ŝviti",
+      "fr": "Потеть",
+      "lessonId": 69,
+      "category": "Глагол"
+    },
+    {
+      "id": 1188,
+      "eo": "Tablo",
+      "fr": "Стол",
+      "lessonId": 16,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1189,
+      "eo": "Taglibro",
+      "fr": "Личный дневник",
+      "lessonId": 46,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1190,
+      "eo": "Tagmezo",
+      "fr": "Полдень",
+      "lessonId": 41,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1191,
+      "eo": "Tago",
+      "fr": "День",
+      "lessonId": 41,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1192,
+      "eo": "Tajdo",
+      "fr": "Прилив и отлив",
+      "lessonId": 74,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1193,
+      "eo": "Taso",
+      "fr": "Чашка",
+      "lessonId": 27,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1194,
+      "eo": "Taŭgi",
+      "fr": "Подходить / Быть полезным для",
+      "lessonId": 88,
+      "category": "Глагол"
+    },
+    {
+      "id": 1195,
+      "eo": "Tegmento",
+      "fr": "Крыша",
+      "lessonId": 82,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1196,
+      "eo": "Telefona",
+      "fr": "Телефонный(-ая)",
+      "lessonId": 80,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1197,
+      "eo": "Telefono",
+      "fr": "Телефон",
+      "lessonId": 90,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1198,
+      "eo": "Telero",
+      "fr": "Тарелка",
+      "lessonId": 19,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1199,
+      "eo": "Temi (pri)",
+      "fr": "Речь идёт о",
+      "lessonId": 68,
+      "category": "Глагол"
+    },
+    {
+      "id": 1200,
+      "eo": "Tempo",
+      "fr": "Время",
+      "lessonId": 23,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1201,
+      "eo": "Teni",
+      "fr": "Держать",
+      "lessonId": 32,
+      "category": "Глагол"
+    },
+    {
+      "id": 1202,
+      "eo": "Tenilo",
+      "fr": "Ручка (дверная и т.п.)",
+      "lessonId": 34,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1203,
+      "eo": "Tenilo",
+      "fr": "Ручка (дверная и т.п.)",
+      "lessonId": 48,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1204,
+      "eo": "Teo",
+      "fr": "Чай",
+      "lessonId": 27,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1205,
+      "eo": "Terura",
+      "fr": "Ужасный / Страшный",
+      "lessonId": 68,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1206,
+      "eo": "Tia",
+      "fr": "Такой (качество)",
+      "lessonId": 36,
+      "category": "Прилагательное (коррелятив)"
+    },
+    {
+      "id": 1207,
+      "eo": "Tial",
+      "fr": "Поэтому",
+      "lessonId": 27,
+      "category": "Наречие"
+    },
+    {
+      "id": 1208,
+      "eo": "Tiam",
+      "fr": "Тогда",
+      "lessonId": 25,
+      "category": "Наречие"
+    },
+    {
+      "id": 1209,
+      "eo": "Tiamaniere",
+      "fr": "Таким образом",
+      "lessonId": 26,
+      "category": "Наречие"
+    },
+    {
+      "id": 1210,
+      "eo": "Tie",
+      "fr": "Там",
+      "lessonId": 1,
+      "category": "Наречие"
+    },
+    {
+      "id": 1211,
+      "eo": "Tiel",
+      "fr": "Так / Таким образом",
+      "lessonId": 26,
+      "category": "Наречие"
+    },
+    {
+      "id": 1212,
+      "eo": "Tien",
+      "fr": "Туда (направление)",
+      "lessonId": 62,
+      "category": "Коррелятив"
+    },
+    {
+      "id": 1213,
+      "eo": "Ties",
+      "fr": "Его / Её (принадлежащий ему/ей)",
+      "lessonId": 30,
+      "category": "Наречие"
+    },
+    {
+      "id": 1214,
+      "eo": "Timiga",
+      "fr": "Пугающий",
+      "lessonId": 25,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1215,
+      "eo": "Timinda",
+      "fr": "Грозный / Страшный",
+      "lessonId": 57,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1216,
+      "eo": "Timis",
+      "fr": "Бояться (прош. вр.)",
+      "lessonId": 11,
+      "category": "Глагол"
+    },
+    {
+      "id": 1217,
+      "eo": "Timo",
+      "fr": "Страх",
+      "lessonId": 45,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1218,
+      "eo": "Tiom (da)",
+      "fr": "Столько",
+      "lessonId": 29,
+      "category": "Коррелятив"
+    },
+    {
+      "id": 1219,
+      "eo": "Tion",
+      "fr": "То / Это",
+      "lessonId": 6,
+      "category": "Местоимение"
+    },
+    {
+      "id": 1220,
+      "eo": "Tiri",
+      "fr": "Тянуть",
+      "lessonId": 39,
+      "category": "Глагол"
+    },
+    {
+      "id": 1221,
+      "eo": "Tiuj(n)",
+      "fr": "Эти / Те",
+      "lessonId": 9,
+      "category": "Указательное слово"
+    },
+    {
+      "id": 1222,
+      "eo": "Toksa",
+      "fr": "Токсичный / Ядовитый",
+      "lessonId": 79,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1223,
+      "eo": "Torĉo",
+      "fr": "Факел",
+      "lessonId": 74,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1224,
+      "eo": "Tra",
+      "fr": "Через / Сквозь",
+      "lessonId": 19,
+      "category": "Предлог"
+    },
+    {
+      "id": 1225,
+      "eo": "Trafi",
+      "fr": "Попасть (в цель)",
+      "lessonId": 83,
+      "category": "Глагол"
+    },
+    {
+      "id": 1226,
+      "eo": "Trajektorio",
+      "fr": "Траектория",
+      "lessonId": 78,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1227,
+      "eo": "Trajno",
+      "fr": "Поезд",
+      "lessonId": 90,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1228,
+      "eo": "Tranĉilo",
+      "fr": "Нож",
+      "lessonId": 15,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1229,
+      "eo": "Trankvila",
+      "fr": "Спокойный / Тихий",
+      "lessonId": 50,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1230,
+      "eo": "Trankvileco",
+      "fr": "Спокойствие / Безмятежность",
+      "lessonId": 88,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1231,
+      "eo": "Trans",
+      "fr": "Через / По ту сторону",
+      "lessonId": 62,
+      "category": "Предлог"
+    },
+    {
+      "id": 1232,
+      "eo": "Transdoni",
+      "fr": "Передавать / Переводить",
+      "lessonId": 80,
+      "category": "Глагол"
+    },
+    {
+      "id": 1233,
+      "eo": "Transdono",
+      "fr": "Передача / Перевод",
+      "lessonId": 80,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1234,
+      "eo": "Transiri",
+      "fr": "Переходить / Пересекать",
+      "lessonId": 32,
+      "category": "Глагол"
+    },
+    {
+      "id": 1235,
+      "eo": "Trapasi",
+      "fr": "Переходить / Пересекать",
+      "lessonId": 43,
+      "category": "Глагол"
+    },
+    {
+      "id": 1236,
+      "eo": "Tre",
+      "fr": "Очень",
+      "lessonId": 2,
+      "category": "Наречие"
+    },
+    {
+      "id": 1237,
+      "eo": "Tremi",
+      "fr": "Дрожать",
+      "lessonId": 34,
+      "category": "Глагол"
+    },
+    {
+      "id": 1238,
+      "eo": "Tremo",
+      "fr": "Дрожь / Озноб",
+      "lessonId": 75,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1239,
+      "eo": "Trezorejo",
+      "fr": "Хранилище / Сокровищница",
+      "lessonId": 71,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1240,
+      "eo": "Trezoro",
+      "fr": "Сокровище",
+      "lessonId": 16,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1241,
+      "eo": "Tri",
+      "fr": "Три",
+      "lessonId": 3,
+      "category": "Числительное"
+    },
+    {
+      "id": 1242,
+      "eo": "Tribunalo",
+      "fr": "Суд",
+      "lessonId": 76,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1243,
+      "eo": "Trinkaĵo",
+      "fr": "Напиток",
+      "lessonId": 58,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1244,
+      "eo": "Trinkema",
+      "fr": "Склонный к выпивке",
+      "lessonId": 58,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1245,
+      "eo": "Triobla",
+      "fr": "Тройной",
+      "lessonId": 78,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1246,
+      "eo": "Triono",
+      "fr": "Одна треть",
+      "lessonId": 78,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1247,
+      "eo": "Tro (da)",
+      "fr": "Слишком",
+      "lessonId": 29,
+      "category": "Наречие"
+    },
+    {
+      "id": 1248,
+      "eo": "Trompi",
+      "fr": "Обманывать",
+      "lessonId": 81,
+      "category": "Глагол"
+    },
+    {
+      "id": 1249,
+      "eo": "Trompo",
+      "fr": "Обман / Жульничество",
+      "lessonId": 81,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1250,
+      "eo": "Trovas",
+      "fr": "Находит",
+      "lessonId": 4,
+      "category": "Глагол"
+    },
+    {
+      "id": 1251,
+      "eo": "Troviĝi",
+      "fr": "Находиться",
+      "lessonId": 36,
+      "category": "Глагол"
+    },
+    {
+      "id": 1252,
+      "eo": "Truo",
+      "fr": "Отверстие / Дыра",
+      "lessonId": 14,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1253,
+      "eo": "Tubaro",
+      "fr": "Трубопровод / Сеть труб",
+      "lessonId": 69,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1254,
+      "eo": "Tubo",
+      "fr": "Труба / Воздуховод",
+      "lessonId": 69,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1255,
+      "eo": "Tuj",
+      "fr": "Сразу / Немедленно",
+      "lessonId": 64,
+      "category": "Наречие"
+    },
+    {
+      "id": 1256,
+      "eo": "Tuj kiam",
+      "fr": "Как только / Лишь только",
+      "lessonId": 80,
+      "category": "Выражение"
+    },
+    {
+      "id": 1257,
+      "eo": "Tunelo",
+      "fr": "Туннель",
+      "lessonId": 67,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1258,
+      "eo": "Turni",
+      "fr": "Поворачивать",
+      "lessonId": 47,
+      "category": "Глагол"
+    },
+    {
+      "id": 1259,
+      "eo": "Turniĝi",
+      "fr": "Поворачиваться",
+      "lessonId": 48,
+      "category": "Глагол"
+    },
+    {
+      "id": 1260,
+      "eo": "Turo",
+      "fr": "Башня",
+      "lessonId": 41,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1261,
+      "eo": "Tusi",
+      "fr": "Трогать / Касаться",
+      "lessonId": 37,
+      "category": "Глагол"
+    },
+    {
+      "id": 1262,
+      "eo": "Tute",
+      "fr": "Полностью / Совсем",
+      "lessonId": 8,
+      "category": "Наречие"
+    },
+    {
+      "id": 1263,
+      "eo": "Uniformo",
+      "fr": "Форма / Мундир",
+      "lessonId": 36,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1264,
+      "eo": "Universala",
+      "fr": "Универсальный / Всеобщий",
+      "lessonId": 89,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1265,
+      "eo": "Unu",
+      "fr": "Один",
+      "lessonId": 1,
+      "category": "Числительное"
+    },
+    {
+      "id": 1266,
+      "eo": "Unua",
+      "fr": "Первый",
+      "lessonId": 4,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1267,
+      "eo": "Unue",
+      "fr": "Во-первых",
+      "lessonId": 32,
+      "category": "Наречие"
+    },
+    {
+      "id": 1268,
+      "eo": "Urbo",
+      "fr": "Город",
+      "lessonId": 17,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1269,
+      "eo": "Urĝa",
+      "fr": "Срочный(-ая)",
+      "lessonId": 71,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1270,
+      "eo": "Utila",
+      "fr": "Полезный",
+      "lessonId": 22,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1271,
+      "eo": "Uzebla",
+      "fr": "Пригодный к использованию",
+      "lessonId": 57,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1272,
+      "eo": "Valizo",
+      "fr": "Чемодан",
+      "lessonId": 90,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1273,
+      "eo": "Valora",
+      "fr": "Драгоценный / Ценный",
+      "lessonId": 66,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1274,
+      "eo": "Valoro",
+      "fr": "Ценность / Стоимость",
+      "lessonId": 87,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1275,
+      "eo": "Varma",
+      "fr": "Тёплый / Горячий",
+      "lessonId": 27,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1276,
+      "eo": "Varmigi",
+      "fr": "Греть / Нагревать",
+      "lessonId": 51,
+      "category": "Глагол"
+    },
+    {
+      "id": 1277,
+      "eo": "Vasta",
+      "fr": "Обширный / Широкий",
+      "lessonId": 54,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1278,
+      "eo": "Vejno",
+      "fr": "Вена",
+      "lessonId": 50,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1279,
+      "eo": "Veki",
+      "fr": "Будить",
+      "lessonId": 33,
+      "category": "Глагол"
+    },
+    {
+      "id": 1280,
+      "eo": "Vekiĝi",
+      "fr": "Просыпаться",
+      "lessonId": 33,
+      "category": "Глагол"
+    },
+    {
+      "id": 1281,
+      "eo": "Veluro",
+      "fr": "Бархат",
+      "lessonId": 72,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1282,
+      "eo": "Vendredo",
+      "fr": "Пятница",
+      "lessonId": 43,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1283,
+      "eo": "Veneni",
+      "fr": "Отравлять",
+      "lessonId": 79,
+      "category": "Глагол"
+    },
+    {
+      "id": 1284,
+      "eo": "Veneno",
+      "fr": "Яд",
+      "lessonId": 79,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1285,
+      "eo": "Venĝo",
+      "fr": "Месть",
+      "lessonId": 73,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1286,
+      "eo": "Venki",
+      "fr": "Побеждать / Выигрывать",
+      "lessonId": 83,
+      "category": "Глагол"
+    },
+    {
+      "id": 1287,
+      "eo": "Venko",
+      "fr": "Победа",
+      "lessonId": 83,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1288,
+      "eo": "Venos",
+      "fr": "Прийти (буд. вр.)",
+      "lessonId": 12,
+      "category": "Глагол"
+    },
+    {
+      "id": 1289,
+      "eo": "Vento",
+      "fr": "Ветер",
+      "lessonId": 50,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1290,
+      "eo": "Ventolilo",
+      "fr": "Вентилятор",
+      "lessonId": 69,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1291,
+      "eo": "Verda",
+      "fr": "Зелёный",
+      "lessonId": 2,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1292,
+      "eo": "Verdikto",
+      "fr": "Вердикт / Приговор",
+      "lessonId": 85,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1293,
+      "eo": "Vere",
+      "fr": "Действительно / Правда",
+      "lessonId": 8,
+      "category": "Наречие"
+    },
+    {
+      "id": 1294,
+      "eo": "Verkisto",
+      "fr": "Писатель",
+      "lessonId": 30,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1295,
+      "eo": "Vero",
+      "fr": "Истина / Правда",
+      "lessonId": 38,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1296,
+      "eo": "Verŝajna",
+      "fr": "Вероятный / Правдоподобный",
+      "lessonId": 76,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1297,
+      "eo": "Verŝajne",
+      "fr": "Вероятно",
+      "lessonId": 66,
+      "category": "Наречие"
+    },
+    {
+      "id": 1298,
+      "eo": "Verŝi",
+      "fr": "Наливать",
+      "lessonId": 27,
+      "category": "Глагол"
+    },
+    {
+      "id": 1299,
+      "eo": "Vespera",
+      "fr": "Вечерний",
+      "lessonId": 88,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1300,
+      "eo": "Vespero",
+      "fr": "Вечер",
+      "lessonId": 41,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1301,
+      "eo": "Vesto",
+      "fr": "Одежда",
+      "lessonId": 36,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1302,
+      "eo": "Veteraĉo",
+      "fr": "Непогода / Дурная погода",
+      "lessonId": 67,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1303,
+      "eo": "Vetero",
+      "fr": "Погода",
+      "lessonId": 90,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1304,
+      "eo": "Veturi",
+      "fr": "Ехать / Плыть / Путешествовать (на транспорте)",
+      "lessonId": 64,
+      "category": "Глагол"
+    },
+    {
+      "id": 1305,
+      "eo": "Vi",
+      "fr": "Ты / Вы",
+      "lessonId": 1,
+      "category": "Местоимение"
+    },
+    {
+      "id": 1306,
+      "eo": "Via",
+      "fr": "Твой / Ваш",
+      "lessonId": 30,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1307,
+      "eo": "Vico",
+      "fr": "Ряд / Очередь / Очерёдность",
+      "lessonId": 86,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1308,
+      "eo": "Vidas",
+      "fr": "Видит",
+      "lessonId": 3,
+      "category": "Глагол"
+    },
+    {
+      "id": 1309,
+      "eo": "Videbla",
+      "fr": "Видимый",
+      "lessonId": 24,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1310,
+      "eo": "Vidi",
+      "fr": "Видеть",
+      "lessonId": 31,
+      "category": "Глагол"
+    },
+    {
+      "id": 1311,
+      "eo": "Vidinda",
+      "fr": "Стоящий того, чтобы увидеть",
+      "lessonId": 57,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1312,
+      "eo": "Vidos",
+      "fr": "Увидеть (буд. вр.)",
+      "lessonId": 12,
+      "category": "Глагол"
+    },
+    {
+      "id": 1313,
+      "eo": "Viktimo",
+      "fr": "Жертва",
+      "lessonId": 47,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1314,
+      "eo": "Vintro",
+      "fr": "Зима",
+      "lessonId": 43,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1315,
+      "eo": "Violono",
+      "fr": "Скрипка",
+      "lessonId": 37,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1316,
+      "eo": "Viro",
+      "fr": "Мужчина",
+      "lessonId": 18,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1317,
+      "eo": "Vitra",
+      "fr": "Стеклянный(-ая)",
+      "lessonId": 72,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1318,
+      "eo": "Vitraĵo",
+      "fr": "Стеклянный предмет",
+      "lessonId": 58,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1319,
+      "eo": "Vitrino",
+      "fr": "Витрина",
+      "lessonId": 86,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1320,
+      "eo": "Vitro",
+      "fr": "Стекло / Стакан",
+      "lessonId": 45,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1321,
+      "eo": "Vitrofenestro",
+      "fr": "Витрина / Стеклянное окно",
+      "lessonId": 82,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1322,
+      "eo": "Vivanta",
+      "fr": "Живой",
+      "lessonId": 45,
+      "category": "Прилагательное (действ. прич.)"
+    },
+    {
+      "id": 1323,
+      "eo": "Vivi",
+      "fr": "Жить",
+      "lessonId": 26,
+      "category": "Глагол"
+    },
+    {
+      "id": 1324,
+      "eo": "Vizaĝo",
+      "fr": "Лицо",
+      "lessonId": 26,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1325,
+      "eo": "Vizitado",
+      "fr": "Посещение / Посещаемость",
+      "lessonId": 53,
+      "category": "Существительное (-AD-)"
+    },
+    {
+      "id": 1326,
+      "eo": "Vizitanto",
+      "fr": "Посетитель",
+      "lessonId": 86,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1327,
+      "eo": "Viziti",
+      "fr": "Посещать",
+      "lessonId": 53,
+      "category": "Глагол"
+    },
+    {
+      "id": 1328,
+      "eo": "Voĉo",
+      "fr": "Голос",
+      "lessonId": 19,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1329,
+      "eo": "Vojaĝi",
+      "fr": "Путешествовать",
+      "lessonId": 90,
+      "category": "Глагол"
+    },
+    {
+      "id": 1330,
+      "eo": "Vojo",
+      "fr": "Путь / Дорога",
+      "lessonId": 22,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1331,
+      "eo": "Voko(n)",
+      "fr": "Звонок / Вызов",
+      "lessonId": 13,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1332,
+      "eo": "Volas",
+      "fr": "Хотеть",
+      "lessonId": 22,
+      "category": "Глагол"
+    },
+    {
+      "id": 1333,
+      "eo": "Voli",
+      "fr": "Хотеть",
+      "lessonId": 31,
+      "category": "Глагол"
+    },
+    {
+      "id": 1334,
+      "eo": "Volus",
+      "fr": "Хотел бы",
+      "lessonId": 38,
+      "category": "Глагол (условное накл.)"
+    },
+    {
+      "id": 1335,
+      "eo": "Vortaro",
+      "fr": "Словарь",
+      "lessonId": 60,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1336,
+      "eo": "Vortfarado",
+      "fr": "Словообразование",
+      "lessonId": 89,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1337,
+      "eo": "Vorto(j)(n)",
+      "fr": "Слово",
+      "lessonId": 10,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1338,
+      "eo": "Vundi",
+      "fr": "Ранить / Поранить",
+      "lessonId": 32,
+      "category": "Глагол"
+    },
+    {
+      "id": 1339,
+      "eo": "Vundita",
+      "fr": "Раненый(-ая)",
+      "lessonId": 75,
+      "category": "Прилагательное"
+    },
+    {
+      "id": 1340,
+      "eo": "Vundo",
+      "fr": "Рана",
+      "lessonId": 75,
+      "category": "Имя / Название"
+    },
+    {
+      "id": 1341,
+      "eo": "Zorgema",
+      "fr": "Внимательный / Заботливый / Предусмотрительный",
+      "lessonId": 90,
+      "category": "Прилагательное"
+    }
+  ],
+  "lang": "ru"
+}

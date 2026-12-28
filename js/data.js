@@ -1,11 +1,12 @@
 const cache = {
   fr: { lessons: null, vocabulary: null, guide: null },
   en: { lessons: null, vocabulary: null, guide: null },
-  de: { lessons: null, vocabulary: null, guide: null }
+  de: { lessons: null, vocabulary: null, guide: null },
+  ru: { lessons: null, vocabulary: null, guide: null }
 };
 
 async function fetchJsonWithFallback(lang, file) {
-  const targetLang = ['en', 'de'].includes(lang) ? lang : 'fr';
+  const targetLang = ['en', 'de', 'ru'].includes(lang) ? lang : 'fr';
   const url = `./data/${targetLang}/${file}`;
   const response = await fetch(url);
   if (response.ok) {
@@ -20,7 +21,7 @@ async function fetchJsonWithFallback(lang, file) {
 }
 
 export async function getLessonsData(lang = 'fr') {
-  const l = ['en', 'de'].includes(lang) ? lang : 'fr';
+  const l = ['en', 'de', 'ru'].includes(lang) ? lang : 'fr';
   if (!cache[l].lessons) {
     const { data, fallback } = await fetchJsonWithFallback(l, 'lessons.json');
     cache[l].lessons = { ...data, _fallbackFromEn: fallback };
@@ -29,7 +30,7 @@ export async function getLessonsData(lang = 'fr') {
 }
 
 export async function getVocabularyData(lang = 'fr') {
-  const l = ['en', 'de'].includes(lang) ? lang : 'fr';
+  const l = ['en', 'de', 'ru'].includes(lang) ? lang : 'fr';
   if (!cache[l].vocabulary) {
     const { data } = await fetchJsonWithFallback(l, 'vocabulary.json');
     cache[l].vocabulary = data;
@@ -38,7 +39,7 @@ export async function getVocabularyData(lang = 'fr') {
 }
 
 export async function getGuideData(lang = 'fr') {
-  const l = ['en', 'de'].includes(lang) ? lang : 'fr';
+  const l = ['en', 'de', 'ru'].includes(lang) ? lang : 'fr';
   if (!cache[l].guide) {
     const { data } = await fetchJsonWithFallback(l, 'guide.json');
     cache[l].guide = data;

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'esperanto-pwa-v30';
+const CACHE_NAME = 'esperanto-pwa-v31';
 
 const PRECACHE_ASSETS = [
   './',
@@ -23,6 +23,9 @@ const PRECACHE_ASSETS = [
   './data/de/lessons.json',
   './data/de/vocabulary.json',
   './data/de/guide.json',
+  './data/ru/lessons.json',
+  './data/ru/vocabulary.json',
+  './data/ru/guide.json',
   './icons/icon-192.png',
   './icons/icon-512.png'
 ];
