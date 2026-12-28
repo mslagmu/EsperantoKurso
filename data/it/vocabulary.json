@@ -1,0 +1,9394 @@
+{
+  "generatedAt": "2026-12-28T20:16:42.951Z",
+  "count": 1341,
+  "entries": [
+    {
+      "id": 1,
+      "eo": "Aĉeti",
+      "fr": "Comprare",
+      "lessonId": 29,
+      "category": "Verbo"
+    },
+    {
+      "id": 2,
+      "eo": "Adreso",
+      "fr": "Indirizzo",
+      "lessonId": 87,
+      "category": "Nome"
+    },
+    {
+      "id": 3,
+      "eo": "Advokato",
+      "fr": "Avvocato/a",
+      "lessonId": 80,
+      "category": "Nome"
+    },
+    {
+      "id": 4,
+      "eo": "Aero",
+      "fr": "Aria",
+      "lessonId": 12,
+      "category": "Nome"
+    },
+    {
+      "id": 5,
+      "eo": "Aerumo",
+      "fr": "Presa d'aria / Ventilazione",
+      "lessonId": 69,
+      "category": "Nome"
+    },
+    {
+      "id": 6,
+      "eo": "Afabla",
+      "fr": "Amabile / Gentile",
+      "lessonId": 29,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 7,
+      "eo": "Afableco",
+      "fr": "Gentilezza / Cortesia",
+      "lessonId": 87,
+      "category": "Nome"
+    },
+    {
+      "id": 8,
+      "eo": "Afero(j)(n)",
+      "fr": "Cosa",
+      "lessonId": 9,
+      "category": "Nome"
+    },
+    {
+      "id": 9,
+      "eo": "Agi",
+      "fr": "Agire",
+      "lessonId": 26,
+      "category": "Verbo"
+    },
+    {
+      "id": 10,
+      "eo": "Ajn",
+      "fr": "Qualsiasi / Qualunque",
+      "lessonId": 25,
+      "category": "Particella"
+    },
+    {
+      "id": 11,
+      "eo": "Aĵo",
+      "fr": "Cosa / Oggetto",
+      "lessonId": 58,
+      "category": "Nome"
+    },
+    {
+      "id": 12,
+      "eo": "Akcepti",
+      "fr": "Accettare",
+      "lessonId": 85,
+      "category": "Verbo"
+    },
+    {
+      "id": 13,
+      "eo": "Akuzi",
+      "fr": "Accusare",
+      "lessonId": 76,
+      "category": "Verbo"
+    },
+    {
+      "id": 14,
+      "eo": "Akuzito",
+      "fr": "L'imputato / L'accusato",
+      "lessonId": 85,
+      "category": "Nome"
+    },
+    {
+      "id": 15,
+      "eo": "Akvo",
+      "fr": "Acqua",
+      "lessonId": 25,
+      "category": "Nome"
+    },
+    {
+      "id": 16,
+      "eo": "Al",
+      "fr": "Verso",
+      "lessonId": 19,
+      "category": "Preposizione"
+    },
+    {
+      "id": 17,
+      "eo": "Alarmo",
+      "fr": "Allarme",
+      "lessonId": 66,
+      "category": "Nome"
+    },
+    {
+      "id": 18,
+      "eo": "Albumo",
+      "fr": "Album",
+      "lessonId": 44,
+      "category": "Nome"
+    },
+    {
+      "id": 19,
+      "eo": "Alia(j)",
+      "fr": "Altro",
+      "lessonId": 5,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 20,
+      "eo": "Alie",
+      "fr": "Altrimenti",
+      "lessonId": 61,
+      "category": "Avverbio"
+    },
+    {
+      "id": 21,
+      "eo": "Almenaŭ",
+      "fr": "Almeno",
+      "lessonId": 65,
+      "category": "Avverbio"
+    },
+    {
+      "id": 22,
+      "eo": "Alproksimiĝi",
+      "fr": "Stabilirsi vicino",
+      "lessonId": 37,
+      "category": "Verbo"
+    },
+    {
+      "id": 23,
+      "eo": "Alta",
+      "fr": "Alto/a",
+      "lessonId": 65,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 24,
+      "eo": "Altaro",
+      "fr": "Altare",
+      "lessonId": 74,
+      "category": "Nome"
+    },
+    {
+      "id": 25,
+      "eo": "Alte",
+      "fr": "In alto",
+      "lessonId": 69,
+      "category": "Avverbio"
+    },
+    {
+      "id": 26,
+      "eo": "Alteco",
+      "fr": "Altezza / Altitudine",
+      "lessonId": 65,
+      "category": "Nome"
+    },
+    {
+      "id": 27,
+      "eo": "Alvenas",
+      "fr": "Arriva",
+      "lessonId": 3,
+      "category": "Verbo"
+    },
+    {
+      "id": 28,
+      "eo": "Amiko",
+      "fr": "Amico",
+      "lessonId": 26,
+      "category": "Nome"
+    },
+    {
+      "id": 29,
+      "eo": "Analizo",
+      "fr": "Analisi",
+      "lessonId": 79,
+      "category": "Nome"
+    },
+    {
+      "id": 30,
+      "eo": "Angulo",
+      "fr": "Angolo",
+      "lessonId": 67,
+      "category": "Nome"
+    },
+    {
+      "id": 31,
+      "eo": "Ankoraŭ",
+      "fr": "Ancora",
+      "lessonId": 5,
+      "category": "Avverbio"
+    },
+    {
+      "id": 32,
+      "eo": "Anstataŭ",
+      "fr": "Invece di / Al posto di",
+      "lessonId": 74,
+      "category": "Preposizione"
+    },
+    {
+      "id": 33,
+      "eo": "Antaŭ",
+      "fr": "Davanti",
+      "lessonId": 16,
+      "category": "Preposizione"
+    },
+    {
+      "id": 34,
+      "eo": "Antaŭen",
+      "fr": "Avanti / In avanti",
+      "lessonId": 62,
+      "category": "Avverbio"
+    },
+    {
+      "id": 35,
+      "eo": "Antikva",
+      "fr": "Antico / Vecchio",
+      "lessonId": 3,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 36,
+      "eo": "Antikvaĵo",
+      "fr": "Antichità",
+      "lessonId": 17,
+      "category": "Nome"
+    },
+    {
+      "id": 37,
+      "eo": "Antverpeno",
+      "fr": "Anversa",
+      "lessonId": 90,
+      "category": "Nome proprio"
+    },
+    {
+      "id": 38,
+      "eo": "Aparteni (al)",
+      "fr": "Appartenere (a)",
+      "lessonId": 30,
+      "category": "Verbo"
+    },
+    {
+      "id": 39,
+      "eo": "Apenaŭ",
+      "fr": "Appena",
+      "lessonId": 68,
+      "category": "Avverbio"
+    },
+    {
+      "id": 40,
+      "eo": "Aplaŭdi",
+      "fr": "Applaudire",
+      "lessonId": 86,
+      "category": "Verbo"
+    },
+    {
+      "id": 41,
+      "eo": "Apogi",
+      "fr": "Appoggiare / Sostenere",
+      "lessonId": 88,
+      "category": "Verbo"
+    },
+    {
+      "id": 42,
+      "eo": "Aprilo",
+      "fr": "Aprile",
+      "lessonId": 43,
+      "category": "Nome"
+    },
+    {
+      "id": 43,
+      "eo": "Apud",
+      "fr": "Vicino a",
+      "lessonId": 4,
+      "category": "Preposizione"
+    },
+    {
+      "id": 44,
+      "eo": "Arar(o)",
+      "fr": "Gruppo / Insieme",
+      "lessonId": 17,
+      "category": "Nome"
+    },
+    {
+      "id": 45,
+      "eo": "Arbaristo",
+      "fr": "Guardaboschi / Forestale",
+      "lessonId": 26,
+      "category": "Nome"
+    },
+    {
+      "id": 46,
+      "eo": "Arbaro",
+      "fr": "Foresta",
+      "lessonId": 24,
+      "category": "Nome"
+    },
+    {
+      "id": 47,
+      "eo": "Arbo",
+      "fr": "Albero",
+      "lessonId": 24,
+      "category": "Nome"
+    },
+    {
+      "id": 48,
+      "eo": "Arbusto",
+      "fr": "Cespuglio",
+      "lessonId": 24,
+      "category": "Nome"
+    },
+    {
+      "id": 49,
+      "eo": "Aresti",
+      "fr": "Arrestare (polizia)",
+      "lessonId": 47,
+      "category": "Verbo"
+    },
+    {
+      "id": 50,
+      "eo": "Arestito",
+      "fr": "Prigioniero",
+      "lessonId": 47,
+      "category": "Sostantivo (Participio)"
+    },
+    {
+      "id": 51,
+      "eo": "Aresto",
+      "fr": "Arresto",
+      "lessonId": 83,
+      "category": "Nome"
+    },
+    {
+      "id": 52,
+      "eo": "Arĝenta",
+      "fr": "D'argento / In argento",
+      "lessonId": 5,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 53,
+      "eo": "Armilportanto",
+      "fr": "Uomo armato / Portatore d'arma",
+      "lessonId": 82,
+      "category": "Nome"
+    },
+    {
+      "id": 54,
+      "eo": "Artaĵo",
+      "fr": "Opera d'arte",
+      "lessonId": 67,
+      "category": "Nome"
+    },
+    {
+      "id": 55,
+      "eo": "Arto",
+      "fr": "Arte",
+      "lessonId": 67,
+      "category": "Nome"
+    },
+    {
+      "id": 56,
+      "eo": "Aspektas",
+      "fr": "Sembrare",
+      "lessonId": 8,
+      "category": "Verbo"
+    },
+    {
+      "id": 57,
+      "eo": "Atakanto",
+      "fr": "Attaccante / Aggressore",
+      "lessonId": 83,
+      "category": "Nome"
+    },
+    {
+      "id": 58,
+      "eo": "Ataki",
+      "fr": "Attaccare",
+      "lessonId": 83,
+      "category": "Verbo"
+    },
+    {
+      "id": 59,
+      "eo": "Atako",
+      "fr": "Attacco",
+      "lessonId": 83,
+      "category": "Nome"
+    },
+    {
+      "id": 60,
+      "eo": "Atendi",
+      "fr": "Aspettare",
+      "lessonId": 31,
+      "category": "Verbo"
+    },
+    {
+      "id": 61,
+      "eo": "Atente",
+      "fr": "Attentamente",
+      "lessonId": 10,
+      "category": "Avverbio"
+    },
+    {
+      "id": 62,
+      "eo": "Atestanto",
+      "fr": "Testimone",
+      "lessonId": 76,
+      "category": "Nome"
+    },
+    {
+      "id": 63,
+      "eo": "Atesti",
+      "fr": "Testimoniare / Attestare",
+      "lessonId": 76,
+      "category": "Verbo"
+    },
+    {
+      "id": 64,
+      "eo": "Atesto",
+      "fr": "Testimonianza",
+      "lessonId": 85,
+      "category": "Nome"
+    },
+    {
+      "id": 65,
+      "eo": "Atingebla",
+      "fr": "Accessibile",
+      "lessonId": 57,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 66,
+      "eo": "Atingi",
+      "fr": "Raggiungere",
+      "lessonId": 57,
+      "category": "Verbo"
+    },
+    {
+      "id": 67,
+      "eo": "Aŭdas",
+      "fr": "Sentire / Udire",
+      "lessonId": 13,
+      "category": "Verbo"
+    },
+    {
+      "id": 68,
+      "eo": "Aŭdata",
+      "fr": "Udito (udibile)",
+      "lessonId": 45,
+      "category": "Aggettivo (P. Passato)"
+    },
+    {
+      "id": 69,
+      "eo": "Aŭdinda",
+      "fr": "Degno di essere ascoltato",
+      "lessonId": 57,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 70,
+      "eo": "Aŭgusto",
+      "fr": "Agosto",
+      "lessonId": 43,
+      "category": "Nome"
+    },
+    {
+      "id": 71,
+      "eo": "Aŭskultos",
+      "fr": "Ascoltare",
+      "lessonId": 13,
+      "category": "Verbo"
+    },
+    {
+      "id": 72,
+      "eo": "Aŭto",
+      "fr": "Auto",
+      "lessonId": 18,
+      "category": "Nome"
+    },
+    {
+      "id": 73,
+      "eo": "Aŭtuno",
+      "fr": "Autunno",
+      "lessonId": 43,
+      "category": "Nome"
+    },
+    {
+      "id": 74,
+      "eo": "Aventuro",
+      "fr": "Avventura",
+      "lessonId": 90,
+      "category": "Nome"
+    },
+    {
+      "id": 75,
+      "eo": "Averto",
+      "fr": "Avvertimento",
+      "lessonId": 66,
+      "category": "Nome"
+    },
+    {
+      "id": 76,
+      "eo": "Avido",
+      "fr": "Avidità / Bramosia",
+      "lessonId": 73,
+      "category": "Nome"
+    },
+    {
+      "id": 77,
+      "eo": "Avo",
+      "fr": "Nonno",
+      "lessonId": 73,
+      "category": "Nome"
+    },
+    {
+      "id": 78,
+      "eo": "Bagatelo",
+      "fr": "Sciocchezza / Cosa insignificante",
+      "lessonId": 90,
+      "category": "Nome"
+    },
+    {
+      "id": 79,
+      "eo": "Baldaŭ",
+      "fr": "Presto",
+      "lessonId": 12,
+      "category": "Avverbio"
+    },
+    {
+      "id": 80,
+      "eo": "Balistiko",
+      "fr": "Balistica",
+      "lessonId": 78,
+      "category": "Nome"
+    },
+    {
+      "id": 81,
+      "eo": "Bankkonto",
+      "fr": "Conto bancario",
+      "lessonId": 80,
+      "category": "Nome"
+    },
+    {
+      "id": 82,
+      "eo": "Banko",
+      "fr": "Banca",
+      "lessonId": 68,
+      "category": "Nome"
+    },
+    {
+      "id": 83,
+      "eo": "Barbo",
+      "fr": "Barba",
+      "lessonId": 26,
+      "category": "Nome"
+    },
+    {
+      "id": 84,
+      "eo": "Bari",
+      "fr": "Sbarrare",
+      "lessonId": 45,
+      "category": "Verbo"
+    },
+    {
+      "id": 85,
+      "eo": "Barita",
+      "fr": "Sbarrato",
+      "lessonId": 45,
+      "category": "Aggettivo (P. Passato)"
+    },
+    {
+      "id": 86,
+      "eo": "Batado",
+      "fr": "Battito / Pestaggio",
+      "lessonId": 53,
+      "category": "Sostantivo (-AD-)"
+    },
+    {
+      "id": 87,
+      "eo": "Batali",
+      "fr": "Combattere",
+      "lessonId": 47,
+      "category": "Verbo"
+    },
+    {
+      "id": 88,
+      "eo": "Batalo",
+      "fr": "Battaglia",
+      "lessonId": 47,
+      "category": "Nome"
+    },
+    {
+      "id": 89,
+      "eo": "Bati",
+      "fr": "Battere",
+      "lessonId": 53,
+      "category": "Verbo"
+    },
+    {
+      "id": 90,
+      "eo": "Bela",
+      "fr": "Bello",
+      "lessonId": 2,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 91,
+      "eo": "Besto",
+      "fr": "Bestia / Animale",
+      "lessonId": 33,
+      "category": "Nome"
+    },
+    {
+      "id": 92,
+      "eo": "Bezoni",
+      "fr": "Avere bisogno di",
+      "lessonId": 29,
+      "category": "Verbo"
+    },
+    {
+      "id": 93,
+      "eo": "Biblioteko",
+      "fr": "Biblioteca",
+      "lessonId": 38,
+      "category": "Nome"
+    },
+    {
+      "id": 94,
+      "eo": "Bildo",
+      "fr": "Immagine",
+      "lessonId": 36,
+      "category": "Nome"
+    },
+    {
+      "id": 95,
+      "eo": "Bistroestro",
+      "fr": "Titolare di bistrot",
+      "lessonId": 82,
+      "category": "Nome"
+    },
+    {
+      "id": 96,
+      "eo": "Bistroo",
+      "fr": "Bistrot / Caffè-ristorante",
+      "lessonId": 81,
+      "category": "Nome"
+    },
+    {
+      "id": 97,
+      "eo": "Blokita",
+      "fr": "Bloccato",
+      "lessonId": 48,
+      "category": "Aggettivo (P. Passato)"
+    },
+    {
+      "id": 98,
+      "eo": "Blonda(j)(n)",
+      "fr": "Biondo",
+      "lessonId": 9,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 99,
+      "eo": "Blovi",
+      "fr": "Soffiare",
+      "lessonId": 66,
+      "category": "Verbo"
+    },
+    {
+      "id": 100,
+      "eo": "Blua",
+      "fr": "Blu",
+      "lessonId": 50,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 101,
+      "eo": "Bluiĝi",
+      "fr": "Diventare blu",
+      "lessonId": 50,
+      "category": "Verbo"
+    },
+    {
+      "id": 102,
+      "eo": "Boatejo",
+      "fr": "Rimessaggio per barche / Darsena",
+      "lessonId": 62,
+      "category": "Nome"
+    },
+    {
+      "id": 103,
+      "eo": "Boato(n)",
+      "fr": "Barca / Nave",
+      "lessonId": 12,
+      "category": "Nome"
+    },
+    {
+      "id": 104,
+      "eo": "Bofrato",
+      "fr": "Cognato",
+      "lessonId": 55,
+      "category": "Nome"
+    },
+    {
+      "id": 105,
+      "eo": "Boligi",
+      "fr": "Far bollire",
+      "lessonId": 51,
+      "category": "Verbo"
+    },
+    {
+      "id": 106,
+      "eo": "Bona(j)",
+      "fr": "Buono",
+      "lessonId": 6,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 107,
+      "eo": "Bonegan",
+      "fr": "Buon (saluto)",
+      "lessonId": 8,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 108,
+      "eo": "Bonege",
+      "fr": "Eccellente",
+      "lessonId": 20,
+      "category": "Avverbio"
+    },
+    {
+      "id": 109,
+      "eo": "Bonŝanco",
+      "fr": "Buona fortuna",
+      "lessonId": 31,
+      "category": "Espressione"
+    },
+    {
+      "id": 110,
+      "eo": "Bopatrino",
+      "fr": "Suocera",
+      "lessonId": 55,
+      "category": "Nome"
+    },
+    {
+      "id": 111,
+      "eo": "Bopatro",
+      "fr": "Suocero",
+      "lessonId": 55,
+      "category": "Nome"
+    },
+    {
+      "id": 112,
+      "eo": "Bordo",
+      "fr": "Costa / Riva",
+      "lessonId": 65,
+      "category": "Nome"
+    },
+    {
+      "id": 113,
+      "eo": "Boto",
+      "fr": "Stivale",
+      "lessonId": 68,
+      "category": "Nome"
+    },
+    {
+      "id": 114,
+      "eo": "Botono(j)",
+      "fr": "Bottone",
+      "lessonId": 5,
+      "category": "Nome"
+    },
+    {
+      "id": 115,
+      "eo": "Brakhorloĝo",
+      "fr": "Orologio (da polso)",
+      "lessonId": 41,
+      "category": "Nome"
+    },
+    {
+      "id": 116,
+      "eo": "Brako",
+      "fr": "Braccio",
+      "lessonId": 75,
+      "category": "Nome"
+    },
+    {
+      "id": 117,
+      "eo": "Brakumi",
+      "fr": "Stringere tra le braccia / Abbracciare",
+      "lessonId": 67,
+      "category": "Verbo"
+    },
+    {
+      "id": 118,
+      "eo": "Bretaro",
+      "fr": "Scaffale",
+      "lessonId": 39,
+      "category": "Nome"
+    },
+    {
+      "id": 119,
+      "eo": "Brilanta",
+      "fr": "Brillante",
+      "lessonId": 72,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 120,
+      "eo": "Brili",
+      "fr": "Brillare",
+      "lessonId": 64,
+      "category": "Verbo"
+    },
+    {
+      "id": 121,
+      "eo": "Brueto",
+      "fr": "Piccolo rumore",
+      "lessonId": 23,
+      "category": "Nome"
+    },
+    {
+      "id": 122,
+      "eo": "Bruli",
+      "fr": "Bruciare (intr.)",
+      "lessonId": 46,
+      "category": "Verbo"
+    },
+    {
+      "id": 123,
+      "eo": "Bruligi",
+      "fr": "Bruciare (tr.)",
+      "lessonId": 46,
+      "category": "Verbo"
+    },
+    {
+      "id": 124,
+      "eo": "Bruo(n)",
+      "fr": "Rumore",
+      "lessonId": 13,
+      "category": "Nome"
+    },
+    {
+      "id": 125,
+      "eo": "Buŝo",
+      "fr": "Bocca",
+      "lessonId": 44,
+      "category": "Nome"
+    },
+    {
+      "id": 126,
+      "eo": "Celi",
+      "fr": "Mirare / Avere come obiettivo",
+      "lessonId": 78,
+      "category": "Verbo"
+    },
+    {
+      "id": 127,
+      "eo": "Cento",
+      "fr": "Centinaio",
+      "lessonId": 65,
+      "category": "Nome"
+    },
+    {
+      "id": 128,
+      "eo": "Ceremonio",
+      "fr": "Cerimonia",
+      "lessonId": 86,
+      "category": "Nome"
+    },
+    {
+      "id": 129,
+      "eo": "Certaj",
+      "fr": "Sicuri",
+      "lessonId": 4,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 130,
+      "eo": "Cifero",
+      "fr": "Cifra",
+      "lessonId": 66,
+      "category": "Nome"
+    },
+    {
+      "id": 131,
+      "eo": "Ciferplato",
+      "fr": "Quadrante",
+      "lessonId": 41,
+      "category": "Nome"
+    },
+    {
+      "id": 132,
+      "eo": "Cirklo",
+      "fr": "Cerchio",
+      "lessonId": 71,
+      "category": "Nome"
+    },
+    {
+      "id": 133,
+      "eo": "Ĉambraro",
+      "fr": "Appartamento / Suite",
+      "lessonId": 60,
+      "category": "Nome"
+    },
+    {
+      "id": 134,
+      "eo": "Ĉambro",
+      "fr": "Camera / Stanza",
+      "lessonId": 20,
+      "category": "Nome"
+    },
+    {
+      "id": 135,
+      "eo": "Ĉapitro",
+      "fr": "Capitolo",
+      "lessonId": 90,
+      "category": "Nome"
+    },
+    {
+      "id": 136,
+      "eo": "Ĉar",
+      "fr": "Perché / Giacché / Poiché",
+      "lessonId": 27,
+      "category": "Congiunzione"
+    },
+    {
+      "id": 137,
+      "eo": "Ĉasado",
+      "fr": "Caccia",
+      "lessonId": 53,
+      "category": "Sostantivo (-AD-)"
+    },
+    {
+      "id": 138,
+      "eo": "Ĉasi",
+      "fr": "Cacciare",
+      "lessonId": 53,
+      "category": "Verbo"
+    },
+    {
+      "id": 139,
+      "eo": "Ĉefurbo",
+      "fr": "Capitale / Metropoli",
+      "lessonId": 82,
+      "category": "Nome"
+    },
+    {
+      "id": 140,
+      "eo": "Ĉesi (i)",
+      "fr": "Cessare / Smettere",
+      "lessonId": 37,
+      "category": "Verbo"
+    },
+    {
+      "id": 141,
+      "eo": "Ĉia",
+      "fr": "Ogni sorta di",
+      "lessonId": 36,
+      "category": "Aggettivo (Corr.)"
+    },
+    {
+      "id": 142,
+      "eo": "Ĉial",
+      "fr": "Per ogni ragione",
+      "lessonId": 27,
+      "category": "Avverbio"
+    },
+    {
+      "id": 143,
+      "eo": "Ĉiam",
+      "fr": "Sempre",
+      "lessonId": 25,
+      "category": "Avverbio"
+    },
+    {
+      "id": 144,
+      "eo": "Ĉie",
+      "fr": "Ovunque / Dappertutto",
+      "lessonId": 13,
+      "category": "Avverbio"
+    },
+    {
+      "id": 145,
+      "eo": "Ĉiel",
+      "fr": "In ogni modo",
+      "lessonId": 26,
+      "category": "Avverbio"
+    },
+    {
+      "id": 146,
+      "eo": "Ĉien",
+      "fr": "Ovunque (direzione)",
+      "lessonId": 62,
+      "category": "Correlativo"
+    },
+    {
+      "id": 147,
+      "eo": "Ĉies",
+      "fr": "Di tutti",
+      "lessonId": 30,
+      "category": "Avverbio"
+    },
+    {
+      "id": 148,
+      "eo": "Ĉiom",
+      "fr": "Tutto (quantità)",
+      "lessonId": 29,
+      "category": "Avverbio"
+    },
+    {
+      "id": 149,
+      "eo": "Ĉion",
+      "fr": "Tutto (oggetto)",
+      "lessonId": 10,
+      "category": "Pronome"
+    },
+    {
+      "id": 150,
+      "eo": "Ĉirkaŭ",
+      "fr": "Intorno a / Verso",
+      "lessonId": 65,
+      "category": "Preposizione"
+    },
+    {
+      "id": 151,
+      "eo": "Ĉirkaŭi",
+      "fr": "Circondare / Accerchiare",
+      "lessonId": 82,
+      "category": "Verbo"
+    },
+    {
+      "id": 152,
+      "eo": "Ĉiu",
+      "fr": "Ogni / Ciascuno",
+      "lessonId": 15,
+      "category": "Pronome/Agg."
+    },
+    {
+      "id": 153,
+      "eo": "Ĉiufoje",
+      "fr": "Ogni volta",
+      "lessonId": 80,
+      "category": "Avverbio"
+    },
+    {
+      "id": 154,
+      "eo": "Ĉu",
+      "fr": "Per caso (domanda)",
+      "lessonId": 1,
+      "category": "Interrogativo"
+    },
+    {
+      "id": 155,
+      "eo": "Ĉu ne?",
+      "fr": "Non è vero?",
+      "lessonId": 81,
+      "category": "Locuzione"
+    },
+    {
+      "id": 156,
+      "eo": "Danĝera",
+      "fr": "Pericoloso",
+      "lessonId": 19,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 157,
+      "eo": "Danĝerinda",
+      "fr": "Pericoloso",
+      "lessonId": 23,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 158,
+      "eo": "Danĝero",
+      "fr": "Pericolo",
+      "lessonId": 12,
+      "category": "Nome"
+    },
+    {
+      "id": 159,
+      "eo": "Dankema",
+      "fr": "Riconoscente / Grato/a",
+      "lessonId": 87,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 160,
+      "eo": "Dato",
+      "fr": "Data",
+      "lessonId": 43,
+      "category": "Nome"
+    },
+    {
+      "id": 161,
+      "eo": "Daŭri",
+      "fr": "Durare",
+      "lessonId": 65,
+      "category": "Verbo"
+    },
+    {
+      "id": 162,
+      "eo": "Daŭrigi",
+      "fr": "Continuare",
+      "lessonId": 24,
+      "category": "Verbo"
+    },
+    {
+      "id": 163,
+      "eo": "De",
+      "fr": "Di / Da",
+      "lessonId": 3,
+      "category": "Preposizione"
+    },
+    {
+      "id": 164,
+      "eo": "Decembro",
+      "fr": "Dicembre",
+      "lessonId": 43,
+      "category": "Nome"
+    },
+    {
+      "id": 165,
+      "eo": "Decidi",
+      "fr": "Decidere",
+      "lessonId": 87,
+      "category": "Verbo"
+    },
+    {
+      "id": 166,
+      "eo": "Deĉifri",
+      "fr": "Decifrare",
+      "lessonId": 88,
+      "category": "Verbo"
+    },
+    {
+      "id": 167,
+      "eo": "Defekto",
+      "fr": "Difetto",
+      "lessonId": 72,
+      "category": "Nome"
+    },
+    {
+      "id": 168,
+      "eo": "Defio",
+      "fr": "Sfida",
+      "lessonId": 66,
+      "category": "Nome"
+    },
+    {
+      "id": 169,
+      "eo": "Dek",
+      "fr": "Dieci",
+      "lessonId": 10,
+      "category": "Numero"
+    },
+    {
+      "id": 170,
+      "eo": "Dek du",
+      "fr": "Dodici",
+      "lessonId": 12,
+      "category": "Numero"
+    },
+    {
+      "id": 171,
+      "eo": "Dek kvar",
+      "fr": "Quattordici",
+      "lessonId": 14,
+      "category": "Numero"
+    },
+    {
+      "id": 172,
+      "eo": "Dek kvin",
+      "fr": "Quindici",
+      "lessonId": 15,
+      "category": "Numero"
+    },
+    {
+      "id": 173,
+      "eo": "Dek naŭ",
+      "fr": "Diciannove",
+      "lessonId": 19,
+      "category": "Numero"
+    },
+    {
+      "id": 174,
+      "eo": "Dek ok",
+      "fr": "Diciotto",
+      "lessonId": 18,
+      "category": "Numero"
+    },
+    {
+      "id": 175,
+      "eo": "Dek sep",
+      "fr": "Diciassette",
+      "lessonId": 17,
+      "category": "Numero"
+    },
+    {
+      "id": 176,
+      "eo": "Dek ses",
+      "fr": "Sedici",
+      "lessonId": 16,
+      "category": "Numero"
+    },
+    {
+      "id": 177,
+      "eo": "Dekstren",
+      "fr": "Verso destra",
+      "lessonId": 62,
+      "category": "Avverbio"
+    },
+    {
+      "id": 178,
+      "eo": "Dek tri",
+      "fr": "Tredici",
+      "lessonId": 13,
+      "category": "Numero"
+    },
+    {
+      "id": 179,
+      "eo": "Dek unu",
+      "fr": "Undici",
+      "lessonId": 11,
+      "category": "Numero"
+    },
+    {
+      "id": 180,
+      "eo": "Demandi",
+      "fr": "Chiedere / Domandare",
+      "lessonId": 27,
+      "category": "Verbo"
+    },
+    {
+      "id": 181,
+      "eo": "Denove",
+      "fr": "Di nuovo",
+      "lessonId": 14,
+      "category": "Avverbio"
+    },
+    {
+      "id": 182,
+      "eo": "Densa",
+      "fr": "Fitto / Denso",
+      "lessonId": 24,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 183,
+      "eo": "Dentrado",
+      "fr": "Ingranaggio",
+      "lessonId": 41,
+      "category": "Nome"
+    },
+    {
+      "id": 184,
+      "eo": "Des",
+      "fr": "Tanto più (in ju... des...)",
+      "lessonId": 69,
+      "category": "Avverbio"
+    },
+    {
+      "id": 185,
+      "eo": "Desegni",
+      "fr": "Disegnare",
+      "lessonId": 88,
+      "category": "Verbo"
+    },
+    {
+      "id": 186,
+      "eo": "Detalo",
+      "fr": "Dettaglio",
+      "lessonId": 40,
+      "category": "Nome"
+    },
+    {
+      "id": 187,
+      "eo": "Detrui",
+      "fr": "Distruggere",
+      "lessonId": 45,
+      "category": "Verbo"
+    },
+    {
+      "id": 188,
+      "eo": "Detruita",
+      "fr": "Distrutto",
+      "lessonId": 45,
+      "category": "Aggettivo (P. Passato)"
+    },
+    {
+      "id": 189,
+      "eo": "Devas",
+      "fr": "Dovere",
+      "lessonId": 13,
+      "category": "Verbo"
+    },
+    {
+      "id": 190,
+      "eo": "Digno",
+      "fr": "Dignità",
+      "lessonId": 85,
+      "category": "Nome"
+    },
+    {
+      "id": 191,
+      "eo": "Dimanĉo",
+      "fr": "Domenica",
+      "lessonId": 43,
+      "category": "Nome"
+    },
+    {
+      "id": 192,
+      "eo": "Dio",
+      "fr": "Dio",
+      "lessonId": 31,
+      "category": "Nome"
+    },
+    {
+      "id": 193,
+      "eo": "Direkto",
+      "fr": "Direzione",
+      "lessonId": 54,
+      "category": "Nome"
+    },
+    {
+      "id": 194,
+      "eo": "Direktoro",
+      "fr": "Direttore",
+      "lessonId": 67,
+      "category": "Nome"
+    },
+    {
+      "id": 195,
+      "eo": "Diri",
+      "fr": "Dire",
+      "lessonId": 31,
+      "category": "Verbo"
+    },
+    {
+      "id": 196,
+      "eo": "Disbati",
+      "fr": "Disperdere (con la forza)",
+      "lessonId": 54,
+      "category": "Verbo"
+    },
+    {
+      "id": 197,
+      "eo": "Disdoni",
+      "fr": "Distribuire",
+      "lessonId": 54,
+      "category": "Verbo"
+    },
+    {
+      "id": 198,
+      "eo": "Disiĝi",
+      "fr": "Separarsi / Dissiparsi",
+      "lessonId": 54,
+      "category": "Verbo"
+    },
+    {
+      "id": 199,
+      "eo": "Disiri",
+      "fr": "Separarsi (camminando)",
+      "lessonId": 54,
+      "category": "Verbo"
+    },
+    {
+      "id": 200,
+      "eo": "Disĵeti",
+      "fr": "Spargere",
+      "lessonId": 54,
+      "category": "Verbo"
+    },
+    {
+      "id": 201,
+      "eo": "Diskonigi",
+      "fr": "Divulgare",
+      "lessonId": 54,
+      "category": "Verbo"
+    },
+    {
+      "id": 202,
+      "eo": "Diskreta",
+      "fr": "Discreto",
+      "lessonId": 26,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 203,
+      "eo": "Disrompi",
+      "fr": "Spezzare / Frantumare",
+      "lessonId": 54,
+      "category": "Verbo"
+    },
+    {
+      "id": 204,
+      "eo": "Disŝiri",
+      "fr": "Stracciare (a pezzi)",
+      "lessonId": 54,
+      "category": "Verbo"
+    },
+    {
+      "id": 205,
+      "eo": "Distanco",
+      "fr": "Distanza",
+      "lessonId": 23,
+      "category": "Nome"
+    },
+    {
+      "id": 206,
+      "eo": "Disvastigi",
+      "fr": "Propagare",
+      "lessonId": 54,
+      "category": "Verbo"
+    },
+    {
+      "id": 207,
+      "eo": "Do",
+      "fr": "Dunque / Quindi",
+      "lessonId": 18,
+      "category": "Congiunzione"
+    },
+    {
+      "id": 208,
+      "eo": "Doktoro",
+      "fr": "Dottore / Medico",
+      "lessonId": 79,
+      "category": "Nome"
+    },
+    {
+      "id": 209,
+      "eo": "Dokumentaro",
+      "fr": "Documentazione",
+      "lessonId": 17,
+      "category": "Nome"
+    },
+    {
+      "id": 210,
+      "eo": "Doloro",
+      "fr": "Dolore",
+      "lessonId": 50,
+      "category": "Nome"
+    },
+    {
+      "id": 211,
+      "eo": "Domaĉo",
+      "fr": "Tugurio / Catapecchia",
+      "lessonId": 67,
+      "category": "Nome"
+    },
+    {
+      "id": 212,
+      "eo": "Domaro",
+      "fr": "Tenuta / Dominio",
+      "lessonId": 17,
+      "category": "Nome"
+    },
+    {
+      "id": 213,
+      "eo": "Domego",
+      "fr": "Maniero",
+      "lessonId": 19,
+      "category": "Nome"
+    },
+    {
+      "id": 214,
+      "eo": "Domo",
+      "fr": "Casa",
+      "lessonId": 16,
+      "category": "Nome"
+    },
+    {
+      "id": 215,
+      "eo": "Doni",
+      "fr": "Dare",
+      "lessonId": 31,
+      "category": "Verbo"
+    },
+    {
+      "id": 216,
+      "eo": "Dormi",
+      "fr": "Dormire",
+      "lessonId": 25,
+      "category": "Verbo"
+    },
+    {
+      "id": 217,
+      "eo": "Dormis",
+      "fr": "Dormire (passato)",
+      "lessonId": 11,
+      "category": "Verbo"
+    },
+    {
+      "id": 218,
+      "eo": "Dosiero",
+      "fr": "Fascicolo",
+      "lessonId": 80,
+      "category": "Nome"
+    },
+    {
+      "id": 219,
+      "eo": "Dozo",
+      "fr": "Dose",
+      "lessonId": 79,
+      "category": "Nome"
+    },
+    {
+      "id": 220,
+      "eo": "Droni",
+      "fr": "Annegare",
+      "lessonId": 75,
+      "category": "Verbo"
+    },
+    {
+      "id": 221,
+      "eo": "Du",
+      "fr": "Due",
+      "lessonId": 2,
+      "category": "Numero"
+    },
+    {
+      "id": 222,
+      "eo": "Dudek",
+      "fr": "Venti",
+      "lessonId": 20,
+      "category": "Numero"
+    },
+    {
+      "id": 223,
+      "eo": "Dudek du",
+      "fr": "Ventidue",
+      "lessonId": 22,
+      "category": "Numero"
+    },
+    {
+      "id": 224,
+      "eo": "Dudek tri",
+      "fr": "Ventitré",
+      "lessonId": 23,
+      "category": "Numero"
+    },
+    {
+      "id": 225,
+      "eo": "Dudek unu",
+      "fr": "Ventuno",
+      "lessonId": 21,
+      "category": "Numero"
+    },
+    {
+      "id": 226,
+      "eo": "Dum",
+      "fr": "Durante",
+      "lessonId": 41,
+      "category": "Preposizione"
+    },
+    {
+      "id": 227,
+      "eo": "Dungi",
+      "fr": "Assumere / Ingaggiare",
+      "lessonId": 80,
+      "category": "Verbo"
+    },
+    {
+      "id": 228,
+      "eo": "Duobla",
+      "fr": "Doppio",
+      "lessonId": 78,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 229,
+      "eo": "Duono",
+      "fr": "Mezzo / Metà",
+      "lessonId": 41,
+      "category": "Nome"
+    },
+    {
+      "id": 230,
+      "eo": "Duope",
+      "fr": "In due / A due a due",
+      "lessonId": 78,
+      "category": "Avverbio"
+    },
+    {
+      "id": 231,
+      "eo": "Ebla",
+      "fr": "Possibile",
+      "lessonId": 57,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 232,
+      "eo": "Eble",
+      "fr": "Forse",
+      "lessonId": 11,
+      "category": "Avverbio"
+    },
+    {
+      "id": 233,
+      "eo": "Eĉ",
+      "fr": "Persino / Perfino",
+      "lessonId": 68,
+      "category": "Avverbio"
+    },
+    {
+      "id": 234,
+      "eo": "Efektive",
+      "fr": "In effetti / Effettivamente / In realtà",
+      "lessonId": 81,
+      "category": "Avverbio"
+    },
+    {
+      "id": 235,
+      "eo": "Egoismo",
+      "fr": "Egoismo",
+      "lessonId": 85,
+      "category": "Nome"
+    },
+    {
+      "id": 236,
+      "eo": "Ekaŭdi",
+      "fr": "Sentire / Udire (improvvisamente)",
+      "lessonId": 52,
+      "category": "Verbo"
+    },
+    {
+      "id": 237,
+      "eo": "Ekbrili",
+      "fr": "Scintillare",
+      "lessonId": 52,
+      "category": "Verbo"
+    },
+    {
+      "id": 238,
+      "eo": "Ekde",
+      "fr": "Da / A partire da",
+      "lessonId": 65,
+      "category": "Preposizione"
+    },
+    {
+      "id": 239,
+      "eo": "Ekdormi",
+      "fr": "Addormentarsi",
+      "lessonId": 52,
+      "category": "Verbo"
+    },
+    {
+      "id": 240,
+      "eo": "Eki",
+      "fr": "Iniziare",
+      "lessonId": 52,
+      "category": "Verbo"
+    },
+    {
+      "id": 241,
+      "eo": "Ekiri",
+      "fr": "Partire",
+      "lessonId": 52,
+      "category": "Verbo"
+    },
+    {
+      "id": 242,
+      "eo": "Ekkrii",
+      "fr": "Esclamare",
+      "lessonId": 52,
+      "category": "Verbo"
+    },
+    {
+      "id": 243,
+      "eo": "Eksamiko",
+      "fr": "Ex amico",
+      "lessonId": 73,
+      "category": "Nome"
+    },
+    {
+      "id": 244,
+      "eo": "Ekscito",
+      "fr": "Eccitazione / Emozione",
+      "lessonId": 66,
+      "category": "Nome"
+    },
+    {
+      "id": 245,
+      "eo": "Eksdirektoro",
+      "fr": "Ex direttore",
+      "lessonId": 73,
+      "category": "Nome"
+    },
+    {
+      "id": 246,
+      "eo": "Eksperto",
+      "fr": "Esperto/a",
+      "lessonId": 78,
+      "category": "Nome"
+    },
+    {
+      "id": 247,
+      "eo": "Ekspozicio",
+      "fr": "Mostra / Esposizione",
+      "lessonId": 86,
+      "category": "Nome"
+    },
+    {
+      "id": 248,
+      "eo": "Ekstari",
+      "fr": "Alzarsi (improvvisamente)",
+      "lessonId": 52,
+      "category": "Verbo"
+    },
+    {
+      "id": 249,
+      "eo": "Ekster",
+      "fr": "All'esterno / Fuori",
+      "lessonId": 18,
+      "category": "Preposizione"
+    },
+    {
+      "id": 250,
+      "eo": "Ekvidi",
+      "fr": "Scorgere",
+      "lessonId": 52,
+      "category": "Verbo"
+    },
+    {
+      "id": 251,
+      "eo": "Ekzamenas",
+      "fr": "Esaminare",
+      "lessonId": 6,
+      "category": "Verbo"
+    },
+    {
+      "id": 252,
+      "eo": "El",
+      "fr": "Da (fuori da)",
+      "lessonId": 18,
+      "category": "Preposizione"
+    },
+    {
+      "id": 253,
+      "eo": "Elekti",
+      "fr": "Scegliere",
+      "lessonId": 47,
+      "category": "Verbo"
+    },
+    {
+      "id": 254,
+      "eo": "Elektito",
+      "fr": "Eletto",
+      "lessonId": 47,
+      "category": "Sostantivo (Participio)"
+    },
+    {
+      "id": 255,
+      "eo": "Elekto",
+      "fr": "Scelta",
+      "lessonId": 32,
+      "category": "Nome"
+    },
+    {
+      "id": 256,
+      "eo": "Elektronika",
+      "fr": "Elettronico/a",
+      "lessonId": 86,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 257,
+      "eo": "Eliras",
+      "fr": "Uscire",
+      "lessonId": 18,
+      "category": "Verbo"
+    },
+    {
+      "id": 258,
+      "eo": "Elirejo",
+      "fr": "Uscita / Via d'uscita",
+      "lessonId": 69,
+      "category": "Nome"
+    },
+    {
+      "id": 259,
+      "eo": "Elkore",
+      "fr": "Di tutto cuore / Cordialmente",
+      "lessonId": 87,
+      "category": "Avverbio"
+    },
+    {
+      "id": 260,
+      "eo": "Elsendi",
+      "fr": "Trasmettere / Diffondere",
+      "lessonId": 71,
+      "category": "Verbo"
+    },
+    {
+      "id": 261,
+      "eo": "Enhavo",
+      "fr": "Contenuto",
+      "lessonId": 15,
+      "category": "Nome"
+    },
+    {
+      "id": 262,
+      "eo": "Enigmo",
+      "fr": "Enigma",
+      "lessonId": 40,
+      "category": "Nome"
+    },
+    {
+      "id": 263,
+      "eo": "Eniri",
+      "fr": "Entrare",
+      "lessonId": 34,
+      "category": "Verbo"
+    },
+    {
+      "id": 264,
+      "eo": "Eniris",
+      "fr": "Entrare (passato)",
+      "lessonId": 11,
+      "category": "Verbo"
+    },
+    {
+      "id": 265,
+      "eo": "Enmeti",
+      "fr": "Inserire",
+      "lessonId": 34,
+      "category": "Verbo"
+    },
+    {
+      "id": 266,
+      "eo": "Entute",
+      "fr": "In tutto / In totale",
+      "lessonId": 78,
+      "category": "Avverbio"
+    },
+    {
+      "id": 267,
+      "eo": "Eraro",
+      "fr": "Errore",
+      "lessonId": 89,
+      "category": "Nome"
+    },
+    {
+      "id": 268,
+      "eo": "Ereto",
+      "fr": "Particella / Atomo",
+      "lessonId": 60,
+      "category": "Nome"
+    },
+    {
+      "id": 269,
+      "eo": "Ero",
+      "fr": "Elemento / Frammento",
+      "lessonId": 60,
+      "category": "Nome"
+    },
+    {
+      "id": 270,
+      "eo": "Escepto",
+      "fr": "Eccezione",
+      "lessonId": 85,
+      "category": "Nome"
+    },
+    {
+      "id": 271,
+      "eo": "Eskapo",
+      "fr": "Evasione",
+      "lessonId": 23,
+      "category": "Nome"
+    },
+    {
+      "id": 272,
+      "eo": "Esperantisto",
+      "fr": "Esperantista",
+      "lessonId": 89,
+      "category": "Nome"
+    },
+    {
+      "id": 273,
+      "eo": "Esperanto",
+      "fr": "Esperanto",
+      "lessonId": 89,
+      "category": "Nome proprio"
+    },
+    {
+      "id": 274,
+      "eo": "Esplori",
+      "fr": "Indagare / Esplorare / Analizzare",
+      "lessonId": 76,
+      "category": "Verbo"
+    },
+    {
+      "id": 275,
+      "eo": "Estas",
+      "fr": "Essere (presente)",
+      "lessonId": 1,
+      "category": "Verbo"
+    },
+    {
+      "id": 276,
+      "eo": "Estingi",
+      "fr": "Spegnere",
+      "lessonId": 48,
+      "category": "Verbo"
+    },
+    {
+      "id": 277,
+      "eo": "Estonteco",
+      "fr": "Futuro",
+      "lessonId": 44,
+      "category": "Nome"
+    },
+    {
+      "id": 278,
+      "eo": "Estro",
+      "fr": "Capo",
+      "lessonId": 47,
+      "category": "Nome"
+    },
+    {
+      "id": 279,
+      "eo": "Estu",
+      "fr": "Sii / Siate",
+      "lessonId": 31,
+      "category": "Verbo (Imperativo)"
+    },
+    {
+      "id": 280,
+      "eo": "Etaĝo",
+      "fr": "Piano",
+      "lessonId": 19,
+      "category": "Nome"
+    },
+    {
+      "id": 281,
+      "eo": "Eterna",
+      "fr": "Eterno",
+      "lessonId": 37,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 282,
+      "eo": "Eŭropo",
+      "fr": "Europa",
+      "lessonId": 22,
+      "category": "Nome proprio"
+    },
+    {
+      "id": 283,
+      "eo": "Facile",
+      "fr": "Facilmente",
+      "lessonId": 26,
+      "category": "Avverbio"
+    },
+    {
+      "id": 284,
+      "eo": "Facileco",
+      "fr": "Facilità",
+      "lessonId": 89,
+      "category": "Nome"
+    },
+    {
+      "id": 285,
+      "eo": "Fadeno",
+      "fr": "Filo",
+      "lessonId": 40,
+      "category": "Nome"
+    },
+    {
+      "id": 286,
+      "eo": "Fajrero",
+      "fr": "Scintilla",
+      "lessonId": 60,
+      "category": "Nome"
+    },
+    {
+      "id": 287,
+      "eo": "Fakte",
+      "fr": "Di fatto / In effetti",
+      "lessonId": 81,
+      "category": "Avverbio"
+    },
+    {
+      "id": 288,
+      "eo": "Falado",
+      "fr": "Caduta",
+      "lessonId": 53,
+      "category": "Sostantivo (-AD-)"
+    },
+    {
+      "id": 289,
+      "eo": "Fali",
+      "fr": "Cadere",
+      "lessonId": 53,
+      "category": "Verbo"
+    },
+    {
+      "id": 290,
+      "eo": "Falsa",
+      "fr": "Falso / Fittizio / Contraffatto",
+      "lessonId": 72,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 291,
+      "eo": "Falsado",
+      "fr": "Falsificazione / Contraffazione",
+      "lessonId": 76,
+      "category": "Nome"
+    },
+    {
+      "id": 292,
+      "eo": "Familio",
+      "fr": "Famiglia",
+      "lessonId": 17,
+      "category": "Nome"
+    },
+    {
+      "id": 293,
+      "eo": "Fantomo",
+      "fr": "Fantasma",
+      "lessonId": 46,
+      "category": "Nome"
+    },
+    {
+      "id": 294,
+      "eo": "Fari",
+      "fr": "Fare",
+      "lessonId": 45,
+      "category": "Verbo"
+    },
+    {
+      "id": 295,
+      "eo": "Faris",
+      "fr": "Fare (passato)",
+      "lessonId": 11,
+      "category": "Verbo"
+    },
+    {
+      "id": 296,
+      "eo": "Farita",
+      "fr": "Fatto",
+      "lessonId": 45,
+      "category": "Aggettivo (P. Passato)"
+    },
+    {
+      "id": 297,
+      "eo": "Februaro",
+      "fr": "Febbraio",
+      "lessonId": 43,
+      "category": "Nome"
+    },
+    {
+      "id": 298,
+      "eo": "Feliĉe",
+      "fr": "Fortunatamente",
+      "lessonId": 75,
+      "category": "Avverbio"
+    },
+    {
+      "id": 299,
+      "eo": "Feliĉo",
+      "fr": "Felicità",
+      "lessonId": 86,
+      "category": "Nome"
+    },
+    {
+      "id": 300,
+      "eo": "Fenestreto",
+      "fr": "Abbaino",
+      "lessonId": 23,
+      "category": "Nome"
+    },
+    {
+      "id": 301,
+      "eo": "Fenestro",
+      "fr": "Finestra",
+      "lessonId": 4,
+      "category": "Nome"
+    },
+    {
+      "id": 302,
+      "eo": "Feraĵo",
+      "fr": "Oggetto di ferro",
+      "lessonId": 58,
+      "category": "Nome"
+    },
+    {
+      "id": 303,
+      "eo": "Ferdeko",
+      "fr": "Ponte (nave)",
+      "lessonId": 13,
+      "category": "Nome"
+    },
+    {
+      "id": 304,
+      "eo": "Feriado",
+      "fr": "Vacanze / Ferie",
+      "lessonId": 90,
+      "category": "Nome"
+    },
+    {
+      "id": 305,
+      "eo": "Fermado",
+      "fr": "Chiusura",
+      "lessonId": 53,
+      "category": "Sostantivo (-AD-)"
+    },
+    {
+      "id": 306,
+      "eo": "Fermi",
+      "fr": "Chiudere",
+      "lessonId": 45,
+      "category": "Verbo"
+    },
+    {
+      "id": 307,
+      "eo": "Fermita",
+      "fr": "Chiuso",
+      "lessonId": 13,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 308,
+      "eo": "Fero",
+      "fr": "Ferro (metallo)",
+      "lessonId": 66,
+      "category": "Nome"
+    },
+    {
+      "id": 309,
+      "eo": "Festi",
+      "fr": "Festeggiare / Celebrare",
+      "lessonId": 81,
+      "category": "Verbo"
+    },
+    {
+      "id": 310,
+      "eo": "Fiabo (sinistra)",
+      "fr": "Abbaiare sinistro",
+      "lessonId": 59,
+      "category": "Nome"
+    },
+    {
+      "id": 311,
+      "eo": "Fiafero",
+      "fr": "Affare losco",
+      "lessonId": 59,
+      "category": "Nome"
+    },
+    {
+      "id": 312,
+      "eo": "Fiaski",
+      "fr": "Fallire / Fare fiasco",
+      "lessonId": 83,
+      "category": "Verbo"
+    },
+    {
+      "id": 313,
+      "eo": "Fidi",
+      "fr": "Fidarsi",
+      "lessonId": 26,
+      "category": "Verbo"
+    },
+    {
+      "id": 314,
+      "eo": "Fiere",
+      "fr": "Fieramente",
+      "lessonId": 18,
+      "category": "Avverbio"
+    },
+    {
+      "id": 315,
+      "eo": "Fierulo",
+      "fr": "Superbo / Orgoglioso",
+      "lessonId": 82,
+      "category": "Nome"
+    },
+    {
+      "id": 316,
+      "eo": "Fihomo",
+      "fr": "Scellerato",
+      "lessonId": 59,
+      "category": "Nome"
+    },
+    {
+      "id": 317,
+      "eo": "Filoko",
+      "fr": "Luogo infame",
+      "lessonId": 59,
+      "category": "Nome"
+    },
+    {
+      "id": 318,
+      "eo": "Financa",
+      "fr": "Finanziario/a",
+      "lessonId": 80,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 319,
+      "eo": "Fine",
+      "fr": "Infine / Finalmente",
+      "lessonId": 16,
+      "category": "Avverbio"
+    },
+    {
+      "id": 320,
+      "eo": "Fingringo",
+      "fr": "Ditale",
+      "lessonId": 73,
+      "category": "Nome"
+    },
+    {
+      "id": 321,
+      "eo": "Fini",
+      "fr": "Finire",
+      "lessonId": 44,
+      "category": "Verbo"
+    },
+    {
+      "id": 322,
+      "eo": "Finigi",
+      "fr": "Finire",
+      "lessonId": 34,
+      "category": "Verbo"
+    },
+    {
+      "id": 323,
+      "eo": "Finiĝi",
+      "fr": "Finire / Terminare",
+      "lessonId": 88,
+      "category": "Verbo"
+    },
+    {
+      "id": 324,
+      "eo": "Fino",
+      "fr": "Fine",
+      "lessonId": 75,
+      "category": "Nome"
+    },
+    {
+      "id": 325,
+      "eo": "Flakono",
+      "fr": "Fiala / Boccetta",
+      "lessonId": 79,
+      "category": "Nome"
+    },
+    {
+      "id": 326,
+      "eo": "Flanka",
+      "fr": "Laterale",
+      "lessonId": 18,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 327,
+      "eo": "Flanko",
+      "fr": "Lato / Fianco",
+      "lessonId": 83,
+      "category": "Nome"
+    },
+    {
+      "id": 328,
+      "eo": "Flava",
+      "fr": "Giallo",
+      "lessonId": 30,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 329,
+      "eo": "Floreto",
+      "fr": "Fiorellino",
+      "lessonId": 23,
+      "category": "Nome"
+    },
+    {
+      "id": 330,
+      "eo": "Floro",
+      "fr": "Fiore",
+      "lessonId": 23,
+      "category": "Nome"
+    },
+    {
+      "id": 331,
+      "eo": "Flugi",
+      "fr": "Volare (di un uccello)",
+      "lessonId": 38,
+      "category": "Verbo"
+    },
+    {
+      "id": 332,
+      "eo": "Flui",
+      "fr": "Scorrere / Fluire",
+      "lessonId": 45,
+      "category": "Verbo"
+    },
+    {
+      "id": 333,
+      "eo": "Flustri",
+      "fr": "Sussurrare",
+      "lessonId": 37,
+      "category": "Verbo"
+    },
+    {
+      "id": 334,
+      "eo": "Folioj",
+      "fr": "Foglie",
+      "lessonId": 25,
+      "category": "Nome"
+    },
+    {
+      "id": 335,
+      "eo": "Fondi",
+      "fr": "Fondare / Creare",
+      "lessonId": 87,
+      "category": "Verbo"
+    },
+    {
+      "id": 336,
+      "eo": "Fonduso",
+      "fr": "Fondazione / Fondo (finanziario)",
+      "lessonId": 87,
+      "category": "Nome"
+    },
+    {
+      "id": 337,
+      "eo": "For",
+      "fr": "Lontano (in lontananza)",
+      "lessonId": 64,
+      "category": "Avverbio"
+    },
+    {
+      "id": 338,
+      "eo": "Forgesi",
+      "fr": "Dimenticare",
+      "lessonId": 27,
+      "category": "Verbo"
+    },
+    {
+      "id": 339,
+      "eo": "Forgesito",
+      "fr": "Dimenticato",
+      "lessonId": 47,
+      "category": "Sostantivo (Participio)"
+    },
+    {
+      "id": 340,
+      "eo": "Forigi",
+      "fr": "Eliminare / Allontanare / Togliere",
+      "lessonId": 79,
+      "category": "Verbo"
+    },
+    {
+      "id": 341,
+      "eo": "Foriras",
+      "fr": "Se ne va",
+      "lessonId": 15,
+      "category": "Verbo"
+    },
+    {
+      "id": 342,
+      "eo": "Foriro",
+      "fr": "Partenza",
+      "lessonId": 31,
+      "category": "Nome"
+    },
+    {
+      "id": 343,
+      "eo": "Forĵeti",
+      "fr": "Gettare via",
+      "lessonId": 83,
+      "category": "Verbo"
+    },
+    {
+      "id": 344,
+      "eo": "Forkuri",
+      "fr": "Fuggire (correndo via)",
+      "lessonId": 38,
+      "category": "Verbo"
+    },
+    {
+      "id": 345,
+      "eo": "Forkuris",
+      "fr": "Fuggire (passato)",
+      "lessonId": 11,
+      "category": "Verbo"
+    },
+    {
+      "id": 346,
+      "eo": "Forlasita",
+      "fr": "Abbandonato",
+      "lessonId": 25,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 347,
+      "eo": "Formo",
+      "fr": "Forma",
+      "lessonId": 34,
+      "category": "Nome"
+    },
+    {
+      "id": 348,
+      "eo": "Forta",
+      "fr": "Forte",
+      "lessonId": 13,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 349,
+      "eo": "Foti",
+      "fr": "Fotografare",
+      "lessonId": 67,
+      "category": "Verbo"
+    },
+    {
+      "id": 350,
+      "eo": "Foto",
+      "fr": "Foto",
+      "lessonId": 44,
+      "category": "Nome"
+    },
+    {
+      "id": 351,
+      "eo": "Frapado",
+      "fr": "Colpo / Bussare",
+      "lessonId": 53,
+      "category": "Sostantivo (-AD-)"
+    },
+    {
+      "id": 352,
+      "eo": "Frapi",
+      "fr": "Colpire",
+      "lessonId": 45,
+      "category": "Verbo"
+    },
+    {
+      "id": 353,
+      "eo": "Fraŭlino",
+      "fr": "Signorina",
+      "lessonId": 72,
+      "category": "Nome"
+    },
+    {
+      "id": 354,
+      "eo": "Fremda",
+      "fr": "Straniero / Estraneo",
+      "lessonId": 61,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 355,
+      "eo": "Freneza",
+      "fr": "Pazzo",
+      "lessonId": 26,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 356,
+      "eo": "Freŝa",
+      "fr": "Fresco",
+      "lessonId": 25,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 357,
+      "eo": "Fuĝi",
+      "fr": "Fuggire",
+      "lessonId": 48,
+      "category": "Verbo"
+    },
+    {
+      "id": 358,
+      "eo": "Funkcii",
+      "fr": "Funzionare",
+      "lessonId": 66,
+      "category": "Verbo"
+    },
+    {
+      "id": 359,
+      "eo": "Gajni",
+      "fr": "Vincere",
+      "lessonId": 81,
+      "category": "Verbo"
+    },
+    {
+      "id": 360,
+      "eo": "Ganto",
+      "fr": "Guanto",
+      "lessonId": 50,
+      "category": "Nome"
+    },
+    {
+      "id": 361,
+      "eo": "Garantii",
+      "fr": "Garantire",
+      "lessonId": 72,
+      "category": "Verbo"
+    },
+    {
+      "id": 362,
+      "eo": "Gardi",
+      "fr": "Custodire / Tenere",
+      "lessonId": 31,
+      "category": "Verbo"
+    },
+    {
+      "id": 363,
+      "eo": "Gardisto",
+      "fr": "Custode / Guardiano",
+      "lessonId": 8,
+      "category": "Nome"
+    },
+    {
+      "id": 364,
+      "eo": "Gardoturo",
+      "fr": "Torre di guardia",
+      "lessonId": 65,
+      "category": "Nome"
+    },
+    {
+      "id": 365,
+      "eo": "Gasto",
+      "fr": "Ospite",
+      "lessonId": 27,
+      "category": "Nome"
+    },
+    {
+      "id": 366,
+      "eo": "Geamikoj",
+      "fr": "Amici (misti)",
+      "lessonId": 55,
+      "category": "Nome"
+    },
+    {
+      "id": 367,
+      "eo": "Gefratoj",
+      "fr": "Fratelli e sorelle",
+      "lessonId": 55,
+      "category": "Nome"
+    },
+    {
+      "id": 368,
+      "eo": "Geinstruistoj",
+      "fr": "Insegnanti (misti)",
+      "lessonId": 55,
+      "category": "Nome"
+    },
+    {
+      "id": 369,
+      "eo": "Genia",
+      "fr": "Geniale",
+      "lessonId": 15,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 370,
+      "eo": "Gepatroj",
+      "fr": "Genitori",
+      "lessonId": 55,
+      "category": "Nome"
+    },
+    {
+      "id": 371,
+      "eo": "Gesinjoroj",
+      "fr": "Signore e signori",
+      "lessonId": 20,
+      "category": "Pronome"
+    },
+    {
+      "id": 372,
+      "eo": "Giganta",
+      "fr": "Gigantesco",
+      "lessonId": 17,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 373,
+      "eo": "Glavingo",
+      "fr": "Fodero (di spada)",
+      "lessonId": 73,
+      "category": "Nome"
+    },
+    {
+      "id": 374,
+      "eo": "Glavo",
+      "fr": "Spada",
+      "lessonId": 73,
+      "category": "Nome"
+    },
+    {
+      "id": 375,
+      "eo": "Gliti",
+      "fr": "Scivolare",
+      "lessonId": 32,
+      "category": "Verbo"
+    },
+    {
+      "id": 376,
+      "eo": "Gliti",
+      "fr": "Scivolare",
+      "lessonId": 48,
+      "category": "Verbo"
+    },
+    {
+      "id": 377,
+      "eo": "Golfeto",
+      "fr": "Cala / Baia piccola",
+      "lessonId": 65,
+      "category": "Nome"
+    },
+    {
+      "id": 378,
+      "eo": "Granda",
+      "fr": "Grande",
+      "lessonId": 2,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 379,
+      "eo": "Gratetoj",
+      "fr": "Graffi (plurale)",
+      "lessonId": 83,
+      "category": "Nome"
+    },
+    {
+      "id": 380,
+      "eo": "Gratuli",
+      "fr": "Congratularsi / Complimentarsi",
+      "lessonId": 87,
+      "category": "Verbo"
+    },
+    {
+      "id": 381,
+      "eo": "Grava(j)",
+      "fr": "Importante",
+      "lessonId": 5,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 382,
+      "eo": "Gravi",
+      "fr": "Essere importante",
+      "lessonId": 68,
+      "category": "Verbo"
+    },
+    {
+      "id": 383,
+      "eo": "Gravinda",
+      "fr": "Notevole",
+      "lessonId": 23,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 384,
+      "eo": "Grimpado",
+      "fr": "Salita / Scalata",
+      "lessonId": 65,
+      "category": "Nome"
+    },
+    {
+      "id": 385,
+      "eo": "Grimpi",
+      "fr": "Arrampicarsi / Salire",
+      "lessonId": 69,
+      "category": "Verbo"
+    },
+    {
+      "id": 386,
+      "eo": "Griza",
+      "fr": "Grigio",
+      "lessonId": 45,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 387,
+      "eo": "Guto",
+      "fr": "Goccia",
+      "lessonId": 79,
+      "category": "Nome"
+    },
+    {
+      "id": 388,
+      "eo": "Gvidi",
+      "fr": "Guidare",
+      "lessonId": 64,
+      "category": "Verbo"
+    },
+    {
+      "id": 389,
+      "eo": "Ĝardeneto",
+      "fr": "Giardinetto",
+      "lessonId": 23,
+      "category": "Nome"
+    },
+    {
+      "id": 390,
+      "eo": "Ĝardeno",
+      "fr": "Giardino",
+      "lessonId": 19,
+      "category": "Nome"
+    },
+    {
+      "id": 391,
+      "eo": "Ĝeni",
+      "fr": "Disturbare",
+      "lessonId": 26,
+      "category": "Verbo"
+    },
+    {
+      "id": 392,
+      "eo": "Ĝi",
+      "fr": "Lui/Lei (oggetto)",
+      "lessonId": 2,
+      "category": "Pronome"
+    },
+    {
+      "id": 393,
+      "eo": "Ĝis",
+      "fr": "Fino a",
+      "lessonId": 29,
+      "category": "Preposizione"
+    },
+    {
+      "id": 394,
+      "eo": "Ĝis kiam",
+      "fr": "Fino a quando / Finché",
+      "lessonId": 80,
+      "category": "Locuzione"
+    },
+    {
+      "id": 395,
+      "eo": "Ĝustatempe",
+      "fr": "Giusto in tempo / Al momento giusto",
+      "lessonId": 75,
+      "category": "Avverbio"
+    },
+    {
+      "id": 396,
+      "eo": "Halo",
+      "fr": "Atrio / Sala",
+      "lessonId": 36,
+      "category": "Nome"
+    },
+    {
+      "id": 397,
+      "eo": "Halti",
+      "fr": "Fermarsi",
+      "lessonId": 40,
+      "category": "Verbo"
+    },
+    {
+      "id": 398,
+      "eo": "Haltigi",
+      "fr": "Fermare / Arrestare (qlcn/qlcs)",
+      "lessonId": 51,
+      "category": "Verbo"
+    },
+    {
+      "id": 399,
+      "eo": "Haltigita",
+      "fr": "Arresto (azione di)",
+      "lessonId": 45,
+      "category": "Aggettivo (P. Passato)"
+    },
+    {
+      "id": 400,
+      "eo": "Halto",
+      "fr": "Fermata / Sosta",
+      "lessonId": 40,
+      "category": "Nome"
+    },
+    {
+      "id": 401,
+      "eo": "Hararo",
+      "fr": "Capigliatura / Chioma",
+      "lessonId": 17,
+      "category": "Nome"
+    },
+    {
+      "id": 402,
+      "eo": "Haro(j)(n)",
+      "fr": "Capello",
+      "lessonId": 9,
+      "category": "Nome"
+    },
+    {
+      "id": 403,
+      "eo": "Haŭto",
+      "fr": "Pelle",
+      "lessonId": 50,
+      "category": "Nome"
+    },
+    {
+      "id": 404,
+      "eo": "Havas",
+      "fr": "Avere",
+      "lessonId": 6,
+      "category": "Verbo"
+    },
+    {
+      "id": 405,
+      "eo": "Haveno",
+      "fr": "Porto",
+      "lessonId": 12,
+      "category": "Nome"
+    },
+    {
+      "id": 406,
+      "eo": "Hela",
+      "fr": "Chiaro / Luminoso",
+      "lessonId": 39,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 407,
+      "eo": "Helpi",
+      "fr": "Aiutare",
+      "lessonId": 11,
+      "category": "Verbo"
+    },
+    {
+      "id": 408,
+      "eo": "Heredaĵo",
+      "fr": "Eredità",
+      "lessonId": 73,
+      "category": "Nome"
+    },
+    {
+      "id": 409,
+      "eo": "Heredi",
+      "fr": "Ereditare",
+      "lessonId": 73,
+      "category": "Verbo"
+    },
+    {
+      "id": 410,
+      "eo": "Hieraŭ",
+      "fr": "Ieri",
+      "lessonId": 8,
+      "category": "Avverbio"
+    },
+    {
+      "id": 411,
+      "eo": "Hodiaŭ",
+      "fr": "Oggi",
+      "lessonId": 43,
+      "category": "Avverbio"
+    },
+    {
+      "id": 412,
+      "eo": "Homo",
+      "fr": "Uomo (essere umano)",
+      "lessonId": 18,
+      "category": "Nome"
+    },
+    {
+      "id": 413,
+      "eo": "Honoro",
+      "fr": "Onore",
+      "lessonId": 86,
+      "category": "Nome"
+    },
+    {
+      "id": 414,
+      "eo": "Hontinda",
+      "fr": "Vergognoso/a",
+      "lessonId": 81,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 415,
+      "eo": "Horloĝo",
+      "fr": "Orologio",
+      "lessonId": 41,
+      "category": "Nome"
+    },
+    {
+      "id": 416,
+      "eo": "Horo",
+      "fr": "Ora",
+      "lessonId": 41,
+      "category": "Nome"
+    },
+    {
+      "id": 417,
+      "eo": "Humida",
+      "fr": "Umido/a",
+      "lessonId": 74,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 418,
+      "eo": "Hundego",
+      "fr": "Grosso cane",
+      "lessonId": 19,
+      "category": "Nome"
+    },
+    {
+      "id": 419,
+      "eo": "Hundo",
+      "fr": "Cane",
+      "lessonId": 33,
+      "category": "Nome"
+    },
+    {
+      "id": 420,
+      "eo": "Ia",
+      "fr": "Un qualche tipo di",
+      "lessonId": 36,
+      "category": "Aggettivo (Corr.)"
+    },
+    {
+      "id": 421,
+      "eo": "Ial",
+      "fr": "Per una qualche ragione",
+      "lessonId": 27,
+      "category": "Avverbio"
+    },
+    {
+      "id": 422,
+      "eo": "Iam",
+      "fr": "Talvolta / Un tempo",
+      "lessonId": 25,
+      "category": "Avverbio"
+    },
+    {
+      "id": 423,
+      "eo": "Idealismo",
+      "fr": "Idealismo",
+      "lessonId": 85,
+      "category": "Nome"
+    },
+    {
+      "id": 424,
+      "eo": "Ideo(n)",
+      "fr": "Idea",
+      "lessonId": 13,
+      "category": "Nome"
+    },
+    {
+      "id": 425,
+      "eo": "Ie",
+      "fr": "Da qualche parte",
+      "lessonId": 24,
+      "category": "Avverbio"
+    },
+    {
+      "id": 426,
+      "eo": "Iel",
+      "fr": "In qualche modo",
+      "lessonId": 26,
+      "category": "Avverbio"
+    },
+    {
+      "id": 427,
+      "eo": "Ien",
+      "fr": "Da qualche parte (direzione)",
+      "lessonId": 62,
+      "category": "Correlativo"
+    },
+    {
+      "id": 428,
+      "eo": "Ies",
+      "fr": "Di qualcuno",
+      "lessonId": 30,
+      "category": "Avverbio"
+    },
+    {
+      "id": 429,
+      "eo": "Igi",
+      "fr": "Fare / Rendere",
+      "lessonId": 51,
+      "category": "Verbo"
+    },
+    {
+      "id": 430,
+      "eo": "Ignori",
+      "fr": "Ignorare / Non tenere conto",
+      "lessonId": 90,
+      "category": "Verbo"
+    },
+    {
+      "id": 431,
+      "eo": "Iĝi",
+      "fr": "Diventare",
+      "lessonId": 50,
+      "category": "Verbo"
+    },
+    {
+      "id": 432,
+      "eo": "Ili",
+      "fr": "Loro / Essi / Esse",
+      "lessonId": 4,
+      "category": "Pronome"
+    },
+    {
+      "id": 433,
+      "eo": "Ilin",
+      "fr": "Li/Le (oggetto)",
+      "lessonId": 9,
+      "category": "Pronome"
+    },
+    {
+      "id": 434,
+      "eo": "Inda",
+      "fr": "Degno",
+      "lessonId": 38,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 435,
+      "eo": "Indi",
+      "fr": "Valere la pena",
+      "lessonId": 68,
+      "category": "Verbo"
+    },
+    {
+      "id": 436,
+      "eo": "Indico",
+      "fr": "Indizio",
+      "lessonId": 4,
+      "category": "Nome"
+    },
+    {
+      "id": 437,
+      "eo": "Infaneco",
+      "fr": "Infanzia",
+      "lessonId": 44,
+      "category": "Nome"
+    },
+    {
+      "id": 438,
+      "eo": "Informi",
+      "fr": "Informare",
+      "lessonId": 86,
+      "category": "Verbo"
+    },
+    {
+      "id": 439,
+      "eo": "Informo(j)(n)",
+      "fr": "Informazione",
+      "lessonId": 12,
+      "category": "Nome"
+    },
+    {
+      "id": 440,
+      "eo": "Inko",
+      "fr": "Inchiostro",
+      "lessonId": 46,
+      "category": "Nome"
+    },
+    {
+      "id": 441,
+      "eo": "Inkujo",
+      "fr": "Calamaio",
+      "lessonId": 73,
+      "category": "Nome"
+    },
+    {
+      "id": 442,
+      "eo": "Insulo",
+      "fr": "Isola",
+      "lessonId": 62,
+      "category": "Nome"
+    },
+    {
+      "id": 443,
+      "eo": "Inteligenta",
+      "fr": "Intelligente",
+      "lessonId": 22,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 444,
+      "eo": "Inter",
+      "fr": "Tra / Fra",
+      "lessonId": 16,
+      "category": "Preposizione"
+    },
+    {
+      "id": 445,
+      "eo": "Interkompreno",
+      "fr": "Comprensione reciproca",
+      "lessonId": 89,
+      "category": "Nome"
+    },
+    {
+      "id": 446,
+      "eo": "Internacia",
+      "fr": "Internazionale",
+      "lessonId": 89,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 447,
+      "eo": "Interogacio",
+      "fr": "Interrogatorio",
+      "lessonId": 81,
+      "category": "Nome"
+    },
+    {
+      "id": 448,
+      "eo": "Interveni",
+      "fr": "Intervenire",
+      "lessonId": 83,
+      "category": "Verbo"
+    },
+    {
+      "id": 449,
+      "eo": "Intervjuo",
+      "fr": "Intervista / Colloquio",
+      "lessonId": 89,
+      "category": "Nome"
+    },
+    {
+      "id": 450,
+      "eo": "Inviti",
+      "fr": "Invitare",
+      "lessonId": 27,
+      "category": "Verbo"
+    },
+    {
+      "id": 451,
+      "eo": "Io",
+      "fr": "Qualcosa",
+      "lessonId": 24,
+      "category": "Pronome"
+    },
+    {
+      "id": 452,
+      "eo": "Iom",
+      "fr": "Un po'",
+      "lessonId": 29,
+      "category": "Avverbio"
+    },
+    {
+      "id": 453,
+      "eo": "Iros",
+      "fr": "Andare (futuro)",
+      "lessonId": 12,
+      "category": "Verbo"
+    },
+    {
+      "id": 454,
+      "eo": "Iu",
+      "fr": "Qualcuno",
+      "lessonId": 13,
+      "category": "Pronome"
+    },
+    {
+      "id": 455,
+      "eo": "Izolita",
+      "fr": "Isolato/a",
+      "lessonId": 62,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 456,
+      "eo": "Ja",
+      "fr": "Certamente / Davvero",
+      "lessonId": 68,
+      "category": "Particella"
+    },
+    {
+      "id": 457,
+      "eo": "Januaro",
+      "fr": "Gennaio",
+      "lessonId": 43,
+      "category": "Nome"
+    },
+    {
+      "id": 458,
+      "eo": "Jarcento",
+      "fr": "Secolo",
+      "lessonId": 41,
+      "category": "Nome"
+    },
+    {
+      "id": 459,
+      "eo": "Jaro",
+      "fr": "Anno",
+      "lessonId": 43,
+      "category": "Nome"
+    },
+    {
+      "id": 460,
+      "eo": "Je",
+      "fr": "(prep. indefinita)",
+      "lessonId": 32,
+      "category": "Preposizione"
+    },
+    {
+      "id": 461,
+      "eo": "Jen",
+      "fr": "Ecco",
+      "lessonId": 2,
+      "category": "Avverbio"
+    },
+    {
+      "id": 462,
+      "eo": "Jes",
+      "fr": "Sì",
+      "lessonId": 1,
+      "category": "Affermazione"
+    },
+    {
+      "id": 463,
+      "eo": "Ju",
+      "fr": "Più (in ju pli... des pli...)",
+      "lessonId": 69,
+      "category": "Avverbio"
+    },
+    {
+      "id": 464,
+      "eo": "Juĝisto",
+      "fr": "Giudice",
+      "lessonId": 76,
+      "category": "Nome"
+    },
+    {
+      "id": 465,
+      "eo": "Juĝo",
+      "fr": "Giudizio / Processo",
+      "lessonId": 85,
+      "category": "Nome"
+    },
+    {
+      "id": 466,
+      "eo": "Julio",
+      "fr": "Luglio",
+      "lessonId": 43,
+      "category": "Nome"
+    },
+    {
+      "id": 467,
+      "eo": "Juna",
+      "fr": "Giovane",
+      "lessonId": 44,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 468,
+      "eo": "Junio",
+      "fr": "Giugno",
+      "lessonId": 43,
+      "category": "Nome"
+    },
+    {
+      "id": 469,
+      "eo": "Justeco",
+      "fr": "Giustizia (virtù/principio)",
+      "lessonId": 85,
+      "category": "Nome"
+    },
+    {
+      "id": 470,
+      "eo": "Juvelaĵo",
+      "fr": "Gioiello",
+      "lessonId": 58,
+      "category": "Nome"
+    },
+    {
+      "id": 471,
+      "eo": "Juvelo",
+      "fr": "Gioiello",
+      "lessonId": 34,
+      "category": "Nome"
+    },
+    {
+      "id": 472,
+      "eo": "Juvelŝtelisto",
+      "fr": "Ladro di gioielli",
+      "lessonId": 82,
+      "category": "Nome"
+    },
+    {
+      "id": 473,
+      "eo": "Ĵaŭdo",
+      "fr": "Giovedì",
+      "lessonId": 43,
+      "category": "Nome"
+    },
+    {
+      "id": 474,
+      "eo": "Ĵeti",
+      "fr": "Gettare / Lanciare",
+      "lessonId": 54,
+      "category": "Verbo"
+    },
+    {
+      "id": 475,
+      "eo": "Ĵuri",
+      "fr": "Giurare / Prestare giuramento",
+      "lessonId": 85,
+      "category": "Verbo"
+    },
+    {
+      "id": 476,
+      "eo": "Ĵurnalisto",
+      "fr": "Giornalista",
+      "lessonId": 86,
+      "category": "Nome"
+    },
+    {
+      "id": 477,
+      "eo": "Ĵus",
+      "fr": "Proprio / Appena (temporale)",
+      "lessonId": 48,
+      "category": "Avverbio"
+    },
+    {
+      "id": 478,
+      "eo": "Kabano",
+      "fr": "Capanna",
+      "lessonId": 25,
+      "category": "Nome"
+    },
+    {
+      "id": 479,
+      "eo": "Kabineto",
+      "fr": "Studio / Ufficio",
+      "lessonId": 46,
+      "category": "Nome"
+    },
+    {
+      "id": 480,
+      "eo": "Kabino",
+      "fr": "Cabina",
+      "lessonId": 13,
+      "category": "Nome"
+    },
+    {
+      "id": 481,
+      "eo": "Kafejo",
+      "fr": "Caffè / Caffetteria (luogo)",
+      "lessonId": 11,
+      "category": "Nome"
+    },
+    {
+      "id": 482,
+      "eo": "Kafo",
+      "fr": "Caffè (bevanda)",
+      "lessonId": 81,
+      "category": "Nome"
+    },
+    {
+      "id": 483,
+      "eo": "Kaj",
+      "fr": "E",
+      "lessonId": 2,
+      "category": "Congiunzione"
+    },
+    {
+      "id": 484,
+      "eo": "Kajero",
+      "fr": "Quaderno / Taccuino",
+      "lessonId": 88,
+      "category": "Nome"
+    },
+    {
+      "id": 485,
+      "eo": "Kajo",
+      "fr": "Banchina / Molo",
+      "lessonId": 61,
+      "category": "Nome"
+    },
+    {
+      "id": 486,
+      "eo": "Kalendaro",
+      "fr": "Calendario",
+      "lessonId": 43,
+      "category": "Nome"
+    },
+    {
+      "id": 487,
+      "eo": "Kalibro",
+      "fr": "Calibro",
+      "lessonId": 78,
+      "category": "Nome"
+    },
+    {
+      "id": 488,
+      "eo": "Kameno",
+      "fr": "Camino",
+      "lessonId": 27,
+      "category": "Nome"
+    },
+    {
+      "id": 489,
+      "eo": "Kanalo",
+      "fr": "Canale",
+      "lessonId": 19,
+      "category": "Nome"
+    },
+    {
+      "id": 490,
+      "eo": "Kandelabro",
+      "fr": "Candelabro",
+      "lessonId": 74,
+      "category": "Nome"
+    },
+    {
+      "id": 491,
+      "eo": "Kandelingo",
+      "fr": "Candeliere",
+      "lessonId": 73,
+      "category": "Nome"
+    },
+    {
+      "id": 492,
+      "eo": "Kandelo",
+      "fr": "Candela",
+      "lessonId": 46,
+      "category": "Nome"
+    },
+    {
+      "id": 493,
+      "eo": "Kapabli",
+      "fr": "Essere capace di / Potere",
+      "lessonId": 75,
+      "category": "Verbo"
+    },
+    {
+      "id": 494,
+      "eo": "Kapelo",
+      "fr": "Cappella",
+      "lessonId": 72,
+      "category": "Nome"
+    },
+    {
+      "id": 495,
+      "eo": "Kapitano",
+      "fr": "Capitano",
+      "lessonId": 12,
+      "category": "Nome"
+    },
+    {
+      "id": 496,
+      "eo": "Kapitulaci",
+      "fr": "Capitolare / Arrendersi",
+      "lessonId": 83,
+      "category": "Verbo"
+    },
+    {
+      "id": 497,
+      "eo": "Kapo",
+      "fr": "Testa",
+      "lessonId": 16,
+      "category": "Nome"
+    },
+    {
+      "id": 498,
+      "eo": "Kapti",
+      "fr": "Prendere / Catturare",
+      "lessonId": 68,
+      "category": "Verbo"
+    },
+    {
+      "id": 499,
+      "eo": "Kaptilo",
+      "fr": "Trappola",
+      "lessonId": 68,
+      "category": "Nome"
+    },
+    {
+      "id": 500,
+      "eo": "Kaptita",
+      "fr": "Catturato",
+      "lessonId": 45,
+      "category": "Aggettivo (P. Passato)"
+    },
+    {
+      "id": 501,
+      "eo": "Kaptito",
+      "fr": "Prigioniero",
+      "lessonId": 47,
+      "category": "Sostantivo (Participio)"
+    },
+    {
+      "id": 502,
+      "eo": "Kara",
+      "fr": "Caro / Cara",
+      "lessonId": 87,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 503,
+      "eo": "Kaŝas",
+      "fr": "Nascondere",
+      "lessonId": 9,
+      "category": "Verbo"
+    },
+    {
+      "id": 504,
+      "eo": "Kaŝejo",
+      "fr": "Nascondiglio",
+      "lessonId": 12,
+      "category": "Nome"
+    },
+    {
+      "id": 505,
+      "eo": "Kaŝiĝi",
+      "fr": "Nascondersi",
+      "lessonId": 62,
+      "category": "Verbo"
+    },
+    {
+      "id": 506,
+      "eo": "Kaŝu",
+      "fr": "Nascondi (imperativo)",
+      "lessonId": 13,
+      "category": "Verbo"
+    },
+    {
+      "id": 507,
+      "eo": "Kateno",
+      "fr": "Catena / Manetta",
+      "lessonId": 68,
+      "category": "Nome"
+    },
+    {
+      "id": 508,
+      "eo": "Kato",
+      "fr": "Gatto",
+      "lessonId": 18,
+      "category": "Nome"
+    },
+    {
+      "id": 509,
+      "eo": "Kelo",
+      "fr": "Cantina",
+      "lessonId": 19,
+      "category": "Nome"
+    },
+    {
+      "id": 510,
+      "eo": "Kesto",
+      "fr": "Cassa / Baule",
+      "lessonId": 67,
+      "category": "Nome"
+    },
+    {
+      "id": 511,
+      "eo": "Kia",
+      "fr": "Che tipo di",
+      "lessonId": 36,
+      "category": "Aggettivo (Corr.)"
+    },
+    {
+      "id": 512,
+      "eo": "Kial",
+      "fr": "Perché",
+      "lessonId": 9,
+      "category": "Interrogativo"
+    },
+    {
+      "id": 513,
+      "eo": "Kialo",
+      "fr": "Ragione / Causa",
+      "lessonId": 27,
+      "category": "Nome"
+    },
+    {
+      "id": 514,
+      "eo": "Kiam",
+      "fr": "Quando",
+      "lessonId": 25,
+      "category": "Avverbio"
+    },
+    {
+      "id": 515,
+      "eo": "Kie",
+      "fr": "Dove",
+      "lessonId": 1,
+      "category": "Avverbio"
+    },
+    {
+      "id": 516,
+      "eo": "Kiel",
+      "fr": "Come",
+      "lessonId": 26,
+      "category": "Avverbio"
+    },
+    {
+      "id": 517,
+      "eo": "Kien?",
+      "fr": "Verso dove?",
+      "lessonId": 61,
+      "category": "Correlativo"
+    },
+    {
+      "id": 518,
+      "eo": "Kies",
+      "fr": "Di chi",
+      "lessonId": 30,
+      "category": "Avverbio"
+    },
+    {
+      "id": 519,
+      "eo": "Kilometro",
+      "fr": "Chilometro",
+      "lessonId": 29,
+      "category": "Nome"
+    },
+    {
+      "id": 520,
+      "eo": "Kiom (da)",
+      "fr": "Quanto / Quanti",
+      "lessonId": 29,
+      "category": "Correlativo"
+    },
+    {
+      "id": 521,
+      "eo": "Klarigi",
+      "fr": "Spiegare / Chiarire",
+      "lessonId": 89,
+      "category": "Verbo"
+    },
+    {
+      "id": 522,
+      "eo": "Klarigo",
+      "fr": "Spiegazione / Chiarimento",
+      "lessonId": 89,
+      "category": "Nome"
+    },
+    {
+      "id": 523,
+      "eo": "Klariĝi",
+      "fr": "Chiarirsi",
+      "lessonId": 34,
+      "category": "Verbo"
+    },
+    {
+      "id": 524,
+      "eo": "Kliento",
+      "fr": "Cliente",
+      "lessonId": 82,
+      "category": "Nome"
+    },
+    {
+      "id": 525,
+      "eo": "Klubo",
+      "fr": "Club",
+      "lessonId": 89,
+      "category": "Nome"
+    },
+    {
+      "id": 526,
+      "eo": "Kodo(n)",
+      "fr": "Codice",
+      "lessonId": 6,
+      "category": "Nome"
+    },
+    {
+      "id": 527,
+      "eo": "Kofro",
+      "fr": "Baule / Cassapanca",
+      "lessonId": 29,
+      "category": "Nome"
+    },
+    {
+      "id": 528,
+      "eo": "Kolektanto(n)",
+      "fr": "Collezionista",
+      "lessonId": 6,
+      "category": "Nome"
+    },
+    {
+      "id": 529,
+      "eo": "Kolektas",
+      "fr": "Collezionare",
+      "lessonId": 9,
+      "category": "Verbo"
+    },
+    {
+      "id": 530,
+      "eo": "Kolera",
+      "fr": "Arrabbiato",
+      "lessonId": 27,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 531,
+      "eo": "Kolere",
+      "fr": "Con rabbia / Rabbiosamente",
+      "lessonId": 10,
+      "category": "Avverbio"
+    },
+    {
+      "id": 532,
+      "eo": "Komenco",
+      "fr": "Inizio / Principio",
+      "lessonId": 88,
+      "category": "Nome"
+    },
+    {
+      "id": 533,
+      "eo": "Komisaro",
+      "fr": "Commissario",
+      "lessonId": 76,
+      "category": "Nome"
+    },
+    {
+      "id": 534,
+      "eo": "Kompleta",
+      "fr": "Completo",
+      "lessonId": 20,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 535,
+      "eo": "Kompliceco",
+      "fr": "Complicità",
+      "lessonId": 76,
+      "category": "Nome"
+    },
+    {
+      "id": 536,
+      "eo": "Komplico",
+      "fr": "Complice",
+      "lessonId": 76,
+      "category": "Nome"
+    },
+    {
+      "id": 537,
+      "eo": "Komprenas",
+      "fr": "Comprendere",
+      "lessonId": 5,
+      "category": "Verbo"
+    },
+    {
+      "id": 538,
+      "eo": "Komuniki",
+      "fr": "Comunicare",
+      "lessonId": 89,
+      "category": "Verbo"
+    },
+    {
+      "id": 539,
+      "eo": "Konato",
+      "fr": "Conoscenza (persona)",
+      "lessonId": 81,
+      "category": "Nome"
+    },
+    {
+      "id": 540,
+      "eo": "Koncerto",
+      "fr": "Concerto",
+      "lessonId": 37,
+      "category": "Nome"
+    },
+    {
+      "id": 541,
+      "eo": "Kondamni",
+      "fr": "Condannare",
+      "lessonId": 80,
+      "category": "Verbo"
+    },
+    {
+      "id": 542,
+      "eo": "Kondamno",
+      "fr": "Condanna",
+      "lessonId": 80,
+      "category": "Nome"
+    },
+    {
+      "id": 543,
+      "eo": "Konduki",
+      "fr": "Condurre",
+      "lessonId": 32,
+      "category": "Verbo"
+    },
+    {
+      "id": 544,
+      "eo": "Konduti",
+      "fr": "Comportarsi / Condursi",
+      "lessonId": 90,
+      "category": "Verbo"
+    },
+    {
+      "id": 545,
+      "eo": "Konfeso",
+      "fr": "Confessione",
+      "lessonId": 81,
+      "category": "Nome"
+    },
+    {
+      "id": 546,
+      "eo": "Konfirmi",
+      "fr": "Confermare",
+      "lessonId": 72,
+      "category": "Verbo"
+    },
+    {
+      "id": 547,
+      "eo": "Konfuzi",
+      "fr": "Confondere / Imbrogliare",
+      "lessonId": 54,
+      "category": "Verbo"
+    },
+    {
+      "id": 548,
+      "eo": "Koni",
+      "fr": "Conoscere",
+      "lessonId": 74,
+      "category": "Verbo"
+    },
+    {
+      "id": 549,
+      "eo": "Konscienco",
+      "fr": "Coscienza (morale)",
+      "lessonId": 85,
+      "category": "Nome"
+    },
+    {
+      "id": 550,
+      "eo": "Konsenti",
+      "fr": "Essere d'accordo / Acconsentire",
+      "lessonId": 76,
+      "category": "Verbo"
+    },
+    {
+      "id": 551,
+      "eo": "Konsideri",
+      "fr": "Considerare",
+      "lessonId": 85,
+      "category": "Verbo"
+    },
+    {
+      "id": 552,
+      "eo": "Konsilo",
+      "fr": "Consiglio",
+      "lessonId": 31,
+      "category": "Nome"
+    },
+    {
+      "id": 553,
+      "eo": "Konstato",
+      "fr": "Constatazione / Rilievo",
+      "lessonId": 76,
+      "category": "Nome"
+    },
+    {
+      "id": 554,
+      "eo": "Konstrui",
+      "fr": "Costruire",
+      "lessonId": 44,
+      "category": "Verbo"
+    },
+    {
+      "id": 555,
+      "eo": "Kontinento",
+      "fr": "Continente",
+      "lessonId": 71,
+      "category": "Nome"
+    },
+    {
+      "id": 556,
+      "eo": "Konto",
+      "fr": "Conto (bancario)",
+      "lessonId": 73,
+      "category": "Nome"
+    },
+    {
+      "id": 557,
+      "eo": "Kontrakto",
+      "fr": "Contratto",
+      "lessonId": 80,
+      "category": "Nome"
+    },
+    {
+      "id": 558,
+      "eo": "Kontraŭ",
+      "fr": "Contro",
+      "lessonId": 47,
+      "category": "Preposizione"
+    },
+    {
+      "id": 559,
+      "eo": "Kontroli",
+      "fr": "Verificare / Controllare",
+      "lessonId": 79,
+      "category": "Verbo"
+    },
+    {
+      "id": 560,
+      "eo": "Kopii",
+      "fr": "Copiare",
+      "lessonId": 72,
+      "category": "Verbo"
+    },
+    {
+      "id": 561,
+      "eo": "Kopio",
+      "fr": "Copia",
+      "lessonId": 72,
+      "category": "Nome"
+    },
+    {
+      "id": 562,
+      "eo": "Koridoreto",
+      "fr": "Piccolo corridoio",
+      "lessonId": 23,
+      "category": "Nome"
+    },
+    {
+      "id": 563,
+      "eo": "Koridoro",
+      "fr": "Corridoio",
+      "lessonId": 11,
+      "category": "Nome"
+    },
+    {
+      "id": 564,
+      "eo": "Kornico",
+      "fr": "Cornicione",
+      "lessonId": 48,
+      "category": "Nome"
+    },
+    {
+      "id": 565,
+      "eo": "Koro",
+      "fr": "Cuore",
+      "lessonId": 38,
+      "category": "Nome"
+    },
+    {
+      "id": 566,
+      "eo": "Koverto(n)",
+      "fr": "Busta",
+      "lessonId": 10,
+      "category": "Nome"
+    },
+    {
+      "id": 567,
+      "eo": "Kovrilo",
+      "fr": "Copertina",
+      "lessonId": 39,
+      "category": "Nome"
+    },
+    {
+      "id": 568,
+      "eo": "Kovrita",
+      "fr": "Coperto/a",
+      "lessonId": 45,
+      "category": "Aggettivo (P. Passato)"
+    },
+    {
+      "id": 569,
+      "eo": "Krado",
+      "fr": "Grata / Inferriata",
+      "lessonId": 69,
+      "category": "Nome"
+    },
+    {
+      "id": 570,
+      "eo": "Kraketi",
+      "fr": "Scricchiolare / Crepitare",
+      "lessonId": 75,
+      "category": "Verbo"
+    },
+    {
+      "id": 571,
+      "eo": "Kreadi / Krei",
+      "fr": "Creare (krei)",
+      "lessonId": 89,
+      "category": "Verbo"
+    },
+    {
+      "id": 572,
+      "eo": "Kredebla",
+      "fr": "Credibile",
+      "lessonId": 57,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 573,
+      "eo": "Kredema",
+      "fr": "Credulo",
+      "lessonId": 58,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 574,
+      "eo": "Kreski",
+      "fr": "Crescere / Aumentare",
+      "lessonId": 64,
+      "category": "Verbo"
+    },
+    {
+      "id": 575,
+      "eo": "Kriego",
+      "fr": "Gran grido / Urlo",
+      "lessonId": 83,
+      "category": "Nome"
+    },
+    {
+      "id": 576,
+      "eo": "Krii",
+      "fr": "Urlare / Gridare",
+      "lessonId": 27,
+      "category": "Verbo"
+    },
+    {
+      "id": 577,
+      "eo": "Krimo",
+      "fr": "Crimine",
+      "lessonId": 71,
+      "category": "Nome"
+    },
+    {
+      "id": 578,
+      "eo": "Krimulo",
+      "fr": "Criminale",
+      "lessonId": 73,
+      "category": "Nome"
+    },
+    {
+      "id": 579,
+      "eo": "Kripto",
+      "fr": "Cripta",
+      "lessonId": 72,
+      "category": "Nome"
+    },
+    {
+      "id": 580,
+      "eo": "Krizo",
+      "fr": "Crisi",
+      "lessonId": 75,
+      "category": "Nome"
+    },
+    {
+      "id": 581,
+      "eo": "Krom",
+      "fr": "Eccetto / Tranne",
+      "lessonId": 66,
+      "category": "Preposizione"
+    },
+    {
+      "id": 582,
+      "eo": "Krom se",
+      "fr": "A meno che / Salvo se",
+      "lessonId": 66,
+      "category": "Locuzione congiuntiva"
+    },
+    {
+      "id": 583,
+      "eo": "Kruciĝo",
+      "fr": "Incrocio",
+      "lessonId": 54,
+      "category": "Nome"
+    },
+    {
+      "id": 584,
+      "eo": "Kruco",
+      "fr": "Croce",
+      "lessonId": 71,
+      "category": "Nome"
+    },
+    {
+      "id": 585,
+      "eo": "Kruela",
+      "fr": "Crudele",
+      "lessonId": 40,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 586,
+      "eo": "Krutaĵo",
+      "fr": "Scogliera / Dirupo",
+      "lessonId": 65,
+      "category": "Nome"
+    },
+    {
+      "id": 587,
+      "eo": "Kuglo",
+      "fr": "Pallottola (d'arma) / Proiettile",
+      "lessonId": 78,
+      "category": "Nome"
+    },
+    {
+      "id": 588,
+      "eo": "Kuirejo",
+      "fr": "Cucina",
+      "lessonId": 19,
+      "category": "Nome"
+    },
+    {
+      "id": 589,
+      "eo": "Kulpigi",
+      "fr": "Accusare / Incolpare",
+      "lessonId": 80,
+      "category": "Verbo"
+    },
+    {
+      "id": 590,
+      "eo": "Kulpo",
+      "fr": "Colpevolezza / Colpa",
+      "lessonId": 80,
+      "category": "Nome"
+    },
+    {
+      "id": 591,
+      "eo": "Kulpulo",
+      "fr": "Colpevole (persona)",
+      "lessonId": 85,
+      "category": "Nome"
+    },
+    {
+      "id": 592,
+      "eo": "Kultura",
+      "fr": "Culturale",
+      "lessonId": 87,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 593,
+      "eo": "Kune",
+      "fr": "Insieme",
+      "lessonId": 12,
+      "category": "Avverbio"
+    },
+    {
+      "id": 594,
+      "eo": "Kuniĝi",
+      "fr": "Radunarsi / Riunirsi",
+      "lessonId": 75,
+      "category": "Verbo"
+    },
+    {
+      "id": 595,
+      "eo": "Kuracado",
+      "fr": "Trattamento / Cura medica",
+      "lessonId": 79,
+      "category": "Nome"
+    },
+    {
+      "id": 596,
+      "eo": "Kuracilo",
+      "fr": "Rimedio",
+      "lessonId": 51,
+      "category": "Nome"
+    },
+    {
+      "id": 597,
+      "eo": "Kuracista",
+      "fr": "Medico/a",
+      "lessonId": 79,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 598,
+      "eo": "Kuracisto",
+      "fr": "Medico",
+      "lessonId": 50,
+      "category": "Nome"
+    },
+    {
+      "id": 599,
+      "eo": "Kurado",
+      "fr": "Corsa",
+      "lessonId": 53,
+      "category": "Sostantivo (-AD-)"
+    },
+    {
+      "id": 600,
+      "eo": "Kuraĝa",
+      "fr": "Coraggioso",
+      "lessonId": 20,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 601,
+      "eo": "Kuraĝe",
+      "fr": "Coraggiosamente",
+      "lessonId": 83,
+      "category": "Avverbio"
+    },
+    {
+      "id": 602,
+      "eo": "Kuraĝi",
+      "fr": "Osare",
+      "lessonId": 37,
+      "category": "Verbo"
+    },
+    {
+      "id": 603,
+      "eo": "Kuraĝo",
+      "fr": "Coraggio",
+      "lessonId": 66,
+      "category": "Nome"
+    },
+    {
+      "id": 604,
+      "eo": "Kuri",
+      "fr": "Correre",
+      "lessonId": 53,
+      "category": "Verbo"
+    },
+    {
+      "id": 605,
+      "eo": "Kurteno",
+      "fr": "Tenda",
+      "lessonId": 82,
+      "category": "Nome"
+    },
+    {
+      "id": 606,
+      "eo": "Kuŝi",
+      "fr": "Giacere / Essere posato",
+      "lessonId": 71,
+      "category": "Verbo"
+    },
+    {
+      "id": 607,
+      "eo": "Kvankam",
+      "fr": "Sebbene / Benché",
+      "lessonId": 66,
+      "category": "Congiunzione"
+    },
+    {
+      "id": 608,
+      "eo": "Kvar",
+      "fr": "Quattro",
+      "lessonId": 4,
+      "category": "Numero"
+    },
+    {
+      "id": 609,
+      "eo": "Kvarono",
+      "fr": "Quarto",
+      "lessonId": 41,
+      "category": "Nome"
+    },
+    {
+      "id": 610,
+      "eo": "Kvazaŭ",
+      "fr": "Come se / Tale che",
+      "lessonId": 62,
+      "category": "Congiunzione"
+    },
+    {
+      "id": 611,
+      "eo": "Kverelo",
+      "fr": "Lite",
+      "lessonId": 30,
+      "category": "Nome"
+    },
+    {
+      "id": 612,
+      "eo": "Kverko",
+      "fr": "Quercia",
+      "lessonId": 24,
+      "category": "Nome"
+    },
+    {
+      "id": 613,
+      "eo": "Kvin",
+      "fr": "Cinque",
+      "lessonId": 5,
+      "category": "Numero"
+    },
+    {
+      "id": 614,
+      "eo": "La",
+      "fr": "Il/La/I/Gli/Le",
+      "lessonId": 1,
+      "category": "Articolo"
+    },
+    {
+      "id": 615,
+      "eo": "Laboras",
+      "fr": "Lavorare",
+      "lessonId": 8,
+      "category": "Verbo"
+    },
+    {
+      "id": 616,
+      "eo": "Laboratorio",
+      "fr": "Laboratorio",
+      "lessonId": 78,
+      "category": "Nome"
+    },
+    {
+      "id": 617,
+      "eo": "Laborema",
+      "fr": "Lavoratore",
+      "lessonId": 58,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 618,
+      "eo": "Laboristo",
+      "fr": "Operaio",
+      "lessonId": 18,
+      "category": "Nome"
+    },
+    {
+      "id": 619,
+      "eo": "Laca",
+      "fr": "Stanco",
+      "lessonId": 37,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 620,
+      "eo": "Lace",
+      "fr": "Stancamente / Con aria stanca",
+      "lessonId": 8,
+      "category": "Avverbio"
+    },
+    {
+      "id": 621,
+      "eo": "Lacigi",
+      "fr": "Stancare",
+      "lessonId": 51,
+      "category": "Verbo"
+    },
+    {
+      "id": 622,
+      "eo": "Lanterno",
+      "fr": "Lanterna",
+      "lessonId": 39,
+      "category": "Nome"
+    },
+    {
+      "id": 623,
+      "eo": "Larmo",
+      "fr": "Lacrima",
+      "lessonId": 46,
+      "category": "Nome"
+    },
+    {
+      "id": 624,
+      "eo": "Lasi",
+      "fr": "Lasciare",
+      "lessonId": 48,
+      "category": "Verbo"
+    },
+    {
+      "id": 625,
+      "eo": "Laŭ",
+      "fr": "Secondo",
+      "lessonId": 27,
+      "category": "Preposizione"
+    },
+    {
+      "id": 626,
+      "eo": "Laŭdinda",
+      "fr": "Lodevole",
+      "lessonId": 23,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 627,
+      "eo": "Laŭta",
+      "fr": "Forte (suono)",
+      "lessonId": 22,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 628,
+      "eo": "Laŭte",
+      "fr": "Forte (rumore)",
+      "lessonId": 33,
+      "category": "Avverbio"
+    },
+    {
+      "id": 629,
+      "eo": "Leda",
+      "fr": "Di cuoio / In cuoio",
+      "lessonId": 75,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 630,
+      "eo": "Legas",
+      "fr": "Leggere",
+      "lessonId": 10,
+      "category": "Verbo"
+    },
+    {
+      "id": 631,
+      "eo": "Legebla",
+      "fr": "Leggibile",
+      "lessonId": 57,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 632,
+      "eo": "Legendo",
+      "fr": "Leggenda",
+      "lessonId": 27,
+      "category": "Nome"
+    },
+    {
+      "id": 633,
+      "eo": "Leĝa",
+      "fr": "Legale",
+      "lessonId": 76,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 634,
+      "eo": "Leĝo",
+      "fr": "Legge",
+      "lessonId": 76,
+      "category": "Nome"
+    },
+    {
+      "id": 635,
+      "eo": "Lernado",
+      "fr": "Apprendimento",
+      "lessonId": 88,
+      "category": "Nome"
+    },
+    {
+      "id": 636,
+      "eo": "Lerni",
+      "fr": "Imparare",
+      "lessonId": 88,
+      "category": "Verbo"
+    },
+    {
+      "id": 637,
+      "eo": "Letero(n)",
+      "fr": "Lettera",
+      "lessonId": 10,
+      "category": "Nome"
+    },
+    {
+      "id": 638,
+      "eo": "Leviĝi",
+      "fr": "Salire / Alzarsi (intr.)",
+      "lessonId": 74,
+      "category": "Verbo"
+    },
+    {
+      "id": 639,
+      "eo": "Li",
+      "fr": "Lui / Egli",
+      "lessonId": 3,
+      "category": "Pronome"
+    },
+    {
+      "id": 640,
+      "eo": "Libera",
+      "fr": "Libero",
+      "lessonId": 22,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 641,
+      "eo": "Libere",
+      "fr": "Liberamente",
+      "lessonId": 75,
+      "category": "Avverbio"
+    },
+    {
+      "id": 642,
+      "eo": "Libereco",
+      "fr": "Libertà",
+      "lessonId": 23,
+      "category": "Nome"
+    },
+    {
+      "id": 643,
+      "eo": "Liberigi",
+      "fr": "Liberare",
+      "lessonId": 34,
+      "category": "Verbo"
+    },
+    {
+      "id": 644,
+      "eo": "Libraro",
+      "fr": "Biblioteca",
+      "lessonId": 17,
+      "category": "Nome"
+    },
+    {
+      "id": 645,
+      "eo": "Libro",
+      "fr": "Libro",
+      "lessonId": 38,
+      "category": "Nome"
+    },
+    {
+      "id": 646,
+      "eo": "Ligna",
+      "fr": "Di legno / In legno",
+      "lessonId": 25,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 647,
+      "eo": "Lingvistiko",
+      "fr": "Linguistica",
+      "lessonId": 89,
+      "category": "Nome"
+    },
+    {
+      "id": 648,
+      "eo": "Lingvo",
+      "fr": "Lingua (idioma)",
+      "lessonId": 89,
+      "category": "Nome"
+    },
+    {
+      "id": 649,
+      "eo": "Linio",
+      "fr": "Linea",
+      "lessonId": 29,
+      "category": "Nome"
+    },
+    {
+      "id": 650,
+      "eo": "Listo",
+      "fr": "Lista",
+      "lessonId": 47,
+      "category": "Nome"
+    },
+    {
+      "id": 651,
+      "eo": "Lito",
+      "fr": "Letto",
+      "lessonId": 25,
+      "category": "Nome"
+    },
+    {
+      "id": 652,
+      "eo": "Logiko",
+      "fr": "Logica",
+      "lessonId": 89,
+      "category": "Nome"
+    },
+    {
+      "id": 653,
+      "eo": "Loĝanto",
+      "fr": "Abitante",
+      "lessonId": 46,
+      "category": "Sostantivo (Participio)"
+    },
+    {
+      "id": 654,
+      "eo": "Loĝas",
+      "fr": "Abitare",
+      "lessonId": 17,
+      "category": "Verbo"
+    },
+    {
+      "id": 655,
+      "eo": "Loko",
+      "fr": "Posto / Luogo",
+      "lessonId": 2,
+      "category": "Nome"
+    },
+    {
+      "id": 656,
+      "eo": "Longa",
+      "fr": "Lungo",
+      "lessonId": 12,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 657,
+      "eo": "Longo",
+      "fr": "Lunghezza",
+      "lessonId": 65,
+      "category": "Nome"
+    },
+    {
+      "id": 658,
+      "eo": "Ludado",
+      "fr": "Gioco",
+      "lessonId": 37,
+      "category": "Nome"
+    },
+    {
+      "id": 659,
+      "eo": "Ludo",
+      "fr": "Gioco",
+      "lessonId": 37,
+      "category": "Nome"
+    },
+    {
+      "id": 660,
+      "eo": "Lumigi",
+      "fr": "Accendere",
+      "lessonId": 39,
+      "category": "Verbo"
+    },
+    {
+      "id": 661,
+      "eo": "Lumo",
+      "fr": "Luce",
+      "lessonId": 18,
+      "category": "Nome"
+    },
+    {
+      "id": 662,
+      "eo": "Lumturo",
+      "fr": "Faro",
+      "lessonId": 64,
+      "category": "Nome"
+    },
+    {
+      "id": 663,
+      "eo": "Lundo",
+      "fr": "Lunedì",
+      "lessonId": 43,
+      "category": "Nome"
+    },
+    {
+      "id": 664,
+      "eo": "Lupo",
+      "fr": "Lupo",
+      "lessonId": 33,
+      "category": "Nome"
+    },
+    {
+      "id": 665,
+      "eo": "Majo",
+      "fr": "Maggio",
+      "lessonId": 43,
+      "category": "Nome"
+    },
+    {
+      "id": 666,
+      "eo": "Makulo",
+      "fr": "Macchia",
+      "lessonId": 46,
+      "category": "Nome"
+    },
+    {
+      "id": 667,
+      "eo": "Malamiko",
+      "fr": "Nemico",
+      "lessonId": 24,
+      "category": "Nome"
+    },
+    {
+      "id": 668,
+      "eo": "Malantaŭ",
+      "fr": "Dietro",
+      "lessonId": 13,
+      "category": "Preposizione"
+    },
+    {
+      "id": 669,
+      "eo": "Malaperi",
+      "fr": "Scomparire",
+      "lessonId": 64,
+      "category": "Verbo"
+    },
+    {
+      "id": 670,
+      "eo": "Malbenaĵo",
+      "fr": "Maledizione",
+      "lessonId": 45,
+      "category": "Nome"
+    },
+    {
+      "id": 671,
+      "eo": "Malcerte",
+      "fr": "In modo incerto",
+      "lessonId": 8,
+      "category": "Avverbio"
+    },
+    {
+      "id": 672,
+      "eo": "Maldekstren",
+      "fr": "Verso sinistra",
+      "lessonId": 61,
+      "category": "Avverbio"
+    },
+    {
+      "id": 673,
+      "eo": "Malermiĝi",
+      "fr": "Aprirsi",
+      "lessonId": 34,
+      "category": "Verbo"
+    },
+    {
+      "id": 674,
+      "eo": "Malesperu",
+      "fr": "Disperare",
+      "lessonId": 11,
+      "category": "Verbo"
+    },
+    {
+      "id": 675,
+      "eo": "Malfacile",
+      "fr": "Difficilmente",
+      "lessonId": 8,
+      "category": "Avverbio"
+    },
+    {
+      "id": 676,
+      "eo": "Malferminda",
+      "fr": "Da aprire",
+      "lessonId": 23,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 677,
+      "eo": "Malfermis",
+      "fr": "Aprire (passato)",
+      "lessonId": 11,
+      "category": "Verbo"
+    },
+    {
+      "id": 678,
+      "eo": "Malfermu",
+      "fr": "Aprite (imperativo)",
+      "lessonId": 10,
+      "category": "Verbo"
+    },
+    {
+      "id": 679,
+      "eo": "Malforta",
+      "fr": "Debole",
+      "lessonId": 24,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 680,
+      "eo": "Malfrue",
+      "fr": "Tardi",
+      "lessonId": 20,
+      "category": "Avverbio"
+    },
+    {
+      "id": 681,
+      "eo": "Malgranda",
+      "fr": "Piccolo",
+      "lessonId": 4,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 682,
+      "eo": "Malgraŭ",
+      "fr": "Malgrado / Nonostante",
+      "lessonId": 66,
+      "category": "Preposizione"
+    },
+    {
+      "id": 683,
+      "eo": "Malĝoja",
+      "fr": "Triste",
+      "lessonId": 36,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 684,
+      "eo": "Malhela",
+      "fr": "Buio / Scuro",
+      "lessonId": 39,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 685,
+      "eo": "Malhelpi",
+      "fr": "Impedire / Ostacolare",
+      "lessonId": 79,
+      "category": "Verbo"
+    },
+    {
+      "id": 686,
+      "eo": "Maljuna",
+      "fr": "Vecchio",
+      "lessonId": 44,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 687,
+      "eo": "Malkovro",
+      "fr": "Scoperta",
+      "lessonId": 68,
+      "category": "Nome"
+    },
+    {
+      "id": 688,
+      "eo": "Mallarĝa",
+      "fr": "Stretto",
+      "lessonId": 24,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 689,
+      "eo": "Mallarĝe",
+      "fr": "Strettamente / Alle strette",
+      "lessonId": 69,
+      "category": "Avverbio"
+    },
+    {
+      "id": 690,
+      "eo": "Mallaŭte",
+      "fr": "Bassamente / Vilmente",
+      "lessonId": 20,
+      "category": "Avverbio"
+    },
+    {
+      "id": 691,
+      "eo": "Malliberejo",
+      "fr": "Prigione / Carcere",
+      "lessonId": 85,
+      "category": "Nome"
+    },
+    {
+      "id": 692,
+      "eo": "Malluma",
+      "fr": "Buio / Scuro",
+      "lessonId": 22,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 693,
+      "eo": "Mallumo",
+      "fr": "Oscurità / Buio",
+      "lessonId": 39,
+      "category": "Nome"
+    },
+    {
+      "id": 694,
+      "eo": "Malnova",
+      "fr": "Vecchio",
+      "lessonId": 17,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 695,
+      "eo": "Malofta(j)",
+      "fr": "Raro",
+      "lessonId": 5,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 696,
+      "eo": "Malplena",
+      "fr": "Vuoto/a",
+      "lessonId": 2,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 697,
+      "eo": "Malproksime",
+      "fr": "Lontano / In lontananza",
+      "lessonId": 64,
+      "category": "Avverbio"
+    },
+    {
+      "id": 698,
+      "eo": "Malpura",
+      "fr": "Sporco/a",
+      "lessonId": 10,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 699,
+      "eo": "Malrapide",
+      "fr": "Lentamente",
+      "lessonId": 33,
+      "category": "Avverbio"
+    },
+    {
+      "id": 700,
+      "eo": "Malsaĝa",
+      "fr": "Stupido / Sciocco",
+      "lessonId": 20,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 701,
+      "eo": "Malsama",
+      "fr": "Differente / Diverso",
+      "lessonId": 40,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 702,
+      "eo": "Malsaniĝi",
+      "fr": "Ammalarsi",
+      "lessonId": 50,
+      "category": "Verbo"
+    },
+    {
+      "id": 703,
+      "eo": "Malsanulejo",
+      "fr": "Ospedale",
+      "lessonId": 79,
+      "category": "Nome"
+    },
+    {
+      "id": 704,
+      "eo": "Malseka",
+      "fr": "Umido/a",
+      "lessonId": 12,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 705,
+      "eo": "Malsupre",
+      "fr": "In basso / Giù",
+      "lessonId": 13,
+      "category": "Avverbio"
+    },
+    {
+      "id": 706,
+      "eo": "Malsupren",
+      "fr": "Verso il basso",
+      "lessonId": 61,
+      "category": "Avverbio"
+    },
+    {
+      "id": 707,
+      "eo": "Malsupren",
+      "fr": "Verso il basso",
+      "lessonId": 32,
+      "category": "Avverbio"
+    },
+    {
+      "id": 708,
+      "eo": "Malvarma",
+      "fr": "Freddo",
+      "lessonId": 12,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 709,
+      "eo": "Malvarmiĝi",
+      "fr": "Raffreddarsi",
+      "lessonId": 50,
+      "category": "Verbo"
+    },
+    {
+      "id": 710,
+      "eo": "Manĝaĵo",
+      "fr": "Cibo",
+      "lessonId": 29,
+      "category": "Nome"
+    },
+    {
+      "id": 711,
+      "eo": "Manĝi",
+      "fr": "Mangiare",
+      "lessonId": 29,
+      "category": "Verbo"
+    },
+    {
+      "id": 712,
+      "eo": "Maniero",
+      "fr": "Modo / Maniera",
+      "lessonId": 26,
+      "category": "Nome"
+    },
+    {
+      "id": 713,
+      "eo": "Mankas",
+      "fr": "Mancare",
+      "lessonId": 8,
+      "category": "Verbo"
+    },
+    {
+      "id": 714,
+      "eo": "Mankatenoj",
+      "fr": "Manette",
+      "lessonId": 83,
+      "category": "Nome"
+    },
+    {
+      "id": 715,
+      "eo": "Mano",
+      "fr": "Mano",
+      "lessonId": 18,
+      "category": "Nome"
+    },
+    {
+      "id": 716,
+      "eo": "Manpafilo",
+      "fr": "Pistola / Arma da fuoco corta",
+      "lessonId": 82,
+      "category": "Nome"
+    },
+    {
+      "id": 717,
+      "eo": "Mantelo",
+      "fr": "Cappotto",
+      "lessonId": 69,
+      "category": "Nome"
+    },
+    {
+      "id": 718,
+      "eo": "Manuskripto",
+      "fr": "Manoscritto",
+      "lessonId": 90,
+      "category": "Nome"
+    },
+    {
+      "id": 719,
+      "eo": "Mapo",
+      "fr": "Mappa / Carta",
+      "lessonId": 27,
+      "category": "Nome"
+    },
+    {
+      "id": 720,
+      "eo": "Marbordo",
+      "fr": "Riva / Costa / Riva del mare",
+      "lessonId": 74,
+      "category": "Nome"
+    },
+    {
+      "id": 721,
+      "eo": "Mardo",
+      "fr": "Martedì",
+      "lessonId": 43,
+      "category": "Nome"
+    },
+    {
+      "id": 722,
+      "eo": "Marfluo",
+      "fr": "Corrente marina / Flusso marino",
+      "lessonId": 74,
+      "category": "Nome"
+    },
+    {
+      "id": 723,
+      "eo": "Maristo",
+      "fr": "Marinaio",
+      "lessonId": 62,
+      "category": "Nome"
+    },
+    {
+      "id": 724,
+      "eo": "Marnivelo",
+      "fr": "Livello del mare",
+      "lessonId": 74,
+      "category": "Nome"
+    },
+    {
+      "id": 725,
+      "eo": "Maro",
+      "fr": "Mare",
+      "lessonId": 62,
+      "category": "Nome"
+    },
+    {
+      "id": 726,
+      "eo": "Marŝas",
+      "fr": "Camminare",
+      "lessonId": 18,
+      "category": "Verbo"
+    },
+    {
+      "id": 727,
+      "eo": "Marto",
+      "fr": "Marzo",
+      "lessonId": 43,
+      "category": "Nome"
+    },
+    {
+      "id": 728,
+      "eo": "Mateno",
+      "fr": "Mattina",
+      "lessonId": 41,
+      "category": "Nome"
+    },
+    {
+      "id": 729,
+      "eo": "Megafono",
+      "fr": "Megafono",
+      "lessonId": 83,
+      "category": "Nome"
+    },
+    {
+      "id": 730,
+      "eo": "Mekanismo",
+      "fr": "Meccanismo",
+      "lessonId": 34,
+      "category": "Nome"
+    },
+    {
+      "id": 731,
+      "eo": "Mem",
+      "fr": "Persino / Perfino",
+      "lessonId": 17,
+      "category": "Avverbio"
+    },
+    {
+      "id": 732,
+      "eo": "Memori",
+      "fr": "Ricordare / Memorizzare",
+      "lessonId": 88,
+      "category": "Verbo"
+    },
+    {
+      "id": 733,
+      "eo": "Memorinda",
+      "fr": "Memorabile",
+      "lessonId": 57,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 734,
+      "eo": "Memoro",
+      "fr": "Memoria",
+      "lessonId": 44,
+      "category": "Nome"
+    },
+    {
+      "id": 735,
+      "eo": "Mencii",
+      "fr": "Menzionare",
+      "lessonId": 81,
+      "category": "Verbo"
+    },
+    {
+      "id": 736,
+      "eo": "Menskribo",
+      "fr": "Manoscritto",
+      "lessonId": 40,
+      "category": "Nome"
+    },
+    {
+      "id": 737,
+      "eo": "Mensogema",
+      "fr": "Bugiardo",
+      "lessonId": 58,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 738,
+      "eo": "Merkredo",
+      "fr": "Mercoledì",
+      "lessonId": 43,
+      "category": "Nome"
+    },
+    {
+      "id": 739,
+      "eo": "Mesaĝo",
+      "fr": "Messaggio",
+      "lessonId": 71,
+      "category": "Nome"
+    },
+    {
+      "id": 740,
+      "eo": "Metala",
+      "fr": "Metallico",
+      "lessonId": 66,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 741,
+      "eo": "Meti",
+      "fr": "Mettere / Posare",
+      "lessonId": 48,
+      "category": "Verbo"
+    },
+    {
+      "id": 742,
+      "eo": "Metro",
+      "fr": "Metro",
+      "lessonId": 65,
+      "category": "Nome"
+    },
+    {
+      "id": 743,
+      "eo": "Metu",
+      "fr": "Metti (imperativo)",
+      "lessonId": 16,
+      "category": "Verbo"
+    },
+    {
+      "id": 744,
+      "eo": "Meze de",
+      "fr": "In mezzo a",
+      "lessonId": 24,
+      "category": "Locuzione"
+    },
+    {
+      "id": 745,
+      "eo": "Mi",
+      "fr": "Io",
+      "lessonId": 1,
+      "category": "Pronome"
+    },
+    {
+      "id": 746,
+      "eo": "Mia(n)",
+      "fr": "Il mio / La mia",
+      "lessonId": 10,
+      "category": "Aggettivo poss."
+    },
+    {
+      "id": 747,
+      "eo": "Mikroskopo",
+      "fr": "Microscopio",
+      "lessonId": 78,
+      "category": "Nome"
+    },
+    {
+      "id": 748,
+      "eo": "Minaci",
+      "fr": "Minacciare",
+      "lessonId": 27,
+      "category": "Verbo"
+    },
+    {
+      "id": 749,
+      "eo": "Minuto",
+      "fr": "Minuto",
+      "lessonId": 41,
+      "category": "Nome"
+    },
+    {
+      "id": 750,
+      "eo": "Mirinda",
+      "fr": "Meraviglioso",
+      "lessonId": 36,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 751,
+      "eo": "Miro",
+      "fr": "Stupore",
+      "lessonId": 62,
+      "category": "Nome"
+    },
+    {
+      "id": 752,
+      "eo": "Misagi",
+      "fr": "Agire male",
+      "lessonId": 59,
+      "category": "Verbo"
+    },
+    {
+      "id": 753,
+      "eo": "Misas",
+      "fr": "Andare male",
+      "lessonId": 59,
+      "category": "Verbo"
+    },
+    {
+      "id": 754,
+      "eo": "Miskompreni",
+      "fr": "Fraintendere / Capire male",
+      "lessonId": 59,
+      "category": "Verbo"
+    },
+    {
+      "id": 755,
+      "eo": "Miskonduki",
+      "fr": "Fuorviare",
+      "lessonId": 59,
+      "category": "Verbo"
+    },
+    {
+      "id": 756,
+      "eo": "Misloki",
+      "fr": "Mettere fuori posto / Collocare male",
+      "lessonId": 59,
+      "category": "Verbo"
+    },
+    {
+      "id": 757,
+      "eo": "Mispaŝi",
+      "fr": "Fare un passo falso",
+      "lessonId": 59,
+      "category": "Verbo"
+    },
+    {
+      "id": 758,
+      "eo": "Misuzi",
+      "fr": "Abusare di",
+      "lessonId": 59,
+      "category": "Verbo"
+    },
+    {
+      "id": 759,
+      "eo": "Modifi",
+      "fr": "Modificare",
+      "lessonId": 76,
+      "category": "Verbo"
+    },
+    {
+      "id": 760,
+      "eo": "Momento",
+      "fr": "Momento",
+      "lessonId": 31,
+      "category": "Nome"
+    },
+    {
+      "id": 761,
+      "eo": "Monato",
+      "fr": "Mese",
+      "lessonId": 43,
+      "category": "Nome"
+    },
+    {
+      "id": 762,
+      "eo": "Mondo",
+      "fr": "Mondo",
+      "lessonId": 22,
+      "category": "Nome"
+    },
+    {
+      "id": 763,
+      "eo": "Monero",
+      "fr": "Moneta / Pezzo di moneta",
+      "lessonId": 60,
+      "category": "Nome"
+    },
+    {
+      "id": 764,
+      "eo": "Mono",
+      "fr": "Denaro",
+      "lessonId": 29,
+      "category": "Nome"
+    },
+    {
+      "id": 765,
+      "eo": "Montri",
+      "fr": "Mostrare",
+      "lessonId": 29,
+      "category": "Verbo"
+    },
+    {
+      "id": 766,
+      "eo": "Montrilo",
+      "fr": "Lancetta (orologio)",
+      "lessonId": 41,
+      "category": "Nome"
+    },
+    {
+      "id": 767,
+      "eo": "Morgaŭ",
+      "fr": "Domani",
+      "lessonId": 11,
+      "category": "Avverbio"
+    },
+    {
+      "id": 768,
+      "eo": "Morta",
+      "fr": "Morto",
+      "lessonId": 40,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 769,
+      "eo": "Mortiga",
+      "fr": "Mortale",
+      "lessonId": 79,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 770,
+      "eo": "Mortigi",
+      "fr": "Uccidere",
+      "lessonId": 51,
+      "category": "Verbo"
+    },
+    {
+      "id": 771,
+      "eo": "Mortinto",
+      "fr": "Morto (defunto)",
+      "lessonId": 47,
+      "category": "Sostantivo (Participio)"
+    },
+    {
+      "id": 772,
+      "eo": "Movi",
+      "fr": "Muovere",
+      "lessonId": 33,
+      "category": "Verbo"
+    },
+    {
+      "id": 773,
+      "eo": "Mozaiko",
+      "fr": "Mosaico",
+      "lessonId": 43,
+      "category": "Nome"
+    },
+    {
+      "id": 774,
+      "eo": "Multe (da)",
+      "fr": "Molto / Molti",
+      "lessonId": 29,
+      "category": "Avverbio"
+    },
+    {
+      "id": 775,
+      "eo": "Murdi",
+      "fr": "Assassinare",
+      "lessonId": 47,
+      "category": "Verbo"
+    },
+    {
+      "id": 776,
+      "eo": "Murdito",
+      "fr": "Vittima (omicidio)",
+      "lessonId": 47,
+      "category": "Sostantivo (Participio)"
+    },
+    {
+      "id": 777,
+      "eo": "Muro",
+      "fr": "Muro",
+      "lessonId": 16,
+      "category": "Nome"
+    },
+    {
+      "id": 778,
+      "eo": "Muzeo",
+      "fr": "Museo",
+      "lessonId": 3,
+      "category": "Nome"
+    },
+    {
+      "id": 779,
+      "eo": "Muzikisto",
+      "fr": "Musicista",
+      "lessonId": 37,
+      "category": "Nome"
+    },
+    {
+      "id": 780,
+      "eo": "Muziko",
+      "fr": "Musica",
+      "lessonId": 36,
+      "category": "Nome"
+    },
+    {
+      "id": 781,
+      "eo": "Naskiĝtago",
+      "fr": "Compleanno",
+      "lessonId": 43,
+      "category": "Nome"
+    },
+    {
+      "id": 782,
+      "eo": "Naŭ",
+      "fr": "Nove",
+      "lessonId": 9,
+      "category": "Numero"
+    },
+    {
+      "id": 783,
+      "eo": "Navigi",
+      "fr": "Navigare",
+      "lessonId": 64,
+      "category": "Verbo"
+    },
+    {
+      "id": 784,
+      "eo": "Naztuko",
+      "fr": "Fazzoletto",
+      "lessonId": 51,
+      "category": "Nome"
+    },
+    {
+      "id": 785,
+      "eo": "Ne",
+      "fr": "Non (negazione)",
+      "lessonId": 2,
+      "category": "Avverbio"
+    },
+    {
+      "id": 786,
+      "eo": "Nebulo",
+      "fr": "Nebbia",
+      "lessonId": 62,
+      "category": "Nome"
+    },
+    {
+      "id": 787,
+      "eo": "Necesa",
+      "fr": "Necessario",
+      "lessonId": 24,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 788,
+      "eo": "Necesa",
+      "fr": "Necessario",
+      "lessonId": 48,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 789,
+      "eo": "Neĝero",
+      "fr": "Fiocco di neve",
+      "lessonId": 60,
+      "category": "Nome"
+    },
+    {
+      "id": 790,
+      "eo": "Nei",
+      "fr": "Negare",
+      "lessonId": 81,
+      "category": "Verbo"
+    },
+    {
+      "id": 791,
+      "eo": "Nek",
+      "fr": "Né",
+      "lessonId": 66,
+      "category": "Congiunzione"
+    },
+    {
+      "id": 792,
+      "eo": "Neklara",
+      "fr": "Poco chiaro / Sfocato",
+      "lessonId": 67,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 793,
+      "eo": "Nekredeble",
+      "fr": "Incredibile",
+      "lessonId": 20,
+      "category": "Avverbio"
+    },
+    {
+      "id": 794,
+      "eo": "Nenia",
+      "fr": "Nessun tipo di",
+      "lessonId": 36,
+      "category": "Aggettivo (Corr.)"
+    },
+    {
+      "id": 795,
+      "eo": "Nenial",
+      "fr": "Per nessuna ragione",
+      "lessonId": 27,
+      "category": "Avverbio"
+    },
+    {
+      "id": 796,
+      "eo": "Neniam",
+      "fr": "Mai",
+      "lessonId": 25,
+      "category": "Avverbio"
+    },
+    {
+      "id": 797,
+      "eo": "Nenie",
+      "fr": "Da nessuna parte",
+      "lessonId": 13,
+      "category": "Avverbio"
+    },
+    {
+      "id": 798,
+      "eo": "Neniel",
+      "fr": "In nessun modo",
+      "lessonId": 26,
+      "category": "Avverbio"
+    },
+    {
+      "id": 799,
+      "eo": "Nenien",
+      "fr": "Da nessuna parte (direzione)",
+      "lessonId": 62,
+      "category": "Correlativo"
+    },
+    {
+      "id": 800,
+      "eo": "Nenies",
+      "fr": "Di nessuno",
+      "lessonId": 30,
+      "category": "Avverbio"
+    },
+    {
+      "id": 801,
+      "eo": "Neniom",
+      "fr": "Niente (quantità)",
+      "lessonId": 29,
+      "category": "Avverbio"
+    },
+    {
+      "id": 802,
+      "eo": "Neniu",
+      "fr": "Nessuno",
+      "lessonId": 15,
+      "category": "Pronome/Agg."
+    },
+    {
+      "id": 803,
+      "eo": "Nervoza",
+      "fr": "Nervoso",
+      "lessonId": 5,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 804,
+      "eo": "Neŭtrala",
+      "fr": "Neutro / Neutrale",
+      "lessonId": 89,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 805,
+      "eo": "Nevideblaĵo",
+      "fr": "Cosa invisibile",
+      "lessonId": 47,
+      "category": "Nome"
+    },
+    {
+      "id": 806,
+      "eo": "Nevino",
+      "fr": "Nipote (figlia del fratello o della sorella)",
+      "lessonId": 87,
+      "category": "Nome"
+    },
+    {
+      "id": 807,
+      "eo": "Ni",
+      "fr": "Noi",
+      "lessonId": 4,
+      "category": "Pronome"
+    },
+    {
+      "id": 808,
+      "eo": "Nigra",
+      "fr": "Nero",
+      "lessonId": 18,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 809,
+      "eo": "Nokta",
+      "fr": "Notturno",
+      "lessonId": 8,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 810,
+      "eo": "Noktgardisto",
+      "fr": "Guardiano notturno",
+      "lessonId": 82,
+      "category": "Nome"
+    },
+    {
+      "id": 811,
+      "eo": "Nokto",
+      "fr": "Notte",
+      "lessonId": 41,
+      "category": "Nome"
+    },
+    {
+      "id": 812,
+      "eo": "Noktomezo",
+      "fr": "Mezzanotte",
+      "lessonId": 41,
+      "category": "Nome"
+    },
+    {
+      "id": 813,
+      "eo": "Nome",
+      "fr": "Vale a dire / Ossia",
+      "lessonId": 81,
+      "category": "Avverbio"
+    },
+    {
+      "id": 814,
+      "eo": "Nomo",
+      "fr": "Nome",
+      "lessonId": 47,
+      "category": "Nome"
+    },
+    {
+      "id": 815,
+      "eo": "Norda",
+      "fr": "Del nord",
+      "lessonId": 65,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 816,
+      "eo": "Normala",
+      "fr": "Normale",
+      "lessonId": 36,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 817,
+      "eo": "Noto",
+      "fr": "Nota",
+      "lessonId": 30,
+      "category": "Nome"
+    },
+    {
+      "id": 818,
+      "eo": "Nova",
+      "fr": "Nuovo",
+      "lessonId": 2,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 819,
+      "eo": "Novaĵo",
+      "fr": "Notizia (informazione)",
+      "lessonId": 90,
+      "category": "Nome"
+    },
+    {
+      "id": 820,
+      "eo": "Novembro",
+      "fr": "Novembre",
+      "lessonId": 43,
+      "category": "Nome"
+    },
+    {
+      "id": 821,
+      "eo": "Nubo",
+      "fr": "Nuvola",
+      "lessonId": 64,
+      "category": "Nome"
+    },
+    {
+      "id": 822,
+      "eo": "Numero",
+      "fr": "Numero",
+      "lessonId": 13,
+      "category": "Nome"
+    },
+    {
+      "id": 823,
+      "eo": "Nun",
+      "fr": "Ora / Adesso",
+      "lessonId": 6,
+      "category": "Avverbio"
+    },
+    {
+      "id": 824,
+      "eo": "Objekto",
+      "fr": "Oggetto",
+      "lessonId": 4,
+      "category": "Nome"
+    },
+    {
+      "id": 825,
+      "eo": "Oficejo",
+      "fr": "Ufficio (luogo)",
+      "lessonId": 16,
+      "category": "Nome"
+    },
+    {
+      "id": 826,
+      "eo": "Ok",
+      "fr": "Otto",
+      "lessonId": 8,
+      "category": "Numero"
+    },
+    {
+      "id": 827,
+      "eo": "Okazis",
+      "fr": "Accadere (passato)",
+      "lessonId": 11,
+      "category": "Verbo"
+    },
+    {
+      "id": 828,
+      "eo": "Okazo(n)",
+      "fr": "Occasione",
+      "lessonId": 11,
+      "category": "Nome"
+    },
+    {
+      "id": 829,
+      "eo": "Oktobro",
+      "fr": "Ottobre",
+      "lessonId": 43,
+      "category": "Nome"
+    },
+    {
+      "id": 830,
+      "eo": "Okulo(j)",
+      "fr": "Occhio",
+      "lessonId": 6,
+      "category": "Nome"
+    },
+    {
+      "id": 831,
+      "eo": "Ol",
+      "fr": "Che / Di (comparaz.)",
+      "lessonId": 22,
+      "category": "Congiunzione"
+    },
+    {
+      "id": 832,
+      "eo": "Ombro",
+      "fr": "Ombra",
+      "lessonId": 20,
+      "category": "Nome"
+    },
+    {
+      "id": 833,
+      "eo": "Ondo",
+      "fr": "Onda",
+      "lessonId": 64,
+      "category": "Nome"
+    },
+    {
+      "id": 834,
+      "eo": "Oni",
+      "fr": "Si (impersonale)",
+      "lessonId": 64,
+      "category": "Pronome"
+    },
+    {
+      "id": 835,
+      "eo": "Operacio",
+      "fr": "Operazione (chirurgica / militare)",
+      "lessonId": 79,
+      "category": "Nome"
+    },
+    {
+      "id": 836,
+      "eo": "Ora",
+      "fr": "D'oro / In oro",
+      "lessonId": 16,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 837,
+      "eo": "Ordoni",
+      "fr": "Ordinare",
+      "lessonId": 64,
+      "category": "Verbo"
+    },
+    {
+      "id": 838,
+      "eo": "Orelo",
+      "fr": "Orecchio",
+      "lessonId": 33,
+      "category": "Nome"
+    },
+    {
+      "id": 839,
+      "eo": "Paca",
+      "fr": "Pacifico / Tranquillo",
+      "lessonId": 88,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 840,
+      "eo": "Pacienco",
+      "fr": "Pazienza",
+      "lessonId": 86,
+      "category": "Nome"
+    },
+    {
+      "id": 841,
+      "eo": "Paciento",
+      "fr": "Paziente",
+      "lessonId": 79,
+      "category": "Nome"
+    },
+    {
+      "id": 842,
+      "eo": "Paco",
+      "fr": "Pace",
+      "lessonId": 25,
+      "category": "Nome"
+    },
+    {
+      "id": 843,
+      "eo": "Pado",
+      "fr": "Sentiero",
+      "lessonId": 65,
+      "category": "Nome"
+    },
+    {
+      "id": 844,
+      "eo": "Pafado",
+      "fr": "Sparatoria",
+      "lessonId": 53,
+      "category": "Sostantivo (-AD-)"
+    },
+    {
+      "id": 845,
+      "eo": "Pafaĵo",
+      "fr": "Proiettile / Munizione",
+      "lessonId": 78,
+      "category": "Nome"
+    },
+    {
+      "id": 846,
+      "eo": "Pafi",
+      "fr": "Tirare",
+      "lessonId": 53,
+      "category": "Verbo"
+    },
+    {
+      "id": 847,
+      "eo": "Pafilo",
+      "fr": "Arma da fuoco / Fucile",
+      "lessonId": 69,
+      "category": "Nome"
+    },
+    {
+      "id": 848,
+      "eo": "Pafisto",
+      "fr": "Tiratore",
+      "lessonId": 78,
+      "category": "Nome"
+    },
+    {
+      "id": 849,
+      "eo": "Pafo",
+      "fr": "Colpo d'arma da fuoco",
+      "lessonId": 53,
+      "category": "Nome"
+    },
+    {
+      "id": 850,
+      "eo": "Paĝo",
+      "fr": "Pagina",
+      "lessonId": 17,
+      "category": "Nome"
+    },
+    {
+      "id": 851,
+      "eo": "Palaco",
+      "fr": "Palazzo",
+      "lessonId": 67,
+      "category": "Nome"
+    },
+    {
+      "id": 852,
+      "eo": "Paliĝi",
+      "fr": "Impallidire",
+      "lessonId": 47,
+      "category": "Verbo"
+    },
+    {
+      "id": 853,
+      "eo": "Palpeble",
+      "fr": "Palpabilmente",
+      "lessonId": 72,
+      "category": "Avverbio"
+    },
+    {
+      "id": 854,
+      "eo": "Pano",
+      "fr": "Pane",
+      "lessonId": 25,
+      "category": "Nome"
+    },
+    {
+      "id": 855,
+      "eo": "Papero",
+      "fr": "Carta / Foglio",
+      "lessonId": 16,
+      "category": "Nome"
+    },
+    {
+      "id": 856,
+      "eo": "Parolado",
+      "fr": "Discorso",
+      "lessonId": 53,
+      "category": "Sostantivo (-AD-)"
+    },
+    {
+      "id": 857,
+      "eo": "Parolas",
+      "fr": "Parla",
+      "lessonId": 3,
+      "category": "Verbo"
+    },
+    {
+      "id": 858,
+      "eo": "Parolema",
+      "fr": "Loquace / Chiacchierone",
+      "lessonId": 58,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 859,
+      "eo": "Parto",
+      "fr": "Parte",
+      "lessonId": 39,
+      "category": "Nome"
+    },
+    {
+      "id": 860,
+      "eo": "Pasejo",
+      "fr": "Passaggio",
+      "lessonId": 39,
+      "category": "Nome"
+    },
+    {
+      "id": 861,
+      "eo": "Pasi",
+      "fr": "Passare",
+      "lessonId": 33,
+      "category": "Verbo"
+    },
+    {
+      "id": 862,
+      "eo": "Pasiĝi",
+      "fr": "Accadere / Succedere",
+      "lessonId": 50,
+      "category": "Verbo"
+    },
+    {
+      "id": 863,
+      "eo": "Pasinta",
+      "fr": "Passato",
+      "lessonId": 11,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 864,
+      "eo": "Pasinteco",
+      "fr": "Passato",
+      "lessonId": 44,
+      "category": "Nome"
+    },
+    {
+      "id": 865,
+      "eo": "Paŝadi",
+      "fr": "Camminare (a passo continuo)",
+      "lessonId": 65,
+      "category": "Verbo"
+    },
+    {
+      "id": 866,
+      "eo": "Paŝado",
+      "fr": "Rumore di passi / Marcia",
+      "lessonId": 68,
+      "category": "Nome"
+    },
+    {
+      "id": 867,
+      "eo": "Paŝo",
+      "fr": "Passo / Passi",
+      "lessonId": 25,
+      "category": "Nome"
+    },
+    {
+      "id": 868,
+      "eo": "Paŝo",
+      "fr": "Passo / Passi",
+      "lessonId": 48,
+      "category": "Nome"
+    },
+    {
+      "id": 869,
+      "eo": "Patro",
+      "fr": "Padre",
+      "lessonId": 30,
+      "category": "Nome"
+    },
+    {
+      "id": 870,
+      "eo": "Patrujo",
+      "fr": "Patria",
+      "lessonId": 73,
+      "category": "Nome"
+    },
+    {
+      "id": 871,
+      "eo": "Paŭzo",
+      "fr": "Pausa",
+      "lessonId": 37,
+      "category": "Nome"
+    },
+    {
+      "id": 872,
+      "eo": "Peceto",
+      "fr": "Pezzettino / Piccolo pezzo",
+      "lessonId": 15,
+      "category": "Nome"
+    },
+    {
+      "id": 873,
+      "eo": "Pensado",
+      "fr": "Riflessione",
+      "lessonId": 53,
+      "category": "Sostantivo (-AD-)"
+    },
+    {
+      "id": 874,
+      "eo": "Pensas",
+      "fr": "Pensare",
+      "lessonId": 11,
+      "category": "Verbo"
+    },
+    {
+      "id": 875,
+      "eo": "Penso",
+      "fr": "Pensiero",
+      "lessonId": 53,
+      "category": "Nome"
+    },
+    {
+      "id": 876,
+      "eo": "Pentraĵo",
+      "fr": "Dipinto / Pittura",
+      "lessonId": 39,
+      "category": "Nome"
+    },
+    {
+      "id": 877,
+      "eo": "Pentri",
+      "fr": "Dipingere",
+      "lessonId": 39,
+      "category": "Verbo"
+    },
+    {
+      "id": 878,
+      "eo": "Perfidi",
+      "fr": "Tradire",
+      "lessonId": 67,
+      "category": "Verbo"
+    },
+    {
+      "id": 879,
+      "eo": "Perfido",
+      "fr": "Tradimento",
+      "lessonId": 67,
+      "category": "Nome"
+    },
+    {
+      "id": 880,
+      "eo": "Petas",
+      "fr": "Pregare / Chiedere",
+      "lessonId": 14,
+      "category": "Verbo"
+    },
+    {
+      "id": 881,
+      "eo": "Peza",
+      "fr": "Pesante",
+      "lessonId": 15,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 882,
+      "eo": "Pezeco",
+      "fr": "Pesantezza / Peso",
+      "lessonId": 72,
+      "category": "Nome"
+    },
+    {
+      "id": 883,
+      "eo": "Piedon",
+      "fr": "Piede",
+      "lessonId": 32,
+      "category": "Nome"
+    },
+    {
+      "id": 884,
+      "eo": "Pinto",
+      "fr": "Punta",
+      "lessonId": 33,
+      "category": "Nome"
+    },
+    {
+      "id": 885,
+      "eo": "Placo",
+      "fr": "Piazza (pubblica)",
+      "lessonId": 90,
+      "category": "Nome"
+    },
+    {
+      "id": 886,
+      "eo": "Plafono",
+      "fr": "Soffitto",
+      "lessonId": 68,
+      "category": "Nome"
+    },
+    {
+      "id": 887,
+      "eo": "Plankon",
+      "fr": "Suolo / Pavimento",
+      "lessonId": 4,
+      "category": "Nome"
+    },
+    {
+      "id": 888,
+      "eo": "Plano",
+      "fr": "Piano",
+      "lessonId": 18,
+      "category": "Nome"
+    },
+    {
+      "id": 889,
+      "eo": "Plej",
+      "fr": "Il più",
+      "lessonId": 22,
+      "category": "Avverbio"
+    },
+    {
+      "id": 890,
+      "eo": "Plena",
+      "fr": "Pieno",
+      "lessonId": 20,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 891,
+      "eo": "Plenumi",
+      "fr": "Compiere / Riempire",
+      "lessonId": 67,
+      "category": "Verbo"
+    },
+    {
+      "id": 892,
+      "eo": "Pli",
+      "fr": "Più",
+      "lessonId": 22,
+      "category": "Avverbio"
+    },
+    {
+      "id": 893,
+      "eo": "Plori",
+      "fr": "Piangere",
+      "lessonId": 44,
+      "category": "Verbo"
+    },
+    {
+      "id": 894,
+      "eo": "Plu",
+      "fr": "Più (durata / continuazione)",
+      "lessonId": 64,
+      "category": "Avverbio"
+    },
+    {
+      "id": 895,
+      "eo": "Plumo",
+      "fr": "Penna / Piuma",
+      "lessonId": 46,
+      "category": "Nome"
+    },
+    {
+      "id": 896,
+      "eo": "Pluvado",
+      "fr": "Pioggia continua / Acquazzone prolungato",
+      "lessonId": 88,
+      "category": "Nome"
+    },
+    {
+      "id": 897,
+      "eo": "Pluvero",
+      "fr": "Goccia di pioggia",
+      "lessonId": 60,
+      "category": "Nome"
+    },
+    {
+      "id": 898,
+      "eo": "Pluvguto",
+      "fr": "Goccia di pioggia",
+      "lessonId": 82,
+      "category": "Nome"
+    },
+    {
+      "id": 899,
+      "eo": "Pluvmantelo",
+      "fr": "Impermeabile",
+      "lessonId": 88,
+      "category": "Nome"
+    },
+    {
+      "id": 900,
+      "eo": "Po",
+      "fr": "In ragione di / Ciascuno (distributivo)",
+      "lessonId": 78,
+      "category": "Preposizione"
+    },
+    {
+      "id": 901,
+      "eo": "Policano",
+      "fr": "Poliziotto",
+      "lessonId": 74,
+      "category": "Nome"
+    },
+    {
+      "id": 902,
+      "eo": "Policaŭto",
+      "fr": "Auto della polizia",
+      "lessonId": 82,
+      "category": "Nome"
+    },
+    {
+      "id": 903,
+      "eo": "Polico",
+      "fr": "Polizia",
+      "lessonId": 71,
+      "category": "Nome"
+    },
+    {
+      "id": 904,
+      "eo": "Polvero",
+      "fr": "Granello di polvere",
+      "lessonId": 60,
+      "category": "Nome"
+    },
+    {
+      "id": 905,
+      "eo": "Polvo",
+      "fr": "Polvere",
+      "lessonId": 44,
+      "category": "Nome"
+    },
+    {
+      "id": 906,
+      "eo": "Ponto",
+      "fr": "Ponte",
+      "lessonId": 32,
+      "category": "Nome"
+    },
+    {
+      "id": 907,
+      "eo": "Pordego",
+      "fr": "Portone / Cancello",
+      "lessonId": 18,
+      "category": "Nome"
+    },
+    {
+      "id": 908,
+      "eo": "Pordotenilo",
+      "fr": "Maniglia della porta",
+      "lessonId": 82,
+      "category": "Nome"
+    },
+    {
+      "id": 909,
+      "eo": "Por ke",
+      "fr": "Affinché",
+      "lessonId": 31,
+      "category": "Congiunzione"
+    },
+    {
+      "id": 910,
+      "eo": "Portas",
+      "fr": "Portare",
+      "lessonId": 18,
+      "category": "Verbo"
+    },
+    {
+      "id": 911,
+      "eo": "Portreto",
+      "fr": "Ritratto",
+      "lessonId": 55,
+      "category": "Nome"
+    },
+    {
+      "id": 912,
+      "eo": "Post",
+      "fr": "Dopo",
+      "lessonId": 41,
+      "category": "Preposizione"
+    },
+    {
+      "id": 913,
+      "eo": "Poste",
+      "fr": "Dopo",
+      "lessonId": 11,
+      "category": "Avverbio"
+    },
+    {
+      "id": 914,
+      "eo": "Posten",
+      "fr": "Indietro / Verso dietro",
+      "lessonId": 62,
+      "category": "Avverbio"
+    },
+    {
+      "id": 915,
+      "eo": "Post kiam",
+      "fr": "Dopo che",
+      "lessonId": 80,
+      "category": "Locuzione"
+    },
+    {
+      "id": 916,
+      "eo": "Posttagmezo",
+      "fr": "Pomeriggio",
+      "lessonId": 41,
+      "category": "Nome"
+    },
+    {
+      "id": 917,
+      "eo": "Postuli",
+      "fr": "Esigere / Richiedere",
+      "lessonId": 85,
+      "category": "Verbo"
+    },
+    {
+      "id": 918,
+      "eo": "Poŝlampo",
+      "fr": "Torcia tascabile",
+      "lessonId": 69,
+      "category": "Nome"
+    },
+    {
+      "id": 919,
+      "eo": "Poŝo",
+      "fr": "Tasca",
+      "lessonId": 12,
+      "category": "Nome"
+    },
+    {
+      "id": 920,
+      "eo": "Poŝtmarko",
+      "fr": "Francobollo",
+      "lessonId": 87,
+      "category": "Nome"
+    },
+    {
+      "id": 921,
+      "eo": "Poŝto",
+      "fr": "Posta / Corrispondenza",
+      "lessonId": 87,
+      "category": "Nome"
+    },
+    {
+      "id": 922,
+      "eo": "Potenco",
+      "fr": "Potenza",
+      "lessonId": 27,
+      "category": "Nome"
+    },
+    {
+      "id": 923,
+      "eo": "Povo",
+      "fr": "Potere",
+      "lessonId": 30,
+      "category": "Nome"
+    },
+    {
+      "id": 924,
+      "eo": "Povus",
+      "fr": "Potrebbe",
+      "lessonId": 38,
+      "category": "Verbo (Cond.)"
+    },
+    {
+      "id": 925,
+      "eo": "Praavo",
+      "fr": "Bisnonno",
+      "lessonId": 73,
+      "category": "Nome"
+    },
+    {
+      "id": 926,
+      "eo": "Prago",
+      "fr": "Praga",
+      "lessonId": 90,
+      "category": "Nome proprio"
+    },
+    {
+      "id": 927,
+      "eo": "Pratempo",
+      "fr": "Tempi antichi / Preistoria",
+      "lessonId": 73,
+      "category": "Nome"
+    },
+    {
+      "id": 928,
+      "eo": "Prava",
+      "fr": "Avere ragione",
+      "lessonId": 5,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 929,
+      "eo": "Precipe",
+      "fr": "Soprattutto / Principalmente",
+      "lessonId": 86,
+      "category": "Avverbio"
+    },
+    {
+      "id": 930,
+      "eo": "Precize",
+      "fr": "Precisamente",
+      "lessonId": 24,
+      "category": "Avverbio"
+    },
+    {
+      "id": 931,
+      "eo": "Preferi",
+      "fr": "Preferire",
+      "lessonId": 32,
+      "category": "Verbo"
+    },
+    {
+      "id": 932,
+      "eo": "Preĝejo",
+      "fr": "Chiesa",
+      "lessonId": 74,
+      "category": "Nome"
+    },
+    {
+      "id": 933,
+      "eo": "Premu",
+      "fr": "Premi (imperativo)",
+      "lessonId": 16,
+      "category": "Verbo"
+    },
+    {
+      "id": 934,
+      "eo": "Preni",
+      "fr": "Prendere",
+      "lessonId": 48,
+      "category": "Verbo"
+    },
+    {
+      "id": 935,
+      "eo": "Prenis",
+      "fr": "Prendere (passato)",
+      "lessonId": 11,
+      "category": "Verbo"
+    },
+    {
+      "id": 936,
+      "eo": "Preskaŭ",
+      "fr": "Quasi",
+      "lessonId": 25,
+      "category": "Avverbio"
+    },
+    {
+      "id": 937,
+      "eo": "Preta",
+      "fr": "Pronto",
+      "lessonId": 3,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 938,
+      "eo": "Preteksto",
+      "fr": "Pretesto",
+      "lessonId": 81,
+      "category": "Nome"
+    },
+    {
+      "id": 939,
+      "eo": "Pri",
+      "fr": "Riguardo a / Su",
+      "lessonId": 39,
+      "category": "Preposizione"
+    },
+    {
+      "id": 940,
+      "eo": "Pridemandi",
+      "fr": "Interrogare / Questionare",
+      "lessonId": 76,
+      "category": "Verbo"
+    },
+    {
+      "id": 941,
+      "eo": "Princino",
+      "fr": "Principessa",
+      "lessonId": 36,
+      "category": "Nome"
+    },
+    {
+      "id": 942,
+      "eo": "Printempo",
+      "fr": "Primavera",
+      "lessonId": 43,
+      "category": "Nome"
+    },
+    {
+      "id": 943,
+      "eo": "Priskribo",
+      "fr": "Descrizione",
+      "lessonId": 40,
+      "category": "Nome"
+    },
+    {
+      "id": 944,
+      "eo": "Profitegulo",
+      "fr": "Grande approfittatore",
+      "lessonId": 82,
+      "category": "Nome"
+    },
+    {
+      "id": 945,
+      "eo": "Proksimiĝi",
+      "fr": "Avvicinarsi",
+      "lessonId": 48,
+      "category": "Verbo"
+    },
+    {
+      "id": 946,
+      "eo": "Proksimume",
+      "fr": "Circa",
+      "lessonId": 29,
+      "category": "Avverbio"
+    },
+    {
+      "id": 947,
+      "eo": "Prokuroro",
+      "fr": "Procuratore / Pubblico ministero",
+      "lessonId": 85,
+      "category": "Nome"
+    },
+    {
+      "id": 948,
+      "eo": "Propra",
+      "fr": "Pulito/a",
+      "lessonId": 30,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 949,
+      "eo": "Protekto",
+      "fr": "Protezione",
+      "lessonId": 83,
+      "category": "Nome"
+    },
+    {
+      "id": 950,
+      "eo": "Pro tio, ke",
+      "fr": "Perché / Per il fatto che",
+      "lessonId": 71,
+      "category": "Locuzione congiuntiva"
+    },
+    {
+      "id": 951,
+      "eo": "Protokolo",
+      "fr": "Verbale / Protocollo",
+      "lessonId": 76,
+      "category": "Nome"
+    },
+    {
+      "id": 952,
+      "eo": "Proverbo",
+      "fr": "Proverbio",
+      "lessonId": 88,
+      "category": "Nome"
+    },
+    {
+      "id": 953,
+      "eo": "Provos",
+      "fr": "Provare / Tentare",
+      "lessonId": 13,
+      "category": "Verbo"
+    },
+    {
+      "id": 954,
+      "eo": "Prudenta",
+      "fr": "Prudente",
+      "lessonId": 31,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 955,
+      "eo": "Pruvaĵo",
+      "fr": "Reperto / Elemento di prova",
+      "lessonId": 78,
+      "category": "Nome"
+    },
+    {
+      "id": 956,
+      "eo": "Pruvi",
+      "fr": "Provare / Dimostrare",
+      "lessonId": 67,
+      "category": "Verbo"
+    },
+    {
+      "id": 957,
+      "eo": "Pruvo",
+      "fr": "Prova",
+      "lessonId": 67,
+      "category": "Nome"
+    },
+    {
+      "id": 958,
+      "eo": "Publiko",
+      "fr": "Pubblico (gli spettatori)",
+      "lessonId": 86,
+      "category": "Nome"
+    },
+    {
+      "id": 959,
+      "eo": "Pulso",
+      "fr": "Polso (battito)",
+      "lessonId": 79,
+      "category": "Nome"
+    },
+    {
+      "id": 960,
+      "eo": "Pulvo",
+      "fr": "Polvere (da sparo)",
+      "lessonId": 78,
+      "category": "Nome"
+    },
+    {
+      "id": 961,
+      "eo": "Puno",
+      "fr": "Pena / Castigo / Punizione",
+      "lessonId": 85,
+      "category": "Nome"
+    },
+    {
+      "id": 962,
+      "eo": "Pura",
+      "fr": "Pulito/a",
+      "lessonId": 4,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 963,
+      "eo": "Purigi",
+      "fr": "Pulire",
+      "lessonId": 51,
+      "category": "Verbo"
+    },
+    {
+      "id": 964,
+      "eo": "Puŝi",
+      "fr": "Spingere",
+      "lessonId": 26,
+      "category": "Verbo"
+    },
+    {
+      "id": 965,
+      "eo": "Putra",
+      "fr": "Marcio",
+      "lessonId": 32,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 966,
+      "eo": "Radiko",
+      "fr": "Radice (di una parola / di un albero)",
+      "lessonId": 89,
+      "category": "Nome"
+    },
+    {
+      "id": 967,
+      "eo": "Radio",
+      "fr": "Radio",
+      "lessonId": 13,
+      "category": "Nome"
+    },
+    {
+      "id": 968,
+      "eo": "Rajti",
+      "fr": "Avere il diritto di",
+      "lessonId": 75,
+      "category": "Verbo"
+    },
+    {
+      "id": 969,
+      "eo": "Rajto(n)",
+      "fr": "Dritto / Retto",
+      "lessonId": 10,
+      "category": "Nome"
+    },
+    {
+      "id": 970,
+      "eo": "Rakontanto",
+      "fr": "Narratore",
+      "lessonId": 46,
+      "category": "Sostantivo (Participio)"
+    },
+    {
+      "id": 971,
+      "eo": "Rakonti",
+      "fr": "Raccontare",
+      "lessonId": 46,
+      "category": "Verbo"
+    },
+    {
+      "id": 972,
+      "eo": "Rampi",
+      "fr": "Strisciare",
+      "lessonId": 69,
+      "category": "Verbo"
+    },
+    {
+      "id": 973,
+      "eo": "Rando",
+      "fr": "Bordo / Orlo",
+      "lessonId": 69,
+      "category": "Nome"
+    },
+    {
+      "id": 974,
+      "eo": "Rapidaj",
+      "fr": "Rapidi",
+      "lessonId": 4,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 975,
+      "eo": "Rapidigi",
+      "fr": "Accelerare",
+      "lessonId": 51,
+      "category": "Verbo"
+    },
+    {
+      "id": 976,
+      "eo": "Reala",
+      "fr": "Reale",
+      "lessonId": 72,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 977,
+      "eo": "Rebrili",
+      "fr": "Riflettere",
+      "lessonId": 52,
+      "category": "Verbo"
+    },
+    {
+      "id": 978,
+      "eo": "Redoni",
+      "fr": "Restituire",
+      "lessonId": 52,
+      "category": "Verbo"
+    },
+    {
+      "id": 979,
+      "eo": "Reflekto",
+      "fr": "Riflesso",
+      "lessonId": 36,
+      "category": "Nome"
+    },
+    {
+      "id": 980,
+      "eo": "Regulo",
+      "fr": "Regola / Regolamento",
+      "lessonId": 86,
+      "category": "Nome"
+    },
+    {
+      "id": 981,
+      "eo": "Reiri",
+      "fr": "Ritornare",
+      "lessonId": 52,
+      "category": "Verbo"
+    },
+    {
+      "id": 982,
+      "eo": "Rekompenco",
+      "fr": "Ricompensa",
+      "lessonId": 86,
+      "category": "Nome"
+    },
+    {
+      "id": 983,
+      "eo": "Rekta",
+      "fr": "Dritto / Diretto",
+      "lessonId": 29,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 984,
+      "eo": "Rekte",
+      "fr": "Direttamente",
+      "lessonId": 61,
+      "category": "Avverbio"
+    },
+    {
+      "id": 985,
+      "eo": "Relegadi",
+      "fr": "Rileggere più volte / regolarmente",
+      "lessonId": 88,
+      "category": "Verbo"
+    },
+    {
+      "id": 986,
+      "eo": "Relegi",
+      "fr": "Rileggere",
+      "lessonId": 52,
+      "category": "Verbo"
+    },
+    {
+      "id": 987,
+      "eo": "Relikvujo",
+      "fr": "Reliquiario",
+      "lessonId": 74,
+      "category": "Nome"
+    },
+    {
+      "id": 988,
+      "eo": "Remi",
+      "fr": "Remare",
+      "lessonId": 64,
+      "category": "Verbo"
+    },
+    {
+      "id": 989,
+      "eo": "Renaskiĝi",
+      "fr": "Rinascere",
+      "lessonId": 52,
+      "category": "Verbo"
+    },
+    {
+      "id": 990,
+      "eo": "Renkonti",
+      "fr": "Incontrare",
+      "lessonId": 52,
+      "category": "Verbo"
+    },
+    {
+      "id": 991,
+      "eo": "Resaniĝi",
+      "fr": "Guarire (Intr.)",
+      "lessonId": 50,
+      "category": "Verbo"
+    },
+    {
+      "id": 992,
+      "eo": "Resaniĝo",
+      "fr": "Guarigione / Convalescenza",
+      "lessonId": 79,
+      "category": "Nome"
+    },
+    {
+      "id": 993,
+      "eo": "Respondi",
+      "fr": "Rispondere",
+      "lessonId": 27,
+      "category": "Verbo"
+    },
+    {
+      "id": 994,
+      "eo": "Resti",
+      "fr": "Restare",
+      "lessonId": 26,
+      "category": "Verbo"
+    },
+    {
+      "id": 995,
+      "eo": "Reto",
+      "fr": "Rete",
+      "lessonId": 68,
+      "category": "Nome"
+    },
+    {
+      "id": 996,
+      "eo": "Reveni",
+      "fr": "Rivenire / Tornare",
+      "lessonId": 52,
+      "category": "Verbo"
+    },
+    {
+      "id": 997,
+      "eo": "Revidi",
+      "fr": "Rivedere",
+      "lessonId": 52,
+      "category": "Verbo"
+    },
+    {
+      "id": 998,
+      "eo": "Revolvero",
+      "fr": "Revolver",
+      "lessonId": 24,
+      "category": "Nome"
+    },
+    {
+      "id": 999,
+      "eo": "Riĉulo",
+      "fr": "Ricco (pers.)",
+      "lessonId": 17,
+      "category": "Nome"
+    },
+    {
+      "id": 1000,
+      "eo": "Ridar",
+      "fr": "Ridere",
+      "lessonId": 20,
+      "category": "Verbo"
+    },
+    {
+      "id": 1001,
+      "eo": "Ridinda",
+      "fr": "Ridicolo",
+      "lessonId": 23,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1002,
+      "eo": "Rifuĝejo",
+      "fr": "Rifugio / Covo",
+      "lessonId": 67,
+      "category": "Nome"
+    },
+    {
+      "id": 1003,
+      "eo": "Rifuĝo",
+      "fr": "Rifugio",
+      "lessonId": 25,
+      "category": "Nome"
+    },
+    {
+      "id": 1004,
+      "eo": "Rigardas",
+      "fr": "Guarda",
+      "lessonId": 4,
+      "category": "Verbo"
+    },
+    {
+      "id": 1005,
+      "eo": "Rigardo",
+      "fr": "Sguardo",
+      "lessonId": 40,
+      "category": "Nome"
+    },
+    {
+      "id": 1006,
+      "eo": "Rilati (al)",
+      "fr": "Riferirsi a / Riguardare",
+      "lessonId": 72,
+      "category": "Verbo"
+    },
+    {
+      "id": 1007,
+      "eo": "Ripetado",
+      "fr": "Ripetizione",
+      "lessonId": 37,
+      "category": "Nome"
+    },
+    {
+      "id": 1008,
+      "eo": "Ripozo",
+      "fr": "Riposo",
+      "lessonId": 88,
+      "category": "Nome"
+    },
+    {
+      "id": 1009,
+      "eo": "Riproĉi",
+      "fr": "Rimproverare",
+      "lessonId": 81,
+      "category": "Verbo"
+    },
+    {
+      "id": 1010,
+      "eo": "Rivero",
+      "fr": "Fiume",
+      "lessonId": 17,
+      "category": "Nome"
+    },
+    {
+      "id": 1011,
+      "eo": "Robo",
+      "fr": "Vestito / Abito",
+      "lessonId": 36,
+      "category": "Nome"
+    },
+    {
+      "id": 1012,
+      "eo": "Roko",
+      "fr": "Scoglio / Roccia",
+      "lessonId": 64,
+      "category": "Nome"
+    },
+    {
+      "id": 1013,
+      "eo": "Rompi",
+      "fr": "Rompere",
+      "lessonId": 45,
+      "category": "Verbo"
+    },
+    {
+      "id": 1014,
+      "eo": "Rompiĝas",
+      "fr": "Rompersi",
+      "lessonId": 32,
+      "category": "Verbo"
+    },
+    {
+      "id": 1015,
+      "eo": "Rompita",
+      "fr": "Rotto",
+      "lessonId": 45,
+      "category": "Aggettivo (P. Passato)"
+    },
+    {
+      "id": 1016,
+      "eo": "Ronda",
+      "fr": "Rotondo/a",
+      "lessonId": 71,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1017,
+      "eo": "Ruĝa",
+      "fr": "Rosso",
+      "lessonId": 50,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1018,
+      "eo": "Ruĝiĝi",
+      "fr": "Arrossire",
+      "lessonId": 50,
+      "category": "Verbo"
+    },
+    {
+      "id": 1019,
+      "eo": "Rustita",
+      "fr": "Arrugginito/a",
+      "lessonId": 66,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1020,
+      "eo": "Sabato",
+      "fr": "Sabato",
+      "lessonId": 43,
+      "category": "Nome"
+    },
+    {
+      "id": 1021,
+      "eo": "Sablo",
+      "fr": "Sabbia",
+      "lessonId": 45,
+      "category": "Nome"
+    },
+    {
+      "id": 1022,
+      "eo": "Sablohorloĝo",
+      "fr": "Clessidra",
+      "lessonId": 45,
+      "category": "Nome"
+    },
+    {
+      "id": 1023,
+      "eo": "Saĝa",
+      "fr": "Saggio",
+      "lessonId": 20,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1024,
+      "eo": "Saĝo",
+      "fr": "Saggezza",
+      "lessonId": 38,
+      "category": "Nome"
+    },
+    {
+      "id": 1025,
+      "eo": "Sako",
+      "fr": "Sacco",
+      "lessonId": 18,
+      "category": "Nome"
+    },
+    {
+      "id": 1026,
+      "eo": "Sakstrato",
+      "fr": "Vicolo cieco",
+      "lessonId": 54,
+      "category": "Nome"
+    },
+    {
+      "id": 1027,
+      "eo": "Saleta",
+      "fr": "Salato",
+      "lessonId": 61,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1028,
+      "eo": "Saloni",
+      "fr": "Saltare",
+      "lessonId": 19,
+      "category": "Verbo"
+    },
+    {
+      "id": 1029,
+      "eo": "Salono",
+      "fr": "Salone",
+      "lessonId": 4,
+      "category": "Nome"
+    },
+    {
+      "id": 1030,
+      "eo": "Salti",
+      "fr": "Saltare",
+      "lessonId": 48,
+      "category": "Verbo"
+    },
+    {
+      "id": 1031,
+      "eo": "Saluti",
+      "fr": "Salutare",
+      "lessonId": 87,
+      "category": "Verbo"
+    },
+    {
+      "id": 1032,
+      "eo": "Saluton",
+      "fr": "Ciao / Salve",
+      "lessonId": 1,
+      "category": "Saluto"
+    },
+    {
+      "id": 1033,
+      "eo": "Sama",
+      "fr": "Stesso/a / Identico/a",
+      "lessonId": 71,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1034,
+      "eo": "Samtempe",
+      "fr": "Allo stesso tempo",
+      "lessonId": 48,
+      "category": "Avverbio"
+    },
+    {
+      "id": 1035,
+      "eo": "Sangi",
+      "fr": "Sanguinare",
+      "lessonId": 75,
+      "category": "Verbo"
+    },
+    {
+      "id": 1036,
+      "eo": "Sangmakulo",
+      "fr": "Macchia di sangue",
+      "lessonId": 82,
+      "category": "Nome"
+    },
+    {
+      "id": 1037,
+      "eo": "Sango",
+      "fr": "Sangue",
+      "lessonId": 46,
+      "category": "Nome"
+    },
+    {
+      "id": 1038,
+      "eo": "Sanigi",
+      "fr": "Guarire (tr.)",
+      "lessonId": 51,
+      "category": "Verbo"
+    },
+    {
+      "id": 1039,
+      "eo": "Sankta",
+      "fr": "Sacro/a / Santo/a",
+      "lessonId": 74,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1040,
+      "eo": "Savi",
+      "fr": "Salvare",
+      "lessonId": 64,
+      "category": "Verbo"
+    },
+    {
+      "id": 1041,
+      "eo": "Saviĝi",
+      "fr": "Salvarsi / Scappare",
+      "lessonId": 68,
+      "category": "Verbo"
+    },
+    {
+      "id": 1042,
+      "eo": "Savita",
+      "fr": "Salvo/a / Salvato/a",
+      "lessonId": 75,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1043,
+      "eo": "Sciigi",
+      "fr": "Far sapere / Annunciare",
+      "lessonId": 86,
+      "category": "Verbo"
+    },
+    {
+      "id": 1044,
+      "eo": "Scio",
+      "fr": "Sapere (Sostantivo)",
+      "lessonId": 38,
+      "category": "Nome"
+    },
+    {
+      "id": 1045,
+      "eo": "Scios",
+      "fr": "Sapere (futuro)",
+      "lessonId": 12,
+      "category": "Verbo"
+    },
+    {
+      "id": 1046,
+      "eo": "Se",
+      "fr": "Se",
+      "lessonId": 38,
+      "category": "Congiunzione"
+    },
+    {
+      "id": 1047,
+      "eo": "Seĝo(n)",
+      "fr": "Sedia",
+      "lessonId": 9,
+      "category": "Nome"
+    },
+    {
+      "id": 1048,
+      "eo": "Seka",
+      "fr": "Asciutto / Secco",
+      "lessonId": 25,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1049,
+      "eo": "Sekreta(j)(n)",
+      "fr": "Segreto",
+      "lessonId": 10,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1050,
+      "eo": "Sekreto",
+      "fr": "Segreto (Sostantivo)",
+      "lessonId": 40,
+      "category": "Nome"
+    },
+    {
+      "id": 1051,
+      "eo": "Sekundo",
+      "fr": "Secondo",
+      "lessonId": 41,
+      "category": "Nome"
+    },
+    {
+      "id": 1052,
+      "eo": "Sekura",
+      "fr": "Sicuro",
+      "lessonId": 5,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1053,
+      "eo": "Sekure",
+      "fr": "Al sicuro / Sicuramente",
+      "lessonId": 69,
+      "category": "Avverbio"
+    },
+    {
+      "id": 1054,
+      "eo": "Sekureco",
+      "fr": "Sicurezza",
+      "lessonId": 86,
+      "category": "Nome"
+    },
+    {
+      "id": 1055,
+      "eo": "Sekvi",
+      "fr": "Seguire",
+      "lessonId": 48,
+      "category": "Verbo"
+    },
+    {
+      "id": 1056,
+      "eo": "Sekvi",
+      "fr": "Seguire",
+      "lessonId": 31,
+      "category": "Verbo"
+    },
+    {
+      "id": 1057,
+      "eo": "Semajno",
+      "fr": "Settimana",
+      "lessonId": 43,
+      "category": "Nome"
+    },
+    {
+      "id": 1058,
+      "eo": "Sen",
+      "fr": "Senza",
+      "lessonId": 74,
+      "category": "Preposizione"
+    },
+    {
+      "id": 1059,
+      "eo": "Senarmigi",
+      "fr": "Disarmare",
+      "lessonId": 83,
+      "category": "Verbo"
+    },
+    {
+      "id": 1060,
+      "eo": "Sendi",
+      "fr": "Inviare / Mandare",
+      "lessonId": 47,
+      "category": "Verbo"
+    },
+    {
+      "id": 1061,
+      "eo": "Sendilo",
+      "fr": "Trasmettitore",
+      "lessonId": 71,
+      "category": "Nome"
+    },
+    {
+      "id": 1062,
+      "eo": "Sendito",
+      "fr": "Inviato",
+      "lessonId": 47,
+      "category": "Sostantivo (Participio)"
+    },
+    {
+      "id": 1063,
+      "eo": "Senespera",
+      "fr": "Disperato/a",
+      "lessonId": 67,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1064,
+      "eo": "Senfina",
+      "fr": "Senza fine",
+      "lessonId": 37,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1065,
+      "eo": "Senkulpa",
+      "fr": "Innocente",
+      "lessonId": 9,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1066,
+      "eo": "Senkulpeco",
+      "fr": "Innocenza",
+      "lessonId": 80,
+      "category": "Nome"
+    },
+    {
+      "id": 1067,
+      "eo": "Senkuraĝa",
+      "fr": "Senza coraggio / Scoraggiato",
+      "lessonId": 67,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1068,
+      "eo": "Senluma",
+      "fr": "Senza luce / Buio",
+      "lessonId": 89,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1069,
+      "eo": "Senmaskigi",
+      "fr": "Smascherare",
+      "lessonId": 81,
+      "category": "Verbo"
+    },
+    {
+      "id": 1070,
+      "eo": "Senpage",
+      "fr": "Gratuitamente",
+      "lessonId": 29,
+      "category": "Avverbio"
+    },
+    {
+      "id": 1071,
+      "eo": "Sentaŭga",
+      "fr": "Inutile / Buono a nulla",
+      "lessonId": 66,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1072,
+      "eo": "Sep",
+      "fr": "Sette",
+      "lessonId": 7,
+      "category": "Numero"
+    },
+    {
+      "id": 1073,
+      "eo": "Septembro",
+      "fr": "Settembre",
+      "lessonId": 43,
+      "category": "Nome"
+    },
+    {
+      "id": 1074,
+      "eo": "Serĉas",
+      "fr": "Cerca",
+      "lessonId": 4,
+      "category": "Verbo"
+    },
+    {
+      "id": 1075,
+      "eo": "Serĉinda",
+      "fr": "Degno di essere cercato",
+      "lessonId": 57,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1076,
+      "eo": "Seruro",
+      "fr": "Serratura",
+      "lessonId": 22,
+      "category": "Nome"
+    },
+    {
+      "id": 1077,
+      "eo": "Servisto",
+      "fr": "Servitore",
+      "lessonId": 17,
+      "category": "Nome"
+    },
+    {
+      "id": 1078,
+      "eo": "Ses",
+      "fr": "Sei",
+      "lessonId": 6,
+      "category": "Numero"
+    },
+    {
+      "id": 1079,
+      "eo": "Severa",
+      "fr": "Severo",
+      "lessonId": 26,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1080,
+      "eo": "Sezono",
+      "fr": "Stagione",
+      "lessonId": 43,
+      "category": "Nome"
+    },
+    {
+      "id": 1081,
+      "eo": "Sia",
+      "fr": "Il proprio / Suo (riflessivo)",
+      "lessonId": 32,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1082,
+      "eo": "Sidos",
+      "fr": "Essere seduto",
+      "lessonId": 11,
+      "category": "Verbo"
+    },
+    {
+      "id": 1083,
+      "eo": "Sigeli",
+      "fr": "Sigillare",
+      "lessonId": 76,
+      "category": "Verbo"
+    },
+    {
+      "id": 1084,
+      "eo": "Sigelilo",
+      "fr": "Sigillo",
+      "lessonId": 74,
+      "category": "Nome"
+    },
+    {
+      "id": 1085,
+      "eo": "Sigelita",
+      "fr": "Sigillato/a",
+      "lessonId": 74,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1086,
+      "eo": "Signalo",
+      "fr": "Segnale",
+      "lessonId": 71,
+      "category": "Nome"
+    },
+    {
+      "id": 1087,
+      "eo": "Signifi",
+      "fr": "Significare",
+      "lessonId": 30,
+      "category": "Verbo"
+    },
+    {
+      "id": 1088,
+      "eo": "Signo",
+      "fr": "Segno / Marchio",
+      "lessonId": 62,
+      "category": "Nome"
+    },
+    {
+      "id": 1089,
+      "eo": "Silenta",
+      "fr": "Silenzioso",
+      "lessonId": 31,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1090,
+      "eo": "Silentis",
+      "fr": "Tacere (passato)",
+      "lessonId": 11,
+      "category": "Verbo"
+    },
+    {
+      "id": 1091,
+      "eo": "Silento",
+      "fr": "Silenzio",
+      "lessonId": 38,
+      "category": "Nome"
+    },
+    {
+      "id": 1092,
+      "eo": "Simila",
+      "fr": "Simile",
+      "lessonId": 14,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1093,
+      "eo": "Simple",
+      "fr": "Semplicemente",
+      "lessonId": 26,
+      "category": "Avverbio"
+    },
+    {
+      "id": 1094,
+      "eo": "Simptomo",
+      "fr": "Sintomo",
+      "lessonId": 79,
+      "category": "Nome"
+    },
+    {
+      "id": 1095,
+      "eo": "Sincera",
+      "fr": "Sincero/a",
+      "lessonId": 87,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1096,
+      "eo": "Singarda",
+      "fr": "Prudente",
+      "lessonId": 19,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1097,
+      "eo": "Singardema",
+      "fr": "Prudente",
+      "lessonId": 58,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1098,
+      "eo": "Sireno",
+      "fr": "Sirena",
+      "lessonId": 73,
+      "category": "Nome"
+    },
+    {
+      "id": 1099,
+      "eo": "Siringo",
+      "fr": "Siringa",
+      "lessonId": 79,
+      "category": "Nome"
+    },
+    {
+      "id": 1100,
+      "eo": "Si (Sin)",
+      "fr": "Si",
+      "lessonId": 32,
+      "category": "Pronome"
+    },
+    {
+      "id": 1101,
+      "eo": "Sistemo",
+      "fr": "Sistema",
+      "lessonId": 89,
+      "category": "Nome"
+    },
+    {
+      "id": 1102,
+      "eo": "Skatolo(j)(n)",
+      "fr": "Scatola",
+      "lessonId": 13,
+      "category": "Nome"
+    },
+    {
+      "id": 1103,
+      "eo": "Skribaĉo",
+      "fr": "Scarabocchio",
+      "lessonId": 67,
+      "category": "Nome"
+    },
+    {
+      "id": 1104,
+      "eo": "Skribaĵo",
+      "fr": "Iscrizione",
+      "lessonId": 58,
+      "category": "Nome"
+    },
+    {
+      "id": 1105,
+      "eo": "Skribaĵo",
+      "fr": "Iscrizione",
+      "lessonId": 34,
+      "category": "Nome"
+    },
+    {
+      "id": 1106,
+      "eo": "Skribo",
+      "fr": "Scrittura",
+      "lessonId": 30,
+      "category": "Nome"
+    },
+    {
+      "id": 1107,
+      "eo": "Skribotablo",
+      "fr": "Scrivania (mobile)",
+      "lessonId": 46,
+      "category": "Nome"
+    },
+    {
+      "id": 1108,
+      "eo": "Skui",
+      "fr": "Scuotere",
+      "lessonId": 90,
+      "category": "Verbo"
+    },
+    {
+      "id": 1109,
+      "eo": "Smeraldo",
+      "fr": "Smeraldo",
+      "lessonId": 1,
+      "category": "Nome"
+    },
+    {
+      "id": 1110,
+      "eo": "Sojlo",
+      "fr": "Soglia",
+      "lessonId": 72,
+      "category": "Nome"
+    },
+    {
+      "id": 1111,
+      "eo": "Sola(j)",
+      "fr": "Solo",
+      "lessonId": 14,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1112,
+      "eo": "Solena",
+      "fr": "Solenne",
+      "lessonId": 86,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1113,
+      "eo": "Solida",
+      "fr": "Solido",
+      "lessonId": 32,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1114,
+      "eo": "Solvi",
+      "fr": "Risolvere (un enigma)",
+      "lessonId": 81,
+      "category": "Verbo"
+    },
+    {
+      "id": 1115,
+      "eo": "Somero",
+      "fr": "Estate",
+      "lessonId": 43,
+      "category": "Nome"
+    },
+    {
+      "id": 1116,
+      "eo": "Sonĝi",
+      "fr": "Sognare",
+      "lessonId": 33,
+      "category": "Verbo"
+    },
+    {
+      "id": 1117,
+      "eo": "Sono",
+      "fr": "Suono",
+      "lessonId": 44,
+      "category": "Nome"
+    },
+    {
+      "id": 1118,
+      "eo": "Sonori",
+      "fr": "Squillare / Risuonare",
+      "lessonId": 90,
+      "category": "Verbo"
+    },
+    {
+      "id": 1119,
+      "eo": "Speguli",
+      "fr": "Riflettere / Rispecchiare",
+      "lessonId": 72,
+      "category": "Verbo"
+    },
+    {
+      "id": 1120,
+      "eo": "Spegulo",
+      "fr": "Specchio",
+      "lessonId": 36,
+      "category": "Nome"
+    },
+    {
+      "id": 1121,
+      "eo": "Spioni",
+      "fr": "Spiare",
+      "lessonId": 69,
+      "category": "Verbo"
+    },
+    {
+      "id": 1122,
+      "eo": "Spirado",
+      "fr": "Respiro",
+      "lessonId": 53,
+      "category": "Sostantivo (-AD-)"
+    },
+    {
+      "id": 1123,
+      "eo": "Spiri",
+      "fr": "Respirare",
+      "lessonId": 48,
+      "category": "Verbo"
+    },
+    {
+      "id": 1124,
+      "eo": "Spiri",
+      "fr": "Respirare",
+      "lessonId": 24,
+      "category": "Verbo"
+    },
+    {
+      "id": 1125,
+      "eo": "Splenda",
+      "fr": "Splendido/a / Magnifico/a",
+      "lessonId": 75,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1126,
+      "eo": "Spuri",
+      "fr": "Tracciare / Seguire le tracce",
+      "lessonId": 78,
+      "category": "Verbo"
+    },
+    {
+      "id": 1127,
+      "eo": "Spuro(j)(n)",
+      "fr": "Traccia",
+      "lessonId": 11,
+      "category": "Nome"
+    },
+    {
+      "id": 1128,
+      "eo": "Stari",
+      "fr": "Stare in piedi",
+      "lessonId": 31,
+      "category": "Verbo"
+    },
+    {
+      "id": 1129,
+      "eo": "Stariĝi",
+      "fr": "Alzarsi in piedi",
+      "lessonId": 82,
+      "category": "Verbo"
+    },
+    {
+      "id": 1130,
+      "eo": "Statuo",
+      "fr": "Statua",
+      "lessonId": 45,
+      "category": "Nome"
+    },
+    {
+      "id": 1131,
+      "eo": "Stelaro",
+      "fr": "Costellazione / Cielo stellato",
+      "lessonId": 64,
+      "category": "Nome"
+    },
+    {
+      "id": 1132,
+      "eo": "Stelo",
+      "fr": "Stella",
+      "lessonId": 12,
+      "category": "Nome"
+    },
+    {
+      "id": 1133,
+      "eo": "Stipendio",
+      "fr": "Borsa di studio",
+      "lessonId": 87,
+      "category": "Nome"
+    },
+    {
+      "id": 1134,
+      "eo": "Stranga(j)",
+      "fr": "Strano",
+      "lessonId": 6,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1135,
+      "eo": "Stratangulo",
+      "fr": "Angolo della strada",
+      "lessonId": 82,
+      "category": "Nome"
+    },
+    {
+      "id": 1136,
+      "eo": "Studinda",
+      "fr": "Degno di studio",
+      "lessonId": 57,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1137,
+      "eo": "Sub",
+      "fr": "Sotto",
+      "lessonId": 16,
+      "category": "Preposizione"
+    },
+    {
+      "id": 1138,
+      "eo": "Subite",
+      "fr": "Improvvisamente",
+      "lessonId": 32,
+      "category": "Avverbio"
+    },
+    {
+      "id": 1139,
+      "eo": "Subskribi",
+      "fr": "Firmare",
+      "lessonId": 80,
+      "category": "Verbo"
+    },
+    {
+      "id": 1140,
+      "eo": "Subskribo",
+      "fr": "Firma",
+      "lessonId": 80,
+      "category": "Nome"
+    },
+    {
+      "id": 1141,
+      "eo": "Subteni",
+      "fr": "Sostenere / Appoggiare",
+      "lessonId": 87,
+      "category": "Verbo"
+    },
+    {
+      "id": 1142,
+      "eo": "Subtera",
+      "fr": "Sotterraneo/a",
+      "lessonId": 67,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1143,
+      "eo": "Suferi",
+      "fr": "Soffrire",
+      "lessonId": 51,
+      "category": "Verbo"
+    },
+    {
+      "id": 1144,
+      "eo": "Suferigi",
+      "fr": "Far soffrire",
+      "lessonId": 51,
+      "category": "Verbo"
+    },
+    {
+      "id": 1145,
+      "eo": "Sufiĉe (da)",
+      "fr": "Abbastanza",
+      "lessonId": 29,
+      "category": "Avverbio"
+    },
+    {
+      "id": 1146,
+      "eo": "Sukcesi",
+      "fr": "Riuscire",
+      "lessonId": 33,
+      "category": "Verbo"
+    },
+    {
+      "id": 1147,
+      "eo": "Sukceso",
+      "fr": "Successo / Riuscita",
+      "lessonId": 66,
+      "category": "Nome"
+    },
+    {
+      "id": 1148,
+      "eo": "Suno",
+      "fr": "Sole",
+      "lessonId": 88,
+      "category": "Nome"
+    },
+    {
+      "id": 1149,
+      "eo": "Super",
+      "fr": "Sopra / Al di sopra di",
+      "lessonId": 16,
+      "category": "Preposizione"
+    },
+    {
+      "id": 1150,
+      "eo": "Supren",
+      "fr": "Verso l'alto",
+      "lessonId": 62,
+      "category": "Avverbio"
+    },
+    {
+      "id": 1151,
+      "eo": "Sur",
+      "fr": "Su / Sopra",
+      "lessonId": 5,
+      "category": "Preposizione"
+    },
+    {
+      "id": 1152,
+      "eo": "Suspektato",
+      "fr": "Sospettato (persona sospettata)",
+      "lessonId": 76,
+      "category": "Nome"
+    },
+    {
+      "id": 1153,
+      "eo": "Suspektinda",
+      "fr": "Sospetto",
+      "lessonId": 13,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1154,
+      "eo": "Suspekto",
+      "fr": "Sospetto",
+      "lessonId": 11,
+      "category": "Nome"
+    },
+    {
+      "id": 1155,
+      "eo": "Svislando",
+      "fr": "Svizzera",
+      "lessonId": 71,
+      "category": "Nome proprio"
+    },
+    {
+      "id": 1156,
+      "eo": "Ŝajni",
+      "fr": "Sembrare",
+      "lessonId": 26,
+      "category": "Verbo"
+    },
+    {
+      "id": 1157,
+      "eo": "Ŝajnigi",
+      "fr": "Fingere / Fare finta",
+      "lessonId": 72,
+      "category": "Verbo"
+    },
+    {
+      "id": 1158,
+      "eo": "Ŝanĝi",
+      "fr": "Cambiare",
+      "lessonId": 30,
+      "category": "Verbo"
+    },
+    {
+      "id": 1159,
+      "eo": "Ŝanĝiĝi",
+      "fr": "Cambiare (intr.)",
+      "lessonId": 50,
+      "category": "Verbo"
+    },
+    {
+      "id": 1160,
+      "eo": "Ŝanĝo",
+      "fr": "Cambiamento",
+      "lessonId": 50,
+      "category": "Nome"
+    },
+    {
+      "id": 1161,
+      "eo": "Ŝi",
+      "fr": "Lei / Ella (persona)",
+      "lessonId": 2,
+      "category": "Pronome"
+    },
+    {
+      "id": 1162,
+      "eo": "Ŝildo",
+      "fr": "Scudo",
+      "lessonId": 83,
+      "category": "Nome"
+    },
+    {
+      "id": 1163,
+      "eo": "Ŝiparo",
+      "fr": "Flotta",
+      "lessonId": 60,
+      "category": "Nome"
+    },
+    {
+      "id": 1164,
+      "eo": "Ŝipestro",
+      "fr": "Comandante / Capitano di nave",
+      "lessonId": 73,
+      "category": "Nome"
+    },
+    {
+      "id": 1165,
+      "eo": "Ŝipeto",
+      "fr": "Barca / Piccola nave",
+      "lessonId": 62,
+      "category": "Nome"
+    },
+    {
+      "id": 1166,
+      "eo": "Ŝipo",
+      "fr": "Nave / Imbarcazione",
+      "lessonId": 62,
+      "category": "Nome"
+    },
+    {
+      "id": 1167,
+      "eo": "Ŝiri",
+      "fr": "Strappare / Lacerare",
+      "lessonId": 54,
+      "category": "Verbo"
+    },
+    {
+      "id": 1168,
+      "eo": "Ŝlosila",
+      "fr": "Chiave",
+      "lessonId": 16,
+      "category": "Nome"
+    },
+    {
+      "id": 1169,
+      "eo": "Ŝlosilaro",
+      "fr": "Mazzo di chiavi",
+      "lessonId": 60,
+      "category": "Nome"
+    },
+    {
+      "id": 1170,
+      "eo": "Ŝlosita",
+      "fr": "Chiuso a chiave",
+      "lessonId": 26,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1171,
+      "eo": "Ŝnuro",
+      "fr": "Corda",
+      "lessonId": 32,
+      "category": "Nome"
+    },
+    {
+      "id": 1172,
+      "eo": "Ŝranketo",
+      "fr": "Armadietto / Piccolo stipo",
+      "lessonId": 71,
+      "category": "Nome"
+    },
+    {
+      "id": 1173,
+      "eo": "Ŝranko",
+      "fr": "Armadio",
+      "lessonId": 68,
+      "category": "Nome"
+    },
+    {
+      "id": 1174,
+      "eo": "Ŝtala",
+      "fr": "D'acciaio / In acciaio",
+      "lessonId": 71,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1175,
+      "eo": "Ŝteli",
+      "fr": "Rubare / Sottrarre",
+      "lessonId": 68,
+      "category": "Verbo"
+    },
+    {
+      "id": 1176,
+      "eo": "Ŝtelisto",
+      "fr": "Ladro",
+      "lessonId": 11,
+      "category": "Nome"
+    },
+    {
+      "id": 1177,
+      "eo": "Ŝtelo",
+      "fr": "Furto",
+      "lessonId": 68,
+      "category": "Nome"
+    },
+    {
+      "id": 1178,
+      "eo": "Ŝtelplano",
+      "fr": "Piano del furto",
+      "lessonId": 82,
+      "category": "Nome"
+    },
+    {
+      "id": 1179,
+      "eo": "Ŝtoniĝi",
+      "fr": "Impietrirsi / Restare impietrito",
+      "lessonId": 75,
+      "category": "Verbo"
+    },
+    {
+      "id": 1180,
+      "eo": "Ŝtono",
+      "fr": "Pietra",
+      "lessonId": 30,
+      "category": "Nome"
+    },
+    {
+      "id": 1181,
+      "eo": "Ŝtormo",
+      "fr": "Tempesta",
+      "lessonId": 64,
+      "category": "Nome"
+    },
+    {
+      "id": 1182,
+      "eo": "Ŝtupareto",
+      "fr": "Scaletta / Piccola scala",
+      "lessonId": 74,
+      "category": "Nome"
+    },
+    {
+      "id": 1183,
+      "eo": "Ŝtuparo",
+      "fr": "Scala / Scalinata",
+      "lessonId": 19,
+      "category": "Nome"
+    },
+    {
+      "id": 1184,
+      "eo": "Ŝtupo",
+      "fr": "Gradino (di scala)",
+      "lessonId": 65,
+      "category": "Nome"
+    },
+    {
+      "id": 1185,
+      "eo": "Ŝuldo",
+      "fr": "Debito",
+      "lessonId": 80,
+      "category": "Nome"
+    },
+    {
+      "id": 1186,
+      "eo": "Ŝultro",
+      "fr": "Spalla",
+      "lessonId": 47,
+      "category": "Nome"
+    },
+    {
+      "id": 1187,
+      "eo": "Ŝviti",
+      "fr": "Sudare",
+      "lessonId": 69,
+      "category": "Verbo"
+    },
+    {
+      "id": 1188,
+      "eo": "Tablo",
+      "fr": "Tavolo",
+      "lessonId": 16,
+      "category": "Nome"
+    },
+    {
+      "id": 1189,
+      "eo": "Taglibro",
+      "fr": "Diario segreto / Diario",
+      "lessonId": 46,
+      "category": "Nome"
+    },
+    {
+      "id": 1190,
+      "eo": "Tagmezo",
+      "fr": "Mezzogiorno",
+      "lessonId": 41,
+      "category": "Nome"
+    },
+    {
+      "id": 1191,
+      "eo": "Tago",
+      "fr": "Giorno",
+      "lessonId": 41,
+      "category": "Nome"
+    },
+    {
+      "id": 1192,
+      "eo": "Tajdo",
+      "fr": "Marea",
+      "lessonId": 74,
+      "category": "Nome"
+    },
+    {
+      "id": 1193,
+      "eo": "Taso",
+      "fr": "Tazza",
+      "lessonId": 27,
+      "category": "Nome"
+    },
+    {
+      "id": 1194,
+      "eo": "Taŭgi",
+      "fr": "Convenire / Essere adatto a",
+      "lessonId": 88,
+      "category": "Verbo"
+    },
+    {
+      "id": 1195,
+      "eo": "Tegmento",
+      "fr": "Tetto",
+      "lessonId": 82,
+      "category": "Nome"
+    },
+    {
+      "id": 1196,
+      "eo": "Telefona",
+      "fr": "Telefonico/a",
+      "lessonId": 80,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1197,
+      "eo": "Telefono",
+      "fr": "Telefono",
+      "lessonId": 90,
+      "category": "Nome"
+    },
+    {
+      "id": 1198,
+      "eo": "Telero",
+      "fr": "Piatto",
+      "lessonId": 19,
+      "category": "Nome"
+    },
+    {
+      "id": 1199,
+      "eo": "Temi (pri)",
+      "fr": "Trattarsi di",
+      "lessonId": 68,
+      "category": "Verbo"
+    },
+    {
+      "id": 1200,
+      "eo": "Tempo",
+      "fr": "Tempo",
+      "lessonId": 23,
+      "category": "Nome"
+    },
+    {
+      "id": 1201,
+      "eo": "Teni",
+      "fr": "Tenere",
+      "lessonId": 32,
+      "category": "Verbo"
+    },
+    {
+      "id": 1202,
+      "eo": "Tenilo",
+      "fr": "Maniglia",
+      "lessonId": 34,
+      "category": "Nome"
+    },
+    {
+      "id": 1203,
+      "eo": "Tenilo",
+      "fr": "Maniglia",
+      "lessonId": 48,
+      "category": "Nome"
+    },
+    {
+      "id": 1204,
+      "eo": "Teo",
+      "fr": "Tè",
+      "lessonId": 27,
+      "category": "Nome"
+    },
+    {
+      "id": 1205,
+      "eo": "Terura",
+      "fr": "Terribile / Orribile",
+      "lessonId": 68,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1206,
+      "eo": "Tia",
+      "fr": "Tale (Qualità)",
+      "lessonId": 36,
+      "category": "Aggettivo (Corr.)"
+    },
+    {
+      "id": 1207,
+      "eo": "Tial",
+      "fr": "Perciò / Ecco perché",
+      "lessonId": 27,
+      "category": "Avverbio"
+    },
+    {
+      "id": 1208,
+      "eo": "Tiam",
+      "fr": "Allora",
+      "lessonId": 25,
+      "category": "Avverbio"
+    },
+    {
+      "id": 1209,
+      "eo": "Tiamaniere",
+      "fr": "In questo modo",
+      "lessonId": 26,
+      "category": "Avverbio"
+    },
+    {
+      "id": 1210,
+      "eo": "Tie",
+      "fr": "Là / Lì",
+      "lessonId": 1,
+      "category": "Avverbio"
+    },
+    {
+      "id": 1211,
+      "eo": "Tiel",
+      "fr": "Così",
+      "lessonId": 26,
+      "category": "Avverbio"
+    },
+    {
+      "id": 1212,
+      "eo": "Tien",
+      "fr": "Laggiù (direzione)",
+      "lessonId": 62,
+      "category": "Correlativo"
+    },
+    {
+      "id": 1213,
+      "eo": "Ties",
+      "fr": "Il suo",
+      "lessonId": 30,
+      "category": "Avverbio"
+    },
+    {
+      "id": 1214,
+      "eo": "Timiga",
+      "fr": "Spaventoso",
+      "lessonId": 25,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1215,
+      "eo": "Timinda",
+      "fr": "Temibile",
+      "lessonId": 57,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1216,
+      "eo": "Timis",
+      "fr": "Temere (passato)",
+      "lessonId": 11,
+      "category": "Verbo"
+    },
+    {
+      "id": 1217,
+      "eo": "Timo",
+      "fr": "Paura",
+      "lessonId": 45,
+      "category": "Nome"
+    },
+    {
+      "id": 1218,
+      "eo": "Tiom (da)",
+      "fr": "Tanto",
+      "lessonId": 29,
+      "category": "Correlativo"
+    },
+    {
+      "id": 1219,
+      "eo": "Tion",
+      "fr": "Ciò / Quello",
+      "lessonId": 6,
+      "category": "Pronome"
+    },
+    {
+      "id": 1220,
+      "eo": "Tiri",
+      "fr": "Tirare",
+      "lessonId": 39,
+      "category": "Verbo"
+    },
+    {
+      "id": 1221,
+      "eo": "Tiuj(n)",
+      "fr": "Quei / Quegli / Quelle",
+      "lessonId": 9,
+      "category": "Dimostrativo"
+    },
+    {
+      "id": 1222,
+      "eo": "Toksa",
+      "fr": "Tossico/a",
+      "lessonId": 79,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1223,
+      "eo": "Torĉo",
+      "fr": "Torcia",
+      "lessonId": 74,
+      "category": "Nome"
+    },
+    {
+      "id": 1224,
+      "eo": "Tra",
+      "fr": "Attraverso",
+      "lessonId": 19,
+      "category": "Preposizione"
+    },
+    {
+      "id": 1225,
+      "eo": "Trafi",
+      "fr": "Colpire / Centrare (il bersaglio)",
+      "lessonId": 83,
+      "category": "Verbo"
+    },
+    {
+      "id": 1226,
+      "eo": "Trajektorio",
+      "fr": "Traiettoria",
+      "lessonId": 78,
+      "category": "Nome"
+    },
+    {
+      "id": 1227,
+      "eo": "Trajno",
+      "fr": "Treno",
+      "lessonId": 90,
+      "category": "Nome"
+    },
+    {
+      "id": 1228,
+      "eo": "Tranĉilo",
+      "fr": "Coltello",
+      "lessonId": 15,
+      "category": "Nome"
+    },
+    {
+      "id": 1229,
+      "eo": "Trankvila",
+      "fr": "Tranquillo / Calmo",
+      "lessonId": 50,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1230,
+      "eo": "Trankvileco",
+      "fr": "Tranquillità / Serenità",
+      "lessonId": 88,
+      "category": "Nome"
+    },
+    {
+      "id": 1231,
+      "eo": "Trans",
+      "fr": "Oltre / Al di là di / Attraverso",
+      "lessonId": 62,
+      "category": "Preposizione"
+    },
+    {
+      "id": 1232,
+      "eo": "Transdoni",
+      "fr": "Consegnare / Trasferire",
+      "lessonId": 80,
+      "category": "Verbo"
+    },
+    {
+      "id": 1233,
+      "eo": "Transdono",
+      "fr": "Trasferimento / Consegna",
+      "lessonId": 80,
+      "category": "Nome"
+    },
+    {
+      "id": 1234,
+      "eo": "Transiri",
+      "fr": "Attraversare",
+      "lessonId": 32,
+      "category": "Verbo"
+    },
+    {
+      "id": 1235,
+      "eo": "Trapasi",
+      "fr": "Attraversare",
+      "lessonId": 43,
+      "category": "Verbo"
+    },
+    {
+      "id": 1236,
+      "eo": "Tre",
+      "fr": "Molto",
+      "lessonId": 2,
+      "category": "Avverbio"
+    },
+    {
+      "id": 1237,
+      "eo": "Tremi",
+      "fr": "Tremare",
+      "lessonId": 34,
+      "category": "Verbo"
+    },
+    {
+      "id": 1238,
+      "eo": "Tremo",
+      "fr": "Tremito / Brivido",
+      "lessonId": 75,
+      "category": "Nome"
+    },
+    {
+      "id": 1239,
+      "eo": "Trezorejo",
+      "fr": "Tesoreria / Camera blindata",
+      "lessonId": 71,
+      "category": "Nome"
+    },
+    {
+      "id": 1240,
+      "eo": "Trezoro",
+      "fr": "Tesoro",
+      "lessonId": 16,
+      "category": "Nome"
+    },
+    {
+      "id": 1241,
+      "eo": "Tri",
+      "fr": "Tre",
+      "lessonId": 3,
+      "category": "Numero"
+    },
+    {
+      "id": 1242,
+      "eo": "Tribunalo",
+      "fr": "Tribunale",
+      "lessonId": 76,
+      "category": "Nome"
+    },
+    {
+      "id": 1243,
+      "eo": "Trinkaĵo",
+      "fr": "Bevanda",
+      "lessonId": 58,
+      "category": "Nome"
+    },
+    {
+      "id": 1244,
+      "eo": "Trinkema",
+      "fr": "Incline a bere",
+      "lessonId": 58,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1245,
+      "eo": "Triobla",
+      "fr": "Triplo",
+      "lessonId": 78,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1246,
+      "eo": "Triono",
+      "fr": "Un terzo",
+      "lessonId": 78,
+      "category": "Nome"
+    },
+    {
+      "id": 1247,
+      "eo": "Tro (da)",
+      "fr": "Troppo",
+      "lessonId": 29,
+      "category": "Avverbio"
+    },
+    {
+      "id": 1248,
+      "eo": "Trompi",
+      "fr": "Ingannare",
+      "lessonId": 81,
+      "category": "Verbo"
+    },
+    {
+      "id": 1249,
+      "eo": "Trompo",
+      "fr": "Inganno / Raggiro",
+      "lessonId": 81,
+      "category": "Nome"
+    },
+    {
+      "id": 1250,
+      "eo": "Trovas",
+      "fr": "Trova",
+      "lessonId": 4,
+      "category": "Verbo"
+    },
+    {
+      "id": 1251,
+      "eo": "Troviĝi",
+      "fr": "Trovarsi",
+      "lessonId": 36,
+      "category": "Verbo"
+    },
+    {
+      "id": 1252,
+      "eo": "Truo",
+      "fr": "Foro / Buco",
+      "lessonId": 14,
+      "category": "Nome"
+    },
+    {
+      "id": 1253,
+      "eo": "Tubaro",
+      "fr": "Tubatura / Rete di condotti",
+      "lessonId": 69,
+      "category": "Nome"
+    },
+    {
+      "id": 1254,
+      "eo": "Tubo",
+      "fr": "Tubo / Condotto",
+      "lessonId": 69,
+      "category": "Nome"
+    },
+    {
+      "id": 1255,
+      "eo": "Tuj",
+      "fr": "Subito",
+      "lessonId": 64,
+      "category": "Avverbio"
+    },
+    {
+      "id": 1256,
+      "eo": "Tuj kiam",
+      "fr": "Appena / Non appena",
+      "lessonId": 80,
+      "category": "Locuzione"
+    },
+    {
+      "id": 1257,
+      "eo": "Tunelo",
+      "fr": "Tunnel / Galleria",
+      "lessonId": 67,
+      "category": "Nome"
+    },
+    {
+      "id": 1258,
+      "eo": "Turni",
+      "fr": "Girare",
+      "lessonId": 47,
+      "category": "Verbo"
+    },
+    {
+      "id": 1259,
+      "eo": "Turniĝi",
+      "fr": "Girarsi",
+      "lessonId": 48,
+      "category": "Verbo"
+    },
+    {
+      "id": 1260,
+      "eo": "Turo",
+      "fr": "Torre",
+      "lessonId": 41,
+      "category": "Nome"
+    },
+    {
+      "id": 1261,
+      "eo": "Tusi",
+      "fr": "Toccare",
+      "lessonId": 37,
+      "category": "Verbo"
+    },
+    {
+      "id": 1262,
+      "eo": "Tute",
+      "fr": "Completamente",
+      "lessonId": 8,
+      "category": "Avverbio"
+    },
+    {
+      "id": 1263,
+      "eo": "Uniformo",
+      "fr": "Uniforme",
+      "lessonId": 36,
+      "category": "Nome"
+    },
+    {
+      "id": 1264,
+      "eo": "Universala",
+      "fr": "Universale",
+      "lessonId": 89,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1265,
+      "eo": "Unu",
+      "fr": "Uno",
+      "lessonId": 1,
+      "category": "Numero"
+    },
+    {
+      "id": 1266,
+      "eo": "Unua",
+      "fr": "Primo",
+      "lessonId": 4,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1267,
+      "eo": "Unue",
+      "fr": "Innanzitutto / In primo luogo",
+      "lessonId": 32,
+      "category": "Avverbio"
+    },
+    {
+      "id": 1268,
+      "eo": "Urbo",
+      "fr": "Città",
+      "lessonId": 17,
+      "category": "Nome"
+    },
+    {
+      "id": 1269,
+      "eo": "Urĝa",
+      "fr": "Urgente",
+      "lessonId": 71,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1270,
+      "eo": "Utila",
+      "fr": "Utile",
+      "lessonId": 22,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1271,
+      "eo": "Uzebla",
+      "fr": "Utilizzabile",
+      "lessonId": 57,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1272,
+      "eo": "Valizo",
+      "fr": "Valigia",
+      "lessonId": 90,
+      "category": "Nome"
+    },
+    {
+      "id": 1273,
+      "eo": "Valora",
+      "fr": "Prezioso / Di valore",
+      "lessonId": 66,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1274,
+      "eo": "Valoro",
+      "fr": "Valore",
+      "lessonId": 87,
+      "category": "Nome"
+    },
+    {
+      "id": 1275,
+      "eo": "Varma",
+      "fr": "Caldo",
+      "lessonId": 27,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1276,
+      "eo": "Varmigi",
+      "fr": "Riscaldare",
+      "lessonId": 51,
+      "category": "Verbo"
+    },
+    {
+      "id": 1277,
+      "eo": "Vasta",
+      "fr": "Vasto / Ampio",
+      "lessonId": 54,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1278,
+      "eo": "Vejno",
+      "fr": "Vena",
+      "lessonId": 50,
+      "category": "Nome"
+    },
+    {
+      "id": 1279,
+      "eo": "Veki",
+      "fr": "Svegliare",
+      "lessonId": 33,
+      "category": "Verbo"
+    },
+    {
+      "id": 1280,
+      "eo": "Vekiĝi",
+      "fr": "Svegliarsi",
+      "lessonId": 33,
+      "category": "Verbo"
+    },
+    {
+      "id": 1281,
+      "eo": "Veluro",
+      "fr": "Velluto",
+      "lessonId": 72,
+      "category": "Nome"
+    },
+    {
+      "id": 1282,
+      "eo": "Vendredo",
+      "fr": "Venerdì",
+      "lessonId": 43,
+      "category": "Nome"
+    },
+    {
+      "id": 1283,
+      "eo": "Veneni",
+      "fr": "Avvelenare",
+      "lessonId": 79,
+      "category": "Verbo"
+    },
+    {
+      "id": 1284,
+      "eo": "Veneno",
+      "fr": "Veleno",
+      "lessonId": 79,
+      "category": "Nome"
+    },
+    {
+      "id": 1285,
+      "eo": "Venĝo",
+      "fr": "Vendetta",
+      "lessonId": 73,
+      "category": "Nome"
+    },
+    {
+      "id": 1286,
+      "eo": "Venki",
+      "fr": "Vincere / Sconfiggere",
+      "lessonId": 83,
+      "category": "Verbo"
+    },
+    {
+      "id": 1287,
+      "eo": "Venko",
+      "fr": "Vittoria",
+      "lessonId": 83,
+      "category": "Nome"
+    },
+    {
+      "id": 1288,
+      "eo": "Venos",
+      "fr": "Venire (futuro)",
+      "lessonId": 12,
+      "category": "Verbo"
+    },
+    {
+      "id": 1289,
+      "eo": "Vento",
+      "fr": "Vento",
+      "lessonId": 50,
+      "category": "Nome"
+    },
+    {
+      "id": 1290,
+      "eo": "Ventolilo",
+      "fr": "Ventilatore",
+      "lessonId": 69,
+      "category": "Nome"
+    },
+    {
+      "id": 1291,
+      "eo": "Verda",
+      "fr": "Verde",
+      "lessonId": 2,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1292,
+      "eo": "Verdikto",
+      "fr": "Verdetto",
+      "lessonId": 85,
+      "category": "Nome"
+    },
+    {
+      "id": 1293,
+      "eo": "Vere",
+      "fr": "Davvero / Veramente",
+      "lessonId": 8,
+      "category": "Avverbio"
+    },
+    {
+      "id": 1294,
+      "eo": "Verkisto",
+      "fr": "Scrittore",
+      "lessonId": 30,
+      "category": "Nome"
+    },
+    {
+      "id": 1295,
+      "eo": "Vero",
+      "fr": "Verità",
+      "lessonId": 38,
+      "category": "Nome"
+    },
+    {
+      "id": 1296,
+      "eo": "Verŝajna",
+      "fr": "Probabile / Verosimile",
+      "lessonId": 76,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1297,
+      "eo": "Verŝajne",
+      "fr": "Probabilmente",
+      "lessonId": 66,
+      "category": "Avverbio"
+    },
+    {
+      "id": 1298,
+      "eo": "Verŝi",
+      "fr": "Versare",
+      "lessonId": 27,
+      "category": "Verbo"
+    },
+    {
+      "id": 1299,
+      "eo": "Vespera",
+      "fr": "Della sera / Serale",
+      "lessonId": 88,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1300,
+      "eo": "Vespero",
+      "fr": "Sera",
+      "lessonId": 41,
+      "category": "Nome"
+    },
+    {
+      "id": 1301,
+      "eo": "Vesto",
+      "fr": "Indumento / Vestito",
+      "lessonId": 36,
+      "category": "Nome"
+    },
+    {
+      "id": 1302,
+      "eo": "Veteraĉo",
+      "fr": "Tempaccio / Brutto tempo",
+      "lessonId": 67,
+      "category": "Nome"
+    },
+    {
+      "id": 1303,
+      "eo": "Vetero",
+      "fr": "Tempo (meteorologico)",
+      "lessonId": 90,
+      "category": "Nome"
+    },
+    {
+      "id": 1304,
+      "eo": "Veturi",
+      "fr": "Viaggiare (in veicolo/barca)",
+      "lessonId": 64,
+      "category": "Verbo"
+    },
+    {
+      "id": 1305,
+      "eo": "Vi",
+      "fr": "Tu/Voi",
+      "lessonId": 1,
+      "category": "Pronome"
+    },
+    {
+      "id": 1306,
+      "eo": "Via",
+      "fr": "Il vostro / Il tuo",
+      "lessonId": 30,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1307,
+      "eo": "Vico",
+      "fr": "Fila / Riga / Turno",
+      "lessonId": 86,
+      "category": "Nome"
+    },
+    {
+      "id": 1308,
+      "eo": "Vidas",
+      "fr": "Vede",
+      "lessonId": 3,
+      "category": "Verbo"
+    },
+    {
+      "id": 1309,
+      "eo": "Videbla",
+      "fr": "Visibile",
+      "lessonId": 24,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1310,
+      "eo": "Vidi",
+      "fr": "Vedere",
+      "lessonId": 31,
+      "category": "Verbo"
+    },
+    {
+      "id": 1311,
+      "eo": "Vidinda",
+      "fr": "Che vale la pena di vedere / Degno di essere visto",
+      "lessonId": 57,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1312,
+      "eo": "Vidos",
+      "fr": "Vedere (futuro)",
+      "lessonId": 12,
+      "category": "Verbo"
+    },
+    {
+      "id": 1313,
+      "eo": "Viktimo",
+      "fr": "Vittima",
+      "lessonId": 47,
+      "category": "Nome"
+    },
+    {
+      "id": 1314,
+      "eo": "Vintro",
+      "fr": "Inverno",
+      "lessonId": 43,
+      "category": "Nome"
+    },
+    {
+      "id": 1315,
+      "eo": "Violono",
+      "fr": "Violino",
+      "lessonId": 37,
+      "category": "Nome"
+    },
+    {
+      "id": 1316,
+      "eo": "Viro",
+      "fr": "Uomo (maschio)",
+      "lessonId": 18,
+      "category": "Nome"
+    },
+    {
+      "id": 1317,
+      "eo": "Vitra",
+      "fr": "Di vetro / In vetro",
+      "lessonId": 72,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1318,
+      "eo": "Vitraĵo",
+      "fr": "Oggetto di vetro",
+      "lessonId": 58,
+      "category": "Nome"
+    },
+    {
+      "id": 1319,
+      "eo": "Vitrino",
+      "fr": "Vetrina",
+      "lessonId": 86,
+      "category": "Nome"
+    },
+    {
+      "id": 1320,
+      "eo": "Vitro",
+      "fr": "Vetro",
+      "lessonId": 45,
+      "category": "Nome"
+    },
+    {
+      "id": 1321,
+      "eo": "Vitrofenestro",
+      "fr": "Vetrina / Finestra di vetro",
+      "lessonId": 82,
+      "category": "Nome"
+    },
+    {
+      "id": 1322,
+      "eo": "Vivanta",
+      "fr": "Vivente / Vivo",
+      "lessonId": 45,
+      "category": "Aggettivo (P. Attivo)"
+    },
+    {
+      "id": 1323,
+      "eo": "Vivi",
+      "fr": "Vivere",
+      "lessonId": 26,
+      "category": "Verbo"
+    },
+    {
+      "id": 1324,
+      "eo": "Vizaĝo",
+      "fr": "Viso / Volto",
+      "lessonId": 26,
+      "category": "Nome"
+    },
+    {
+      "id": 1325,
+      "eo": "Vizitado",
+      "fr": "Frequentazione",
+      "lessonId": 53,
+      "category": "Sostantivo (-AD-)"
+    },
+    {
+      "id": 1326,
+      "eo": "Vizitanto",
+      "fr": "Visitatore",
+      "lessonId": 86,
+      "category": "Nome"
+    },
+    {
+      "id": 1327,
+      "eo": "Viziti",
+      "fr": "Visitare",
+      "lessonId": 53,
+      "category": "Verbo"
+    },
+    {
+      "id": 1328,
+      "eo": "Voĉo",
+      "fr": "Voce",
+      "lessonId": 19,
+      "category": "Nome"
+    },
+    {
+      "id": 1329,
+      "eo": "Vojaĝi",
+      "fr": "Viaggiare",
+      "lessonId": 90,
+      "category": "Verbo"
+    },
+    {
+      "id": 1330,
+      "eo": "Vojo",
+      "fr": "Via / Strada / Cammino",
+      "lessonId": 22,
+      "category": "Nome"
+    },
+    {
+      "id": 1331,
+      "eo": "Voko(n)",
+      "fr": "Chiamata",
+      "lessonId": 13,
+      "category": "Nome"
+    },
+    {
+      "id": 1332,
+      "eo": "Volas",
+      "fr": "Volere",
+      "lessonId": 22,
+      "category": "Verbo"
+    },
+    {
+      "id": 1333,
+      "eo": "Voli",
+      "fr": "Volere",
+      "lessonId": 31,
+      "category": "Verbo"
+    },
+    {
+      "id": 1334,
+      "eo": "Volus",
+      "fr": "Vorrei",
+      "lessonId": 38,
+      "category": "Verbo (Cond.)"
+    },
+    {
+      "id": 1335,
+      "eo": "Vortaro",
+      "fr": "Dizionario",
+      "lessonId": 60,
+      "category": "Nome"
+    },
+    {
+      "id": 1336,
+      "eo": "Vortfarado",
+      "fr": "Formazione delle parole",
+      "lessonId": 89,
+      "category": "Nome"
+    },
+    {
+      "id": 1337,
+      "eo": "Vorto(j)(n)",
+      "fr": "Parola",
+      "lessonId": 10,
+      "category": "Nome"
+    },
+    {
+      "id": 1338,
+      "eo": "Vundi",
+      "fr": "Ferire",
+      "lessonId": 32,
+      "category": "Verbo"
+    },
+    {
+      "id": 1339,
+      "eo": "Vundita",
+      "fr": "Ferito/a",
+      "lessonId": 75,
+      "category": "Aggettivo"
+    },
+    {
+      "id": 1340,
+      "eo": "Vundo",
+      "fr": "Ferita",
+      "lessonId": 75,
+      "category": "Nome"
+    },
+    {
+      "id": 1341,
+      "eo": "Zorgema",
+      "fr": "Attento / Premuroso / Previdente",
+      "lessonId": 90,
+      "category": "Aggettivo"
+    }
+  ],
+  "lang": "it"
+}

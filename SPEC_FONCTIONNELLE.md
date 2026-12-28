@@ -5,7 +5,7 @@
 - **Zéro friction** : Ouverture instantanée sur la « Prochaine leçon » ou la « Révision du jour ».
 - **Installation PWA guidée** : Bandeau en haut de page expliquant l'intérêt de l'installation avec le bouton *« Installer l'application »* pleine largeur sur mobile (déclenchant `beforeinstallprompt` ou affichant les instructions navigateur) ; l'ensemble disparaît automatiquement dès que l'application est lancée en mode installé (`standalone`).
 - **Multi-profils (Multi-élèves)** : Aucun profil par défaut au tout premier lancement ; une fenêtre modale demande le nom du premier élève à la première connexion, puis demande à chaque nouvelle connexion quel profil utiliser (ou permet d'en créer un nouveau). Un sélecteur rapide reste accessible en permanence dans l'en-tête (`👤 Nom`), avec gestion complète dans *Révisions*. Chaque profil dispose de sa propre progression, ses réglages (thème, système-x) et ses cartes SRS dans `localStorage`.
-- **Multi-langue (FR / EN / DE / RU)** : Sélecteur de langue `FR / EN / DE / RU` dans l'en-tête (`js/i18n.js`, persisté dans `localStorage`). Les données anglaises (`data/en/`), allemandes (`data/de/`) et russes (`data/ru/`) sont disponibles hors-ligne.
+- **Multi-langue (FR / EN / DE / RU / IT)** : Sélecteur de langue `FR / EN / DE / RU / IT` dans l'en-tête (`js/i18n.js`, persisté dans `localStorage`). Les données anglaises (`data/en/`), allemandes (`data/de/`), russes (`data/ru/`) et italiennes (`data/it/`) sont mises en cache hors-ligne à la demande.
 
 ---
 
