@@ -3,7 +3,7 @@
 ## 1. Expérience Utilisateur (UX) & Identité
 - **Ambiance « Film Noir & Émeraude »** : Fond anthracite profond (`#0B0F14`), cartes gris ardoise (`#141A22`), texte blanc cassé (`#F1F5F9`), accents **Vert Émeraude** (`#10B981`) pour les actions clés et l'Espéranto, ambre/or (`#F59E0B`) pour les indices d'enquête, avec **bascule Mode Sombre / Mode Clair** persistée dans `localStorage`.
 - **Zéro friction** : Ouverture instantanée sur la « Prochaine leçon » ou la « Révision du jour ».
-- **Installation PWA guidée** : Bouton *« Installer l'application »* dans l'en-tête (déclenchant `beforeinstallprompt` ou affichant les instructions navigateur) accompagné d'un bandeau explicatif en haut de page ; les deux disparaissent automatiquement dès que l'application est lancée en mode installé (`standalone`).
+- **Installation PWA guidée** : Bandeau en haut de page expliquant l'intérêt de l'installation avec le bouton *« Installer l'application »* pleine largeur sur mobile (déclenchant `beforeinstallprompt` ou affichant les instructions navigateur) ; l'ensemble disparaît automatiquement dès que l'application est lancée en mode installé (`standalone`).
 - **Multi-profils (Multi-élèves)** : Aucun profil par défaut au tout premier lancement ; une fenêtre modale demande le nom du premier élève à la première connexion, puis demande à chaque nouvelle connexion quel profil utiliser (ou permet d'en créer un nouveau). Un sélecteur rapide reste accessible en permanence dans l'en-tête (`👤 Nom`), avec gestion complète dans *Révisions*. Chaque profil dispose de sa propre progression, ses réglages (thème, système-x) et ses cartes SRS dans `localStorage`.
 
 ---

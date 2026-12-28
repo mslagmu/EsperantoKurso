@@ -26,17 +26,19 @@
       <span>La Verda Smeraldo</span>
     </div>
     <div class="header-actions">
-      <select id="profile-select" class="select-sm" aria-label="Profil élève actif" title="Changer de profil élève"></select>
+      <select id="profile-select" class="select-sm" aria-label="Profil élève actif" title="Changer de profil élève" style="max-width:140px;"></select>
       <button id="toggle-theme-btn" class="btn-icon" type="button" title="Basculer mode sombre / clair" aria-label="Basculer entre le mode sombre et le mode clair">☀️</button>
-      <button id="install-app-btn" class="btn btn-sm btn-primary" type="button" hidden>
-        📲 Installer l'application
-      </button>
       <span id="network-status" class="offline-badge">Hors-ligne prêt</span>
     </div>
   </header>
 
   <div id="install-banner" class="install-banner" hidden>
-    <span>💡 <strong>Installer l'application</strong> vous permet de l'ouvrir directement depuis votre écran d'accueil et d'apprendre <strong>100 % hors-ligne</strong>.</span>
+    <div class="install-banner-content">
+      <span>💡 <strong>Installer l'application</strong> pour l'ouvrir depuis votre écran d'accueil et apprendre <strong>100 % hors-ligne</strong>.</span>
+      <button id="install-app-btn" class="btn btn-primary" type="button">
+        📲 Installer l'application
+      </button>
+    </div>
     <button id="dismiss-install-banner" class="btn-icon" type="button" title="Masquer" aria-label="Masquer le message">✕</button>
   </div>
 
