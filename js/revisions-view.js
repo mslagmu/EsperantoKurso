@@ -383,6 +383,7 @@ export function renderRevisionsView({
         <button class="btn" id="export-progress-btn" type="button">Exporter JSON</button>
         <label class="btn" for="import-progress-input" style="cursor:pointer;">Importer JSON</label>
         <input id="import-progress-input" type="file" accept="application/json" hidden />
+        <button class="btn" id="force-update-btn" type="button">🔄 Mettre à jour l'app (v33)</button>
         <button class="btn" id="reset-progress-btn" type="button" style="color:var(--accent-danger);">Réinitialiser</button>
       </div>
     </section>
@@ -468,6 +469,18 @@ export function renderRevisionsView({
     } catch (err) {
       alert(err.message);
     }
+  });
+
+  document.getElementById('force-update-btn')?.addEventListener('click', async () => {
+    if ('caches' in window) {
+      const keys = await caches.keys();
+      await Promise.all(keys.map((k) => caches.delete(k)));
+    }
+    if ('serviceWorker' in navigator) {
+      const regs = await navigator.serviceWorker.getRegistrations();
+      await Promise.all(regs.map((r) => r.unregister()));
+    }
+    window.location.reload();
   });
 
   document.getElementById('reset-progress-btn').addEventListener('click', () => {
