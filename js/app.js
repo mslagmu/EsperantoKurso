@@ -524,11 +524,11 @@ themeToggleBtn?.addEventListener('click', () => {
 
 function resolveProfileLang(progress) {
   const saved = progress?.settings?.lang;
-  return ['fr', 'en', 'de', 'ru', 'it', 'es'].includes(saved) ? saved : detectBrowserLang();
+  return ['fr', 'en', 'de', 'ru', 'it', 'es', 'pt'].includes(saved) ? saved : detectBrowserLang();
 }
 
 langSelect?.addEventListener('change', (e) => {
-  const nextLang = ['fr', 'en', 'de', 'ru', 'it', 'es'].includes(e.target.value) ? e.target.value : 'en';
+  const nextLang = ['fr', 'en', 'de', 'ru', 'it', 'es', 'pt'].includes(e.target.value) ? e.target.value : 'en';
   setLang(nextLang);
   updateSettings({ lang: nextLang });
   applyStaticTranslations();

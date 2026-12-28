@@ -15,7 +15,8 @@ const LANG_NAMES = {
   de: 'German',
   ru: 'Russian',
   it: 'Italian',
-  es: 'Spanish'
+  es: 'Spanish',
+  pt: 'Portuguese'
 };
 
 function loadEnvKey() {
