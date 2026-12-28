@@ -83,7 +83,8 @@ async function registerServiceWorker() {
     }
   });
   try {
-    await navigator.serviceWorker.register('./sw.js');
+    const reg = await navigator.serviceWorker.register('./sw.js');
+    reg.update().catch(() => {});
   } catch (err) {
     console.warn('Service Worker non enregistré:', err);
   }

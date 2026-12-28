@@ -1,5 +1,7 @@
-const CACHE_NAME = 'esperanto-pwa-v31';
+const CACHE_NAME = 'esperanto-pwa-v32';
 
+// Pré-cache léger (shell uniquement) pour une installation instantanée sur mobile ;
+// les fichiers data/{fr,en,de,ru}/*.json sont mis en cache automatiquement à la demande.
 const PRECACHE_ASSETS = [
   './',
   './index.html',
@@ -14,18 +16,6 @@ const PRECACHE_ASSETS = [
   './js/audio.js',
   './js/lesson-view.js',
   './js/revisions-view.js',
-  './data/fr/lessons.json',
-  './data/fr/vocabulary.json',
-  './data/fr/guide.json',
-  './data/en/lessons.json',
-  './data/en/vocabulary.json',
-  './data/en/guide.json',
-  './data/de/lessons.json',
-  './data/de/vocabulary.json',
-  './data/de/guide.json',
-  './data/ru/lessons.json',
-  './data/ru/vocabulary.json',
-  './data/ru/guide.json',
   './icons/icon-192.png',
   './icons/icon-512.png'
 ];
