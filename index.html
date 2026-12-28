@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#10B981" />
+  <meta name="description" content="La Verda Smeraldo — Application PWA hors-ligne pour apprendre l'Espéranto (méthode Assimil-Noir)." />
+  <title>La Verda Smeraldo — EsperantoPWA</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <link rel="stylesheet" href="./css/tokens.css" />
+  <link rel="stylesheet" href="./css/app.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <button id="toggle-sidebar-btn" class="btn-hamburger" type="button" title="Afficher/Masquer la liste des leçons" aria-label="Afficher ou masquer la liste des leçons">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <span class="brand-gem" aria-hidden="true">◆</span>
+      <span>La Verda Smeraldo</span>
+    </div>
+    <div class="header-actions">
+      <select id="profile-select" class="select-sm" aria-label="Profil élève actif" title="Changer de profil élève"></select>
+      <button id="toggle-theme-btn" class="btn-icon" type="button" title="Basculer mode sombre / clair" aria-label="Basculer entre le mode sombre et le mode clair">☀️</button>
+      <button id="install-app-btn" class="btn btn-sm btn-primary" type="button" hidden>
+        📲 Installer l'application
+      </button>
+      <span id="network-status" class="offline-badge">Hors-ligne prêt</span>
+    </div>
+  </header>
+
+  <div id="install-banner" class="install-banner" hidden>
+    <span>💡 <strong>Installer l'application</strong> vous permet de l'ouvrir directement depuis votre écran d'accueil et d'apprendre <strong>100 % hors-ligne</strong>.</span>
+    <button id="dismiss-install-banner" class="btn-icon" type="button" title="Masquer" aria-label="Masquer le message">✕</button>
+  </div>
+
+  <div id="sidebar-backdrop" class="sidebar-backdrop" hidden></div>
+  <div id="profile-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="profile-modal-title" hidden>
+    <div class="modal-card">
+      <h2 id="profile-modal-title" class="card-title" style="margin-bottom:0.4rem;"></h2>
+      <div id="profile-modal-body"></div>
+    </div>
+  </div>
+
+  <div class="app-shell">
+    <aside id="lesson-sidebar" class="sidebar" aria-label="Liste des leçons"></aside>
+    <main id="app-main" class="app-main" aria-live="polite">
+      <div class="card">
+        <p class="muted">Chargement du cours d'Espéranto...</p>
+      </div>
+    </main>
+  </div>
+
+  <nav class="bottom-nav" aria-label="Navigation principale">
+    <button class="nav-item active" data-tab="lessons" type="button">
+      <span class="nav-icon" aria-hidden="true">📖</span>
+      <span>Leçons</span>
+    </button>
+    <button class="nav-item" data-tab="investigation" type="button">
+      <span class="nav-icon" aria-hidden="true">🕵️</span>
+      <span>Enquête</span>
+    </button>
+    <button class="nav-item" data-tab="lexicon" type="button">
+      <span class="nav-icon" aria-hidden="true">🔎</span>
+      <span>Lexique</span>
+    </button>
+    <button class="nav-item" data-tab="revisions" type="button">
+      <span class="nav-icon" aria-hidden="true">🔁</span>
+      <span>Révisions</span>
+    </button>
+  </nav>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

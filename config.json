@@ -1,0 +1,13 @@
+{
+  "lessonSourceMode": "drafts",
+  "sources": {
+    "drafts": "../Esperanto/01_Lecons_Brouillons",
+    "validated": "../Esperanto/02_Lecons_Validees"
+  },
+  "vocabularyPath": "../Esperanto/03_Lexique_et_Grammaire/Vocabulaire_Introduit.md",
+  "guidePaths": {
+    "pronunciation": "../Esperanto/Introduction_au_cours/Prononciation.md",
+    "usage": "../Esperanto/Introduction_au_cours/Guide_Utilisation.md"
+  },
+  "outputDir": "./data"
+}

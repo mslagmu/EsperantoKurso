@@ -1,0 +1,26 @@
+{
+  "name": "La Verda Smeraldo — EsperantoPWA",
+  "short_name": "Verda Smeraldo",
+  "description": "Apprendre l'Espéranto par la méthode Assimil-Noir : 91 leçons immersives, lexique et révisions hors-ligne.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0B0F14",
+  "theme_color": "#10B981",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

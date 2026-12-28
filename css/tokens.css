@@ -1,0 +1,63 @@
+:root {
+  /* Palette Film Noir & Émeraude (Sombre adouci) */
+  --bg-primary: #161B22;
+  --bg-surface: #1F2630;
+  --bg-surface-hover: #28313E;
+  --bg-header: rgba(22, 27, 34, 0.94);
+  --bg-nav: rgba(31, 38, 48, 0.96);
+  --bg-hero: linear-gradient(145deg, #1F2630 0%, #192824 100%);
+  --bg-input-card: #181F28;
+  --border-subtle: #303946;
+
+  --text-primary: #E6EDF3;
+  --text-secondary: #9FB0C3;
+  --text-muted: #76879A;
+
+  --accent-emerald: #10B981;
+  --accent-emerald-hover: #059669;
+  --accent-emerald-soft: rgba(16, 185, 129, 0.14);
+
+  --accent-amber: #F59E0B;
+  --accent-amber-soft: rgba(245, 158, 11, 0.14);
+
+  --accent-danger: #EF4444;
+  --accent-danger-soft: rgba(239, 68, 68, 0.14);
+
+  /* Typographie */
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, 'Cascadia Code', Consolas, monospace;
+
+  /* Rayons & Espacements */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --nav-height: 64px;
+  --header-height: 60px;
+  --max-width: 900px;
+}
+
+:root[data-theme="light"] {
+  /* Mode Clair adouci (ton papier / ardoise douce) */
+  --bg-primary: #E5E9F0;
+  --bg-surface: #F0F3F7;
+  --bg-surface-hover: #E9EEF4;
+  --bg-header: rgba(229, 233, 240, 0.94);
+  --bg-nav: rgba(240, 243, 247, 0.96);
+  --bg-hero: linear-gradient(145deg, #F0F3F7 0%, #E1EFE9 100%);
+  --bg-input-card: #E8ECF2;
+  --border-subtle: #C2CCD8;
+
+  --text-primary: #1E293B;
+  --text-secondary: #475569;
+  --text-muted: #64748B;
+
+  --accent-emerald: #059669;
+  --accent-emerald-hover: #047857;
+  --accent-emerald-soft: rgba(5, 150, 105, 0.12);
+
+  --accent-amber: #D97706;
+  --accent-amber-soft: rgba(217, 119, 6, 0.12);
+
+  --accent-danger: #DC2626;
+  --accent-danger-soft: rgba(220, 38, 38, 0.12);
+}

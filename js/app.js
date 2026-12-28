@@ -1,0 +1,506 @@
+import { getLessonsData, getVocabularyData, getGuideData } from './data.js';
+import {
+  loadProgress,
+  getNextLessonId,
+  toggleLessonCompleted,
+  updateSettings,
+  listProfiles,
+  switchProfile,
+  createProfile
+} from './store.js';
+import { escapeHtml } from './markdown.js';
+import {
+  createLessonViewState,
+  cleanupLessonAudio,
+  renderLessonView
+} from './lesson-view.js';
+import {
+  createRevisionsViewState,
+  renderRevisionsView
+} from './revisions-view.js';
+
+const mainEl = document.getElementById('app-main');
+const sidebarEl = document.getElementById('lesson-sidebar');
+const sidebarBackdrop = document.getElementById('sidebar-backdrop');
+const toggleSidebarBtn = document.getElementById('toggle-sidebar-btn');
+const networkBadge = document.getElementById('network-status');
+const profileSelect = document.getElementById('profile-select');
+const profileModal = document.getElementById('profile-modal');
+const profileModalTitle = document.getElementById('profile-modal-title');
+const profileModalBody = document.getElementById('profile-modal-body');
+const themeToggleBtn = document.getElementById('toggle-theme-btn');
+const installBtn = document.getElementById('install-app-btn');
+const installBanner = document.getElementById('install-banner');
+const dismissInstallBannerBtn = document.getElementById('dismiss-install-banner');
+const navButtons = document.querySelectorAll('.nav-item');
+
+let deferredInstallPrompt = null;
+
+const uiState = {
+  activeTab: 'lessons',
+  phaseFilter: 'all', // 'all' | '1' | '2' | '3' | 'revisions'
+  selectedLessonId: null,
+  sidebarCollapsed: false,
+  mobileSidebarOpen: false,
+  lessonViewState: createLessonViewState(),
+  revisionsViewState: createRevisionsViewState(),
+  lexiconQuery: ''
+};
+
+function updateNetworkStatus() {
+  if (!networkBadge) return;
+  if (navigator.onLine) {
+    networkBadge.textContent = 'En ligne · Cache prêt';
+    networkBadge.classList.remove('is-offline');
+  } else {
+    networkBadge.textContent = 'Mode Hors-ligne';
+    networkBadge.classList.add('is-offline');
+  }
+}
+
+async function registerServiceWorker() {
+  if (!('serviceWorker' in navigator)) return;
+  try {
+    await navigator.serviceWorker.register('./sw.js');
+  } catch (err) {
+    console.warn('Service Worker non enregistré:', err);
+  }
+}
+
+function renderSidebar(lessonsData, progress) {
+  if (!sidebarEl) return;
+  const lessons = lessonsData.lessons;
+  const completedCount = progress.completedLessons.length;
+  const pct = Math.round((completedCount / lessons.length) * 100);
+
+  sidebarEl.classList.toggle('is-collapsed', uiState.sidebarCollapsed);
+  sidebarEl.classList.toggle('is-open', uiState.mobileSidebarOpen);
+  if (sidebarBackdrop) {
+    sidebarBackdrop.hidden = !uiState.mobileSidebarOpen;
+  }
+
+  const filtered = lessons.filter((l) => {
+    if (uiState.phaseFilter === 'revisions') return l.isRevision;
+    if (uiState.phaseFilter === '1') return l.phase === 1;
+    if (uiState.phaseFilter === '2') return l.phase === 2;
+    if (uiState.phaseFilter === '3') return l.phase === 3;
+    return true;
+  });
+
+  sidebarEl.innerHTML = `
+    <div style="margin-bottom:0.75rem;">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:0.85rem;">
+        <strong>Progression</strong>
+        <span style="color:var(--accent-emerald);font-weight:700;">${completedCount}/${lessons.length} (${pct}%)</span>
+      </div>
+      <div class="progress-track" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100">
+        <div class="progress-fill" style="width:${pct}%"></div>
+      </div>
+    </div>
+
+    <div class="pill-row" style="gap:0.35rem;margin-bottom:0.75rem;" role="tablist" aria-label="Filtrer les leçons">
+      <button class="pill ${uiState.phaseFilter === 'all' ? 'active' : ''}" data-filter="all" type="button" style="min-height:32px;padding:0.2rem 0.55rem;font-size:0.76rem;">Toutes</button>
+      <button class="pill ${uiState.phaseFilter === '1' ? 'active' : ''}" data-filter="1" type="button" style="min-height:32px;padding:0.2rem 0.55rem;font-size:0.76rem;">1–30</button>
+      <button class="pill ${uiState.phaseFilter === '2' ? 'active' : ''}" data-filter="2" type="button" style="min-height:32px;padding:0.2rem 0.55rem;font-size:0.76rem;">31–60</button>
+      <button class="pill ${uiState.phaseFilter === '3' ? 'active' : ''}" data-filter="3" type="button" style="min-height:32px;padding:0.2rem 0.55rem;font-size:0.76rem;">61–91</button>
+      <button class="pill ${uiState.phaseFilter === 'revisions' ? 'active' : ''}" data-filter="revisions" type="button" style="min-height:32px;padding:0.2rem 0.55rem;font-size:0.76rem;">Rév.</button>
+    </div>
+
+    <div class="sidebar-list">
+      ${filtered.map((lesson) => {
+        const isDone = progress.completedLessons.includes(lesson.id);
+        const isActive = uiState.activeTab === 'lessons' && uiState.selectedLessonId === lesson.id;
+        return `
+          <button class="lesson-card ${isDone ? 'is-done' : ''} ${isActive ? 'is-active' : ''}" data-lesson-id="${lesson.id}" type="button" style="min-height:54px;padding:0.55rem 0.7rem;">
+            <span class="lesson-num" data-toggle-done-id="${lesson.id}" role="checkbox" aria-checked="${isDone}" title="${isDone ? 'Cliquer pour décocher' : 'Cliquer pour marquer terminée'}" style="width:32px;height:32px;font-size:0.85rem;">${isDone ? '✓' : String(lesson.id).padStart(2, '0')}</span>
+            <span class="lesson-info">
+              <div class="lesson-title-eo" style="font-size:0.88rem;">${escapeHtml(lesson.titleEo)}</div>
+              <div class="lesson-title-fr" style="font-size:0.76rem;">${escapeHtml(lesson.titleFr || 'Leçon')}</div>
+            </span>
+            ${lesson.isRevision ? '<span class="badge badge-revision">Rév</span>' : ''}
+          </button>
+        `;
+      }).join('')}
+    </div>
+  `;
+
+  sidebarEl.querySelectorAll('[data-filter]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const prevScroll = sidebarEl.scrollTop;
+      uiState.phaseFilter = btn.dataset.filter;
+      renderSidebar(lessonsData, progress);
+      sidebarEl.scrollTop = prevScroll;
+    });
+  });
+
+  sidebarEl.querySelectorAll('[data-toggle-done-id]').forEach((badge) => {
+    badge.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const prevScroll = sidebarEl.scrollTop;
+      const id = Number(badge.dataset.toggleDoneId);
+      toggleLessonCompleted(id);
+      render();
+      sidebarEl.scrollTop = prevScroll;
+    });
+  });
+
+  sidebarEl.querySelectorAll('[data-lesson-id]').forEach((card) => {
+    card.addEventListener('click', () => {
+      uiState.activeTab = 'lessons';
+      uiState.selectedLessonId = Number(card.dataset.lessonId);
+      uiState.lessonViewState = createLessonViewState();
+      uiState.mobileSidebarOpen = false;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      render();
+    });
+  });
+}
+
+function renderLessonsTab(lessonsData, progress) {
+  const lessons = lessonsData.lessons;
+  if (uiState.selectedLessonId === null) {
+    uiState.selectedLessonId = getNextLessonId(progress, lessons.length);
+  }
+  const lesson = lessons.find((l) => l.id === uiState.selectedLessonId) || lessons[0];
+
+  renderLessonView({
+    container: mainEl,
+    lesson,
+    totalLessons: lessons.length,
+    progress,
+    viewState: uiState.lessonViewState,
+    onSelectLesson: (id) => {
+      uiState.selectedLessonId = id;
+      uiState.lessonViewState = createLessonViewState();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      render();
+    },
+    onRerender: () => render()
+  });
+}
+
+function renderInvestigationTab(lessonsData, progress) {
+  const unlocked = lessonsData.lessons.filter(
+    (l) => progress.completedLessons.includes(l.id) && l.investigationNote
+  );
+
+  mainEl.innerHTML = `
+    <section class="card">
+      <h1 class="card-title" style="color:var(--accent-amber);">Carnet d'Enquête de Marko</h1>
+      <p class="muted" style="margin:0;">
+        Les notes de l'enquête se débloquent au fur et à mesure que vous terminez les leçons (anti-spoiler).
+      </p>
+    </section>
+    ${unlocked.length === 0 ? `
+      <div class="card">
+        <p class="muted" style="margin:0;">Aucun indice débloqué pour le moment. Terminez la Leçon 1 pour ouvrir l'enquête !</p>
+      </div>
+    ` : unlocked.map((l) => `
+      <article class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.4rem;">
+          <strong style="color:var(--accent-amber);">Leçon ${l.id} — ${escapeHtml(l.titleEo)}</strong>
+        </div>
+        <p style="margin:0;">${escapeHtml(l.investigationNote)}</p>
+      </article>
+    `).join('')}
+  `;
+}
+
+function renderLexiconTab(vocabData) {
+  const q = uiState.lexiconQuery.trim().toLowerCase();
+  const matches = q
+    ? vocabData.entries.filter(
+        (e) => e.eo.toLowerCase().includes(q) || e.fr.toLowerCase().includes(q)
+      )
+    : vocabData.entries.slice(0, 60);
+
+  mainEl.innerHTML = `
+    <section class="card">
+      <h1 class="card-title">Lexique Hors-Ligne (${vocabData.count} mots)</h1>
+      <input
+        id="lexicon-search"
+        class="input"
+        type="search"
+        placeholder="Rechercher en Espéranto ou en Français..."
+        value="${escapeHtml(uiState.lexiconQuery)}"
+      />
+      <p class="muted" style="margin:0.5rem 0 0;">
+        ${q ? `${matches.length} résultat(s)` : 'Affichage des 60 premières entrées (tapez pour filtrer)'}
+      </p>
+    </section>
+
+    <div style="display:flex;flex-direction:column;gap:0.5rem;">
+      ${matches.slice(0, 100).map((entry) => `
+        <div class="card" style="margin-bottom:0;display:flex;justify-content:space-between;align-items:center;gap:0.75rem;">
+          <div>
+            <strong style="color:var(--accent-emerald);">${escapeHtml(entry.eo)}</strong>
+            <div class="muted">${escapeHtml(entry.fr)}</div>
+          </div>
+          <span class="badge badge-draft">L${entry.lessonId || '?'} · ${escapeHtml(entry.category)}</span>
+        </div>
+      `).join('')}
+    </div>
+  `;
+
+  const searchInput = document.getElementById('lexicon-search');
+  searchInput.addEventListener('input', (e) => {
+    uiState.lexiconQuery = e.target.value;
+    render();
+    const restored = document.getElementById('lexicon-search');
+    if (restored) {
+      restored.focus();
+      restored.setSelectionRange(restored.value.length, restored.value.length);
+    }
+  });
+}
+
+function renderProfileSelect() {
+  if (!profileSelect) return;
+  const profiles = listProfiles();
+  if (profiles.length === 0) {
+    profileSelect.innerHTML = `<option value="__new__">👤 Créer un profil...</option>`;
+    return;
+  }
+  profileSelect.innerHTML = `
+    ${profiles.map((p) => `
+      <option value="${escapeHtml(p.id)}" ${p.isActive ? 'selected' : ''}>
+        👤 ${escapeHtml(p.name)} (${p.completedCount}/91)
+      </option>
+    `).join('')}
+    <option value="__new__">+ Nouveau profil...</option>
+  `;
+}
+
+function showProfileStartupModal() {
+  if (!profileModal || !profileModalTitle || !profileModalBody) return;
+  const profiles = listProfiles();
+
+  if (profiles.length === 0) {
+    profileModalTitle.textContent = 'Bienvenue ! Créez votre profil';
+    profileModalBody.innerHTML = `
+      <p class="muted" style="margin:0 0 0.85rem;">
+        Entrez votre prénom ou pseudo pour enregistrer votre progression sur cet appareil.
+      </p>
+      <form id="modal-create-profile-form" style="display:flex;flex-direction:column;gap:0.75rem;">
+        <input id="modal-profile-input" class="input" type="text" placeholder="Votre nom (ex. Marko)" required autofocus />
+        <button class="btn btn-primary" type="submit">Commencer</button>
+      </form>
+    `;
+  } else {
+    profileModalTitle.textContent = 'Qui étudie aujourd\'hui ?';
+    profileModalBody.innerHTML = `
+      <p class="muted" style="margin:0;">Choisissez votre profil pour reprendre votre progression :</p>
+      <div class="modal-profile-list">
+        ${profiles.map((p) => `
+          <button class="btn ${p.isActive ? 'btn-primary' : ''}" data-modal-pick-profile="${escapeHtml(p.id)}" type="button" style="justify-content:space-between;">
+            <span>👤 ${escapeHtml(p.name)}</span>
+            <span>${p.completedCount}/91</span>
+          </button>
+        `).join('')}
+      </div>
+      <hr class="md-hr" style="margin:0.75rem 0;" />
+      <form id="modal-create-profile-form" style="display:flex;gap:0.5rem;">
+        <input id="modal-profile-input" class="input" type="text" placeholder="Nouveau profil..." style="flex:1;" />
+        <button class="btn" type="submit">Créer</button>
+      </form>
+    `;
+  }
+
+  profileModal.hidden = false;
+
+  profileModalBody.querySelectorAll('[data-modal-pick-profile]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      switchProfile(btn.dataset.modalPickProfile);
+      profileModal.hidden = true;
+      uiState.selectedLessonId = null;
+      uiState.lessonViewState = createLessonViewState();
+      uiState.revisionsViewState = createRevisionsViewState();
+      applyTheme(loadProgress().settings?.theme);
+      render();
+    });
+  });
+
+  document.getElementById('modal-create-profile-form')?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const input = document.getElementById('modal-profile-input');
+    const name = input?.value?.trim();
+    if (!name) return;
+    createProfile(name);
+    profileModal.hidden = true;
+    uiState.selectedLessonId = null;
+    uiState.lessonViewState = createLessonViewState();
+    uiState.revisionsViewState = createRevisionsViewState();
+    applyTheme(loadProgress().settings?.theme);
+    render();
+  });
+}
+
+profileSelect?.addEventListener('change', (e) => {
+  const val = e.target.value;
+  if (val === '__new__') {
+    const name = prompt('Nom du nouvel élève :');
+    if (name && name.trim()) {
+      createProfile(name.trim());
+      uiState.selectedLessonId = null;
+      uiState.lessonViewState = createLessonViewState();
+      uiState.revisionsViewState = createRevisionsViewState();
+      applyTheme(loadProgress().settings?.theme);
+      render();
+    } else {
+      renderProfileSelect();
+    }
+    return;
+  }
+  switchProfile(val);
+  uiState.selectedLessonId = null;
+  uiState.lessonViewState = createLessonViewState();
+  uiState.revisionsViewState = createRevisionsViewState();
+  applyTheme(loadProgress().settings?.theme);
+  render();
+});
+
+async function render() {
+  try {
+    renderProfileSelect();
+    const [lessonsData, vocabData, guideData] = await Promise.all([
+      getLessonsData(),
+      getVocabularyData(),
+      getGuideData()
+    ]);
+    const progress = loadProgress();
+
+    if (uiState.selectedLessonId === null) {
+      uiState.selectedLessonId = getNextLessonId(progress, lessonsData.lessons.length);
+    }
+
+    navButtons.forEach((btn) => {
+      btn.classList.toggle('active', btn.dataset.tab === uiState.activeTab);
+    });
+
+    renderSidebar(lessonsData, progress);
+
+    if (uiState.activeTab === 'lessons') {
+      renderLessonsTab(lessonsData, progress);
+    } else if (uiState.activeTab === 'investigation') {
+      renderInvestigationTab(lessonsData, progress);
+    } else if (uiState.activeTab === 'lexicon') {
+      renderLexiconTab(vocabData);
+    } else if (uiState.activeTab === 'revisions') {
+      renderRevisionsView({
+        container: mainEl,
+        lessonsData,
+        vocabData,
+        guideData,
+        progress,
+        viewState: uiState.revisionsViewState,
+        onRerender: () => render()
+      });
+    }
+  } catch (err) {
+    mainEl.innerHTML = `
+      <div class="card" style="border-color:var(--accent-danger);">
+        <h2 class="card-title" style="color:var(--accent-danger);">Erreur de chargement</h2>
+        <p>${escapeHtml(err.message)}</p>
+      </div>
+    `;
+  }
+}
+
+navButtons.forEach((btn) => {
+  btn.addEventListener('click', () => {
+    cleanupLessonAudio(uiState.lessonViewState);
+    uiState.activeTab = btn.dataset.tab;
+    uiState.mobileSidebarOpen = false;
+    render();
+  });
+});
+
+toggleSidebarBtn?.addEventListener('click', () => {
+  if (window.innerWidth < 768) {
+    uiState.mobileSidebarOpen = !uiState.mobileSidebarOpen;
+  } else {
+    uiState.sidebarCollapsed = !uiState.sidebarCollapsed;
+  }
+  render();
+});
+
+sidebarBackdrop?.addEventListener('click', () => {
+  uiState.mobileSidebarOpen = false;
+  render();
+});
+
+window.addEventListener('online', updateNetworkStatus);
+window.addEventListener('offline', updateNetworkStatus);
+
+window.addEventListener('beforeinstallprompt', (e) => {
+  e.preventDefault();
+  deferredInstallPrompt = e;
+  if (installBtn) {
+    installBtn.hidden = false;
+  }
+});
+
+installBtn?.addEventListener('click', async () => {
+  if (deferredInstallPrompt) {
+    deferredInstallPrompt.prompt();
+    const { outcome } = await deferredInstallPrompt.userChoice;
+    deferredInstallPrompt = null;
+    if (outcome === 'accepted') {
+      if (installBtn) installBtn.hidden = true;
+      if (installBanner) installBanner.hidden = true;
+    }
+    return;
+  }
+
+  alert(
+    "Pour installer l'application :\n\n" +
+    "• Sur Chrome / Edge (PC ou Android) : cliquez sur l'icône d'installation dans la barre d'adresse ou le menu ⋮ → « Installer La Verda Smeraldo ».\n" +
+    "• Sur iPhone / iPad (Safari) : bouton Partager → « Sur l'écran d'accueil ».\n\n" +
+    "(Astuce : sur PC en local, utilisez http://localhost:8080 plutôt que 127.0.0.1 pour le déclenchement automatique.)"
+  );
+});
+
+function updateInstallBannerVisibility() {
+  const isStandalone =
+    window.matchMedia('(display-mode: standalone)').matches ||
+    window.navigator.standalone === true;
+  if (installBanner) installBanner.hidden = isStandalone;
+  if (installBtn) installBtn.hidden = isStandalone;
+}
+
+window.addEventListener('appinstalled', () => {
+  deferredInstallPrompt = null;
+  if (installBtn) {
+    installBtn.hidden = true;
+  }
+  if (installBanner) {
+    installBanner.hidden = true;
+  }
+});
+
+dismissInstallBannerBtn?.addEventListener('click', () => {
+  if (installBanner) installBanner.hidden = true;
+});
+
+function applyTheme(theme) {
+  const mode = theme === 'light' ? 'light' : 'dark';
+  document.documentElement.dataset.theme = mode;
+  if (themeToggleBtn) {
+    themeToggleBtn.textContent = mode === 'light' ? '🌙' : '☀️';
+    themeToggleBtn.title = mode === 'light' ? 'Passer en mode sombre' : 'Passer en mode clair';
+  }
+}
+
+themeToggleBtn?.addEventListener('click', () => {
+  const current = document.documentElement.dataset.theme === 'light' ? 'light' : 'dark';
+  const next = current === 'light' ? 'dark' : 'light';
+  updateSettings({ theme: next });
+  applyTheme(next);
+});
+
+applyTheme(loadProgress().settings?.theme);
+updateInstallBannerVisibility();
+updateNetworkStatus();
+registerServiceWorker();
+showProfileStartupModal();
+render();
