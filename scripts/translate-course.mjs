@@ -10,6 +10,14 @@ const CONFIG_PATH = path.join(ROOT_DIR, 'config.json');
 const MODEL = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
 const BATCH_SIZE = 30;
 
+const LANG_NAMES = {
+  en: 'English',
+  de: 'German',
+  ru: 'Russian',
+  it: 'Italian',
+  es: 'Spanish'
+};
+
 function loadEnvKey() {
   if (process.env.GEMINI_API_KEY) return process.env.GEMINI_API_KEY.trim();
   const envPath = path.join(ROOT_DIR, '.env');
@@ -27,13 +35,13 @@ function sha256(text) {
   return crypto.createHash('sha256').update(String(text)).digest('hex');
 }
 
-async function translateBatchWithGemini(texts, apiKey) {
+async function translateBatchWithGemini(texts, targetLangName, apiKey) {
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent?key=${encodeURIComponent(apiKey)}`;
 
   const prompt = [
-    'You are translating an Esperanto course ("La Verda Smeraldo", Assimil-Noir method) from French into natural English.',
+    `You are translating an Esperanto course ("La Verda Smeraldo", Assimil-Noir method) from French into natural ${targetLangName}.`,
     'STRICT RULES:',
-    '1. Translate ONLY the French explanations, French dialogue translations, French exercise prompts, and Markdown headings/text into English.',
+    `1. Translate ONLY the French explanations, French dialogue translations, French exercise prompts, and Markdown headings/text into ${targetLangName}.`,
     '2. NEVER translate Esperanto words, Esperanto sentences, or Esperanto examples (e.g. "Saluton", "estas", "smeraldo", "*La Verda Smeraldo*"). Keep all Esperanto text and Markdown formatting intact.',
     '3. Keep the exact same array length and order. Return ONLY a JSON array of translated strings.',
     '',
@@ -71,20 +79,21 @@ async function translateBatchWithGemini(texts, apiKey) {
   return parsed;
 }
 
-/**
- * Collecte toutes les chaînes uniques à traduire, traduit celles absentes du cache par lots.
- */
-async function translateStringsIncremental(uniqueStrings, cache, cachePath, apiKey) {
+async function translateStringsIncremental(uniqueStrings, cache, cachePath, targetLangName, apiKey) {
   const missing = uniqueStrings.filter((s) => s && !cache[sha256(s)]);
-  console.log(`🔍 ${uniqueStrings.length} chaînes uniques · ${uniqueStrings.length - missing.length} en cache · ${missing.length} à traduire.`);
+  console.log(`🔍 [${targetLangName}] ${uniqueStrings.length} chaînes · ${uniqueStrings.length - missing.length} en cache · ${missing.length} à traduire.`);
+
+  if (missing.length > 0 && !apiKey) {
+    throw new Error(`GEMINI_API_KEY requise pour traduire ${missing.length} nouvelle(s) chaîne(s) vers ${targetLangName}.`);
+  }
 
   for (let i = 0; i < missing.length; i += BATCH_SIZE) {
     const batch = missing.slice(i, i + BATCH_SIZE);
     const batchNum = Math.floor(i / BATCH_SIZE) + 1;
     const totalBatches = Math.ceil(missing.length / BATCH_SIZE);
-    process.stdout.write(`🌐 Lot ${batchNum}/${totalBatches} (${batch.length} textes)... `);
+    process.stdout.write(`🌐 [${targetLangName}] Lot ${batchNum}/${totalBatches} (${batch.length} textes)... `);
 
-    const translated = await translateBatchWithGemini(batch, apiKey);
+    const translated = await translateBatchWithGemini(batch, targetLangName, apiKey);
     for (let j = 0; j < batch.length; j++) {
       cache[sha256(batch[j])] = translated[j];
     }
@@ -98,33 +107,89 @@ function getTr(text, cache) {
   return cache[sha256(text)] || text;
 }
 
+async function translateForLanguage(langCode, frLessons, frVocab, frGuide, pool, apiKey) {
+  const langName = LANG_NAMES[langCode] || langCode;
+  const outDir = path.resolve(ROOT_DIR, `./data/${langCode}`);
+  fs.mkdirSync(outDir, { recursive: true });
+
+  const cachePath = path.join(outDir, '.translation-cache.json');
+  const cache = fs.existsSync(cachePath) ? JSON.parse(fs.readFileSync(cachePath, 'utf8')) : {};
+
+  await translateStringsIncremental(pool, cache, cachePath, langName, apiKey);
+
+  const outLessons = {
+    ...frLessons,
+    lang: langCode,
+    generatedAt: new Date().toISOString(),
+    lessons: frLessons.lessons.map((l) => ({
+      ...l,
+      titleFr: getTr(l.titleFr, cache),
+      contextFr: getTr(l.contextFr, cache),
+      dialogue: l.dialogue.map((d) => ({ ...d, fr: getTr(d.fr, cache) })),
+      vocabulary: l.vocabulary.map((v) => ({ ...v, fr: getTr(v.fr, cache), note: getTr(v.note, cache) })),
+      summaryMarkdown: getTr(l.summaryMarkdown, cache),
+      vocabNotesMarkdown: getTr(l.vocabNotesMarkdown, cache),
+      grammarMarkdown: getTr(l.grammarMarkdown, cache),
+      expressionsMarkdown: getTr(l.expressionsMarkdown, cache),
+      pronunciationMarkdown: getTr(l.pronunciationMarkdown, cache),
+      exercisesMarkdown: getTr(l.exercisesMarkdown, cache),
+      exerciseItems: (l.exerciseItems || []).map((item) => getTr(item, cache)),
+      solutionsMarkdown: getTr(l.solutionsMarkdown, cache),
+      investigationNote: getTr(l.investigationNote, cache),
+      secondWaveMarkdown: getTr(l.secondWaveMarkdown, cache)
+    }))
+  };
+
+  const outVocab = {
+    ...frVocab,
+    lang: langCode,
+    generatedAt: new Date().toISOString(),
+    entries: frVocab.entries.map((v) => ({
+      ...v,
+      fr: getTr(v.fr, cache),
+      category: getTr(v.category, cache)
+    }))
+  };
+
+  fs.writeFileSync(path.join(outDir, 'lessons.json'), JSON.stringify(outLessons, null, 2), 'utf8');
+  fs.writeFileSync(path.join(outDir, 'vocabulary.json'), JSON.stringify(outVocab, null, 2), 'utf8');
+
+  // Préserver guide.json existant s'il est déjà traduit, sinon traduire via cache/Gemini
+  const guidePath = path.join(outDir, 'guide.json');
+  if (!fs.existsSync(guidePath)) {
+    const guidePool = [frGuide.pronunciationMarkdown, frGuide.usageMarkdown].filter(Boolean);
+    await translateStringsIncremental(guidePool, cache, cachePath, langName, apiKey);
+    const outGuide = {
+      lang: langCode,
+      generatedAt: new Date().toISOString(),
+      pronunciationMarkdown: getTr(frGuide.pronunciationMarkdown, cache),
+      usageMarkdown: getTr(frGuide.usageMarkdown, cache)
+    };
+    fs.writeFileSync(guidePath, JSON.stringify(outGuide, null, 2), 'utf8');
+  }
+
+  console.log(`✅ [${langCode}] Fichiers mis à jour dans ${outDir}`);
+}
+
 async function main() {
   const config = JSON.parse(fs.readFileSync(CONFIG_PATH, 'utf8'));
   const frDir = path.resolve(ROOT_DIR, config.outputDir);
-  const enDir = path.resolve(ROOT_DIR, config.enOutputDir || './data/en');
-  fs.mkdirSync(enDir, { recursive: true });
-
   const apiKey = loadEnvKey();
-  if (!apiKey) {
-    console.error('❌ GEMINI_API_KEY introuvable. Définissez $env:GEMINI_API_KEY ou créez un fichier .env à la racine.');
-    process.exit(1);
-  }
 
-  const cachePath = path.join(enDir, '.translation-cache.json');
-  const cache = fs.existsSync(cachePath) ? JSON.parse(fs.readFileSync(cachePath, 'utf8')) : {};
+  const langArg = process.argv.find((a) => a.startsWith('--lang='));
+  const targets = langArg
+    ? [langArg.split('=')[1]]
+    : (config.targetLanguages || ['en', 'de', 'ru', 'it', 'es']);
 
   const frLessons = JSON.parse(fs.readFileSync(path.join(frDir, 'lessons.json'), 'utf8'));
   const frVocab = JSON.parse(fs.readFileSync(path.join(frDir, 'vocabulary.json'), 'utf8'));
   const frGuide = JSON.parse(fs.readFileSync(path.join(frDir, 'guide.json'), 'utf8'));
 
-  // 1. Collecter toutes les chaînes françaises à traduire
   const pool = new Set();
   for (const l of frLessons.lessons) {
     if (l.titleFr) pool.add(l.titleFr);
     if (l.contextFr) pool.add(l.contextFr);
-    for (const d of l.dialogue) {
-      if (d.fr) pool.add(d.fr);
-    }
+    for (const d of l.dialogue) if (d.fr) pool.add(d.fr);
     for (const v of l.vocabulary) {
       if (v.fr) pool.add(v.fr);
       if (v.note) pool.add(v.note);
@@ -140,71 +205,15 @@ async function main() {
     if (l.investigationNote) pool.add(l.investigationNote);
     if (l.secondWaveMarkdown) pool.add(l.secondWaveMarkdown);
   }
-
   for (const v of frVocab.entries) {
     if (v.fr) pool.add(v.fr);
     if (v.category) pool.add(v.category);
   }
 
-  if (frGuide.pronunciationMarkdown) pool.add(frGuide.pronunciationMarkdown);
-  if (frGuide.usageMarkdown) pool.add(frGuide.usageMarkdown);
-
-  await translateStringsIncremental([...pool], cache, cachePath, apiKey);
-
-  // 2. Reconstruire lessons.json, vocabulary.json et guide.json en anglais
-  const enLessons = {
-    ...frLessons,
-    lang: 'en',
-    generatedAt: new Date().toISOString(),
-    lessons: frLessons.lessons.map((l) => ({
-      ...l,
-      titleFr: getTr(l.titleFr, cache),
-      contextFr: getTr(l.contextFr, cache),
-      dialogue: l.dialogue.map((d) => ({
-        ...d,
-        fr: getTr(d.fr, cache)
-      })),
-      vocabulary: l.vocabulary.map((v) => ({
-        ...v,
-        fr: getTr(v.fr, cache),
-        note: getTr(v.note, cache)
-      })),
-      summaryMarkdown: getTr(l.summaryMarkdown, cache),
-      vocabNotesMarkdown: getTr(l.vocabNotesMarkdown, cache),
-      grammarMarkdown: getTr(l.grammarMarkdown, cache),
-      expressionsMarkdown: getTr(l.expressionsMarkdown, cache),
-      pronunciationMarkdown: getTr(l.pronunciationMarkdown, cache),
-      exercisesMarkdown: getTr(l.exercisesMarkdown, cache),
-      exerciseItems: (l.exerciseItems || []).map((item) => getTr(item, cache)),
-      solutionsMarkdown: getTr(l.solutionsMarkdown, cache),
-      investigationNote: getTr(l.investigationNote, cache),
-      secondWaveMarkdown: getTr(l.secondWaveMarkdown, cache)
-    }))
-  };
-
-  const enVocab = {
-    ...frVocab,
-    lang: 'en',
-    generatedAt: new Date().toISOString(),
-    entries: frVocab.entries.map((v) => ({
-      ...v,
-      fr: getTr(v.fr, cache),
-      category: getTr(v.category, cache)
-    }))
-  };
-
-  const enGuide = {
-    lang: 'en',
-    generatedAt: new Date().toISOString(),
-    pronunciationMarkdown: getTr(frGuide.pronunciationMarkdown, cache),
-    usageMarkdown: getTr(frGuide.usageMarkdown, cache)
-  };
-
-  fs.writeFileSync(path.join(enDir, 'lessons.json'), JSON.stringify(enLessons, null, 2), 'utf8');
-  fs.writeFileSync(path.join(enDir, 'vocabulary.json'), JSON.stringify(enVocab, null, 2), 'utf8');
-  fs.writeFileSync(path.join(enDir, 'guide.json'), JSON.stringify(enGuide, null, 2), 'utf8');
-
-  console.log(`✅ Version anglaise générée dans ${enDir}`);
+  const uniquePool = [...pool];
+  for (const langCode of targets) {
+    await translateForLanguage(langCode, frLessons, frVocab, frGuide, uniquePool, apiKey);
+  }
 }
 
 main().catch((err) => {

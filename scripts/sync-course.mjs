@@ -31,10 +31,11 @@ function main() {
 
   const hasKey = Boolean(process.env.GEMINI_API_KEY) || fs.existsSync(path.join(ROOT_DIR, '.env'));
   if (hasKey) {
-    console.log('\n=== 2/3 Traduction incrémentale Gemini -> data/en/ ===');
+    console.log('\n=== 2/3 Traduction incrémentale Gemini -> data/{en,de,ru,it,es}/ ===');
     runNodeScript('scripts/translate-course.mjs');
   } else {
-    console.log('\n⚠️ 2/3 Traduction anglaise ignorée (GEMINI_API_KEY non définie).');
+    console.log('\n=== 2/3 Reconstruction depuis le cache existant (sans GEMINI_API_KEY) ===');
+    runNodeScript('scripts/translate-course.mjs');
   }
 
   console.log('\n=== 3/3 Mise à jour du Service Worker ===');

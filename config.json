@@ -10,5 +10,5 @@
     "usage": "../Esperanto/Introduction_au_cours/Guide_Utilisation.md"
   },
   "outputDir": "./data/fr",
-  "enOutputDir": "./data/en"
+  "targetLanguages": ["en", "de", "ru", "it", "es"]
 }
