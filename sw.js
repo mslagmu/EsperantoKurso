@@ -1,4 +1,4 @@
-const CACHE_NAME = 'esperanto-pwa-v29';
+const CACHE_NAME = 'esperanto-pwa-v30';
 
 const PRECACHE_ASSETS = [
   './',
