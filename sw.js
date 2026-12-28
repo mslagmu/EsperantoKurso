@@ -1,4 +1,4 @@
-const CACHE_NAME = 'esperanto-pwa-v35';
+const CACHE_NAME = 'esperanto-pwa-v36';
 
 // Pré-cache léger (shell uniquement) pour une installation instantanée sur mobile ;
 // les fichiers data/{fr,en,de,ru}/*.json sont mis en cache automatiquement à la demande.
@@ -55,7 +55,12 @@ self.addEventListener('fetch', (event) => {
           caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
           return response;
         })
-        .catch(() => caches.match('./index.html'));
+        .catch(() => {
+          if (event.request.mode === 'navigate') {
+            return caches.match('./index.html');
+          }
+          return new Response('', { status: 503, statusText: 'Offline' });
+        });
     })
   );
 });
