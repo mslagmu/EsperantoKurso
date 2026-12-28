@@ -9,5 +9,6 @@
     "pronunciation": "../Esperanto/Introduction_au_cours/Prononciation.md",
     "usage": "../Esperanto/Introduction_au_cours/Guide_Utilisation.md"
   },
-  "outputDir": "./data"
+  "outputDir": "./data/fr",
+  "enOutputDir": "./data/en"
 }

@@ -16,7 +16,8 @@ function createDefaultData() {
       showTranslationsByDefault: true,
       speechRate: 0.9,
       xSystemInput: true,
-      theme: 'dark'
+      theme: 'dark',
+      lang: 'fr'
     }
   };
 }

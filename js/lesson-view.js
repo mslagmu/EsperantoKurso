@@ -1,5 +1,6 @@
 import { escapeHtml, renderMarkdown } from './markdown.js';
 import { highlightPenultimateStressHtml } from './audio.js';
+import { t } from './i18n.js';
 import {
   toggleLessonCompleted,
   saveExerciseScore,
@@ -75,13 +76,13 @@ export function renderLessonView({
     dialogueSectionHtml = `
       <section class="card">
         <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.6rem;">
-          <h2 class="card-title" style="margin:0;">1. Dialogue</h2>
+          <h2 class="card-title" style="margin:0;">${t('dialogueTitle')}</h2>
           <div class="toolbar" style="margin-bottom:0;">
             <button class="btn btn-sm" id="toggle-translations-btn" type="button">
-              ${viewState.hideTranslations ? '👁 Afficher traductions' : '🙈 Masquer traductions'}
+              ${viewState.hideTranslations ? t('showTrans') : t('hideTrans')}
             </button>
             <button class="btn btn-sm ${viewState.showStress ? 'btn-primary' : ''}" id="toggle-stress-btn" type="button">
-              Accent tonique
+              ${t('stressBtn')}
             </button>
           </div>
         </div>
@@ -94,8 +95,8 @@ export function renderLessonView({
                 <div class="dialogue-eo">
                   ${line.speaker ? `<span class="speaker-name">${escapeHtml(line.speaker)} :</span> ` : ''}${renderEoText(line.eo)}
                 </div>
-                <div class="dialogue-fr ${isHidden ? 'is-blurred' : ''}" data-reveal-idx="${idx}" title="${isHidden ? 'Cliquer pour révéler' : ''}">
-                  ${isHidden ? 'Cliquer pour révéler la traduction' : escapeHtml(line.fr)}
+                <div class="dialogue-fr ${isHidden ? 'is-blurred' : ''}" data-reveal-idx="${idx}" title="${isHidden ? t('clickToReveal') : ''}">
+                  ${isHidden ? t('clickToReveal') : escapeHtml(line.fr)}
                 </div>
               </div>
             `;
@@ -106,7 +107,7 @@ export function renderLessonView({
   } else if (lesson.summaryMarkdown) {
     dialogueSectionHtml = `
       <section class="card">
-        <h2 class="card-title">1. Synthèse de l'Enquête</h2>
+        <h2 class="card-title">${t('summaryTitle')}</h2>
         <div class="md-content">${renderMarkdown(lesson.summaryMarkdown)}</div>
       </section>
     `;
@@ -118,8 +119,8 @@ export function renderLessonView({
     vocabSectionHtml = `
       <section class="card">
         <button class="collapse-toggle" id="toggle-vocab-btn" type="button" aria-expanded="${viewState.vocabOpen}">
-          <h2 class="card-title" style="margin:0;">2. Vocabulaire (${lesson.vocabulary.length} mots)</h2>
-          <span class="muted">${viewState.vocabOpen ? '▲ Masquer' : '▼ Afficher'}</span>
+          <h2 class="card-title" style="margin:0;">${t('vocabTitle')} (${lesson.vocabulary.length} ${t('wordsUnit')})</h2>
+          <span class="muted">${viewState.vocabOpen ? t('hide') : t('show')}</span>
         </button>
         ${viewState.vocabOpen ? `
           <div class="vocab-list" style="margin-top:0.85rem;">
@@ -140,8 +141,8 @@ export function renderLessonView({
     vocabSectionHtml = `
       <section class="card">
         <button class="collapse-toggle" id="toggle-vocab-btn" type="button" aria-expanded="${viewState.vocabOpen}">
-          <h2 class="card-title" style="margin:0;">2. Point sur le Vocabulaire</h2>
-          <span class="muted">${viewState.vocabOpen ? '▲ Masquer' : '▼ Afficher'}</span>
+          <h2 class="card-title" style="margin:0;">${t('vocabPointsTitle')}</h2>
+          <span class="muted">${viewState.vocabOpen ? t('hide') : t('show')}</span>
         </button>
         ${viewState.vocabOpen ? `
           <div class="md-content" style="margin-top:0.85rem;">${renderMarkdown(lesson.vocabNotesMarkdown)}</div>
@@ -154,19 +155,19 @@ export function renderLessonView({
   const grammarSectionHtml = `
     ${lesson.grammarMarkdown ? `
       <section class="card">
-        <h2 class="card-title">3. Points de Grammaire</h2>
+        <h2 class="card-title">${t('grammarTitle')}</h2>
         <div class="md-content">${renderMarkdown(lesson.grammarMarkdown)}</div>
       </section>
     ` : ''}
     ${lesson.expressionsMarkdown ? `
       <section class="card">
-        <h2 class="card-title">Coin des Expressions</h2>
+        <h2 class="card-title">${t('expressionsTitle')}</h2>
         <div class="md-content">${renderMarkdown(lesson.expressionsMarkdown)}</div>
       </section>
     ` : ''}
     ${lesson.pronunciationMarkdown ? `
       <section class="card">
-        <h2 class="card-title">Focus Prononciation</h2>
+        <h2 class="card-title">${t('pronunciationTitle')}</h2>
         <div class="md-content">${renderMarkdown(lesson.pronunciationMarkdown)}</div>
       </section>
     ` : ''}
@@ -180,18 +181,18 @@ export function renderLessonView({
   const exercisesSectionHtml = `
     <section class="card">
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
-        <h2 class="card-title" style="margin:0;">4. Exercices</h2>
-        ${savedScore !== undefined ? `<span class="badge badge-revision">Dernier score : ${savedScore}%</span>` : ''}
+        <h2 class="card-title" style="margin:0;">${t('exercisesTitle')}</h2>
+        ${savedScore !== undefined ? `<span class="badge badge-revision">${t('lastScore')} : ${savedScore}%</span>` : ''}
       </div>
       <div class="md-content">${renderMarkdown(lesson.exercisesMarkdown)}</div>
 
       <hr class="md-hr" style="margin:1rem 0;" />
 
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.6rem;">
-        <strong>Espace de réponse</strong>
+        <strong>${t('answerSpace')}</strong>
         <label style="display:flex;align-items:center;gap:0.4rem;font-size:0.85rem;color:var(--text-secondary);cursor:pointer;">
           <input type="checkbox" id="toggle-xsystem" ${xSystem ? 'checked' : ''} />
-          Conversion système-x (cx → ĉ)
+          ${t('xSystemLabel')}
         </label>
       </div>
 
@@ -212,16 +213,16 @@ export function renderLessonView({
                     class="input ex-input"
                     data-ex-idx="${idx}"
                     type="text"
-                    placeholder="Votre réponse en Espéranto..."
+                    placeholder="${t('answerPlaceholder')}"
                     value="${escapeHtml(viewState.answers[idx] || '')}"
                   />
                   ${canAutoCheck ? `
-                    <button class="btn btn-sm check-line-btn" data-ex-idx="${idx}" type="button">Vérifier</button>
+                    <button class="btn btn-sm check-line-btn" data-ex-idx="${idx}" type="button">${t('checkBtn')}</button>
                   ` : ''}
                 </div>
                 ${res ? `
                   <div class="exercise-feedback ${res.ok ? 'ok' : 'ko'}">
-                    ${res.ok ? '✓ Correct !' : `✗ Attendu : <strong>${escapeHtml(res.expected)}</strong>`}
+                    ${res.ok ? t('correct') : `${t('expected')} : <strong>${escapeHtml(res.expected)}</strong>`}
                   </div>
                 ` : ''}
               </div>
@@ -233,20 +234,20 @@ export function renderLessonView({
           id="ex-free-input"
           class="input"
           rows="4"
-          placeholder="Rédigez vos réponses ici (système-x actif)..."
+          placeholder="${t('freeAnswerPlaceholder')}"
         >${escapeHtml(viewState.answers.free || '')}</textarea>
       `}
 
       <div style="display:flex;flex-wrap:wrap;gap:0.6rem;margin-top:1rem;">
-        ${canAutoCheck ? `<button class="btn btn-primary" id="check-exercises-btn" type="button">Vérifier tout</button>` : ''}
+        ${canAutoCheck ? `<button class="btn btn-primary" id="check-exercises-btn" type="button">${t('checkAllBtn')}</button>` : ''}
         <button class="btn" id="toggle-solutions-btn" type="button">
-          ${viewState.showSolutions ? 'Masquer les solutions' : 'Voir les solutions officielles'}
+          ${viewState.showSolutions ? t('hideSolutions') : t('showSolutions')}
         </button>
       </div>
 
       ${viewState.showSolutions ? `
         <div style="margin-top:1rem;padding-top:1rem;border-top:1px solid rgba(16,185,129,0.35);">
-          <h3 class="card-title" style="color:var(--accent-emerald);">Solutions Officielles (Korektoj)</h3>
+          <h3 class="card-title" style="color:var(--accent-emerald);">${t('solutionsTitle')}</h3>
           <div class="md-content">${renderMarkdown(lesson.solutionsMarkdown)}</div>
         </div>
       ` : ''}
@@ -257,17 +258,17 @@ export function renderLessonView({
   const investigationSectionHtml = `
     ${lesson.investigationNote ? `
       <section class="card">
-        <h2 class="card-title" style="color:var(--accent-amber);">5. Note de l'Enquête</h2>
+        <h2 class="card-title" style="color:var(--accent-amber);">${t('investigationNoteTitle')}</h2>
         <div class="md-content">${renderMarkdown(lesson.investigationNote)}</div>
       </section>
     ` : ''}
     ${lesson.secondWaveMarkdown ? `
       <section class="card card-hero">
-        <h2 class="card-title" style="color:var(--accent-emerald);">La Dua Ondo (Deuxième Vague)</h2>
+        <h2 class="card-title" style="color:var(--accent-emerald);">${t('secondWaveTitle')}</h2>
         <div class="md-content">${renderMarkdown(lesson.secondWaveMarkdown)}</div>
         ${lesson.secondWaveTarget ? `
           <button class="btn btn-primary" id="jump-second-wave" type="button" style="margin-top:0.75rem;">
-            Réviser la Leçon ${lesson.secondWaveTarget} (Phase Active)
+            ${t('reviewSecondWave', { id: lesson.secondWaveTarget })}
           </button>
         ` : ''}
       </section>
@@ -278,17 +279,17 @@ export function renderLessonView({
     <section class="card card-hero">
       <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;flex-wrap:wrap;">
         <span class="badge ${lesson.isRevision ? 'badge-revision' : 'badge-draft'}">
-          ${lesson.isRevision ? 'Révision' : `Phase ${lesson.phase}`} · ${lesson.source === 'draft' ? 'Brouillon' : 'Validée'}
+          ${lesson.isRevision ? t('revisionBadge') : `Phase ${lesson.phase}`} · ${lesson.source === 'draft' ? t('draftBadge') : t('validatedBadge')}
         </span>
         <div style="display:flex;gap:0.4rem;flex-wrap:wrap;">
-          <button class="btn btn-sm" id="prev-lesson-btn" type="button" ${lesson.id <= 1 ? 'disabled' : ''}>◀ Préc.</button>
-          <button class="btn btn-sm" id="next-lesson-btn" type="button" ${lesson.id >= totalLessons ? 'disabled' : ''}>Suiv. ▶</button>
-          <button class="btn btn-sm ${isDone ? '' : 'btn-primary'}" id="toggle-done-btn" type="button" title="${isDone ? 'Cliquer pour décocher cette leçon' : 'Marquer cette leçon comme terminée'}">
-            ${isDone ? '✓ Terminée (Décocher)' : 'Marquer terminée'}
+          <button class="btn btn-sm" id="prev-lesson-btn" type="button" ${lesson.id <= 1 ? 'disabled' : ''}>${t('prevBtn')}</button>
+          <button class="btn btn-sm" id="next-lesson-btn" type="button" ${lesson.id >= totalLessons ? 'disabled' : ''}>${t('nextBtn')}</button>
+          <button class="btn btn-sm ${isDone ? '' : 'btn-primary'}" id="toggle-done-btn" type="button">
+            ${isDone ? t('markedDone') : t('markDone')}
           </button>
         </div>
       </div>
-      <h1 style="margin:0.65rem 0 0.2rem;font-size:1.3rem;">Leçon ${lesson.id} : ${escapeHtml(lesson.titleEo)}</h1>
+      <h1 style="margin:0.65rem 0 0.2rem;font-size:1.3rem;">${t('lessonLabel')} ${lesson.id} : ${escapeHtml(lesson.titleEo)}</h1>
       ${lesson.titleFr ? `<p class="muted" style="margin:0;">${escapeHtml(lesson.titleFr)}</p>` : ''}
     </section>
 

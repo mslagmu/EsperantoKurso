@@ -60,3 +60,6 @@ Suivi chronologique de la conception et du développement de la PWA.
 - Ajout du système **Multi-Profils** (`esperanto_pwa_profiles_v1` avec migration automatique depuis `esperanto_pwa_progress_v1`) : sélecteur rapide dans l'en-tête et gestion complète dans *Révisions* (`esperanto-pwa-v21`).
 - Popup de bienvenue / sélection de profil au démarrage (0 profil initial au premier lancement, choix du profil à chaque nouvelle connexion tout en gardant le menu du haut) (`esperanto-pwa-v22`).
 - Préparation GitHub : `.gitignore`, `.nojekyll`, `.github/workflows/deploy-pages.yml`, mise à jour de `README.md` et initialisation du dépôt Git local (`main`).
+- Support **Multilingue FR / EN** & automatisation Gemini API : `js/i18n.js`, sélecteur `FR / EN`, données rangées dans `data/fr/`, script incrémental par hash SHA-256 `scripts/translate-course.mjs` et orchestrateur `scripts/sync-course.mjs` (`esperanto-pwa-v25`).
+- Génération complète de la version anglaise (`data/en/lessons.json`, `data/en/vocabulary.json`, `data/en/guide.json` + `.translation-cache.json` de 4 493 chaînes) et ajout au pré-cache hors-ligne (`esperanto-pwa-v26`).
+- Génération complète de la version allemande (`data/de/lessons.json`, `data/de/vocabulary.json`, `data/de/guide.json` + `.translation-cache.json` de 4 493 chaînes) et ajout à `js/i18n.js` + `sw.js` (`esperanto-pwa-v28`).

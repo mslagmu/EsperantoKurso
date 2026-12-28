@@ -1,0 +1,9394 @@
+{
+  "generatedAt": "2026-12-28T18:39:00.314Z",
+  "count": 1341,
+  "entries": [
+    {
+      "id": 1,
+      "eo": "Aĉeti",
+      "fr": "To buy",
+      "lessonId": 29,
+      "category": "Verb"
+    },
+    {
+      "id": 2,
+      "eo": "Adreso",
+      "fr": "Address",
+      "lessonId": 87,
+      "category": "Name"
+    },
+    {
+      "id": 3,
+      "eo": "Advokato",
+      "fr": "Lawyer",
+      "lessonId": 80,
+      "category": "Name"
+    },
+    {
+      "id": 4,
+      "eo": "Aero",
+      "fr": "Air",
+      "lessonId": 12,
+      "category": "Name"
+    },
+    {
+      "id": 5,
+      "eo": "Aerumo",
+      "fr": "Air vent / Ventilation",
+      "lessonId": 69,
+      "category": "Name"
+    },
+    {
+      "id": 6,
+      "eo": "Afabla",
+      "fr": "Kind / Friendly",
+      "lessonId": 29,
+      "category": "Adjective"
+    },
+    {
+      "id": 7,
+      "eo": "Afableco",
+      "fr": "Kindness / Friendliness",
+      "lessonId": 87,
+      "category": "Name"
+    },
+    {
+      "id": 8,
+      "eo": "Afero(j)(n)",
+      "fr": "Thing",
+      "lessonId": 9,
+      "category": "Name"
+    },
+    {
+      "id": 9,
+      "eo": "Agi",
+      "fr": "To act",
+      "lessonId": 26,
+      "category": "Verb"
+    },
+    {
+      "id": 10,
+      "eo": "Ajn",
+      "fr": "Any / Whichever",
+      "lessonId": 25,
+      "category": "Particle"
+    },
+    {
+      "id": 11,
+      "eo": "Aĵo",
+      "fr": "Thing / Object",
+      "lessonId": 58,
+      "category": "Name"
+    },
+    {
+      "id": 12,
+      "eo": "Akcepti",
+      "fr": "To accept",
+      "lessonId": 85,
+      "category": "Verb"
+    },
+    {
+      "id": 13,
+      "eo": "Akuzi",
+      "fr": "To accuse",
+      "lessonId": 76,
+      "category": "Verb"
+    },
+    {
+      "id": 14,
+      "eo": "Akuzito",
+      "fr": "The accused / Defendant",
+      "lessonId": 85,
+      "category": "Name"
+    },
+    {
+      "id": 15,
+      "eo": "Akvo",
+      "fr": "Water",
+      "lessonId": 25,
+      "category": "Name"
+    },
+    {
+      "id": 16,
+      "eo": "Al",
+      "fr": "Toward",
+      "lessonId": 19,
+      "category": "Preposition"
+    },
+    {
+      "id": 17,
+      "eo": "Alarmo",
+      "fr": "Alarm",
+      "lessonId": 66,
+      "category": "Name"
+    },
+    {
+      "id": 18,
+      "eo": "Albumo",
+      "fr": "Album",
+      "lessonId": 44,
+      "category": "Name"
+    },
+    {
+      "id": 19,
+      "eo": "Alia(j)",
+      "fr": "Other",
+      "lessonId": 5,
+      "category": "Adjective"
+    },
+    {
+      "id": 20,
+      "eo": "Alie",
+      "fr": "Otherwise",
+      "lessonId": 61,
+      "category": "Adverb"
+    },
+    {
+      "id": 21,
+      "eo": "Almenaŭ",
+      "fr": "At least",
+      "lessonId": 65,
+      "category": "Adverb"
+    },
+    {
+      "id": 22,
+      "eo": "Alproksimiĝi",
+      "fr": "To settle near",
+      "lessonId": 37,
+      "category": "Verb"
+    },
+    {
+      "id": 23,
+      "eo": "Alta",
+      "fr": "High / Tall",
+      "lessonId": 65,
+      "category": "Adjective"
+    },
+    {
+      "id": 24,
+      "eo": "Altaro",
+      "fr": "Altar",
+      "lessonId": 74,
+      "category": "Name"
+    },
+    {
+      "id": 25,
+      "eo": "Alte",
+      "fr": "High / Up high",
+      "lessonId": 69,
+      "category": "Adverb"
+    },
+    {
+      "id": 26,
+      "eo": "Alteco",
+      "fr": "Height / Altitude",
+      "lessonId": 65,
+      "category": "Name"
+    },
+    {
+      "id": 27,
+      "eo": "Alvenas",
+      "fr": "Arrives",
+      "lessonId": 3,
+      "category": "Verb"
+    },
+    {
+      "id": 28,
+      "eo": "Amiko",
+      "fr": "Friend",
+      "lessonId": 26,
+      "category": "Name"
+    },
+    {
+      "id": 29,
+      "eo": "Analizo",
+      "fr": "Analysis",
+      "lessonId": 79,
+      "category": "Name"
+    },
+    {
+      "id": 30,
+      "eo": "Angulo",
+      "fr": "Angle / Corner",
+      "lessonId": 67,
+      "category": "Name"
+    },
+    {
+      "id": 31,
+      "eo": "Ankoraŭ",
+      "fr": "Yet / Still",
+      "lessonId": 5,
+      "category": "Adverb"
+    },
+    {
+      "id": 32,
+      "eo": "Anstataŭ",
+      "fr": "Instead of",
+      "lessonId": 74,
+      "category": "Preposition"
+    },
+    {
+      "id": 33,
+      "eo": "Antaŭ",
+      "fr": "In front of",
+      "lessonId": 16,
+      "category": "Preposition"
+    },
+    {
+      "id": 34,
+      "eo": "Antaŭen",
+      "fr": "Forward / Ahead",
+      "lessonId": 62,
+      "category": "Adverb"
+    },
+    {
+      "id": 35,
+      "eo": "Antikva",
+      "fr": "Old / Ancient",
+      "lessonId": 3,
+      "category": "Adjective"
+    },
+    {
+      "id": 36,
+      "eo": "Antikvaĵo",
+      "fr": "Antique",
+      "lessonId": 17,
+      "category": "Name"
+    },
+    {
+      "id": 37,
+      "eo": "Antverpeno",
+      "fr": "Antwerp",
+      "lessonId": 90,
+      "category": "Proper noun"
+    },
+    {
+      "id": 38,
+      "eo": "Aparteni (al)",
+      "fr": "To belong (to)",
+      "lessonId": 30,
+      "category": "Verb"
+    },
+    {
+      "id": 39,
+      "eo": "Apenaŭ",
+      "fr": "Barely / Scarcely",
+      "lessonId": 68,
+      "category": "Adverb"
+    },
+    {
+      "id": 40,
+      "eo": "Aplaŭdi",
+      "fr": "To applaud",
+      "lessonId": 86,
+      "category": "Verb"
+    },
+    {
+      "id": 41,
+      "eo": "Apogi",
+      "fr": "To support / To back",
+      "lessonId": 88,
+      "category": "Verb"
+    },
+    {
+      "id": 42,
+      "eo": "Aprilo",
+      "fr": "April",
+      "lessonId": 43,
+      "category": "Name"
+    },
+    {
+      "id": 43,
+      "eo": "Apud",
+      "fr": "Near",
+      "lessonId": 4,
+      "category": "Preposition"
+    },
+    {
+      "id": 44,
+      "eo": "Arar(o)",
+      "fr": "Group / Collection",
+      "lessonId": 17,
+      "category": "Name"
+    },
+    {
+      "id": 45,
+      "eo": "Arbaristo",
+      "fr": "Forester",
+      "lessonId": 26,
+      "category": "Name"
+    },
+    {
+      "id": 46,
+      "eo": "Arbaro",
+      "fr": "Forest",
+      "lessonId": 24,
+      "category": "Name"
+    },
+    {
+      "id": 47,
+      "eo": "Arbo",
+      "fr": "Tree",
+      "lessonId": 24,
+      "category": "Name"
+    },
+    {
+      "id": 48,
+      "eo": "Arbusto",
+      "fr": "Bush",
+      "lessonId": 24,
+      "category": "Name"
+    },
+    {
+      "id": 49,
+      "eo": "Aresti",
+      "fr": "To arrest (police)",
+      "lessonId": 47,
+      "category": "Verb"
+    },
+    {
+      "id": 50,
+      "eo": "Arestito",
+      "fr": "Prisoner",
+      "lessonId": 47,
+      "category": "Noun (Participle)"
+    },
+    {
+      "id": 51,
+      "eo": "Aresto",
+      "fr": "Arrest",
+      "lessonId": 83,
+      "category": "Name"
+    },
+    {
+      "id": 52,
+      "eo": "Arĝenta",
+      "fr": "Silver / Made of silver",
+      "lessonId": 5,
+      "category": "Adjective"
+    },
+    {
+      "id": 53,
+      "eo": "Armilportanto",
+      "fr": "Armed man / Gunman",
+      "lessonId": 82,
+      "category": "Name"
+    },
+    {
+      "id": 54,
+      "eo": "Artaĵo",
+      "fr": "Work of art",
+      "lessonId": 67,
+      "category": "Name"
+    },
+    {
+      "id": 55,
+      "eo": "Arto",
+      "fr": "Art",
+      "lessonId": 67,
+      "category": "Name"
+    },
+    {
+      "id": 56,
+      "eo": "Aspektas",
+      "fr": "To seem",
+      "lessonId": 8,
+      "category": "Verb"
+    },
+    {
+      "id": 57,
+      "eo": "Atakanto",
+      "fr": "Attacker / Assailant",
+      "lessonId": 83,
+      "category": "Name"
+    },
+    {
+      "id": 58,
+      "eo": "Ataki",
+      "fr": "To attack",
+      "lessonId": 83,
+      "category": "Verb"
+    },
+    {
+      "id": 59,
+      "eo": "Atako",
+      "fr": "Attack",
+      "lessonId": 83,
+      "category": "Name"
+    },
+    {
+      "id": 60,
+      "eo": "Atendi",
+      "fr": "Wait",
+      "lessonId": 31,
+      "category": "Verb"
+    },
+    {
+      "id": 61,
+      "eo": "Atente",
+      "fr": "Carefully / Attentively",
+      "lessonId": 10,
+      "category": "Adverb"
+    },
+    {
+      "id": 62,
+      "eo": "Atestanto",
+      "fr": "Witness",
+      "lessonId": 76,
+      "category": "Name"
+    },
+    {
+      "id": 63,
+      "eo": "Atesti",
+      "fr": "To testify / Attest",
+      "lessonId": 76,
+      "category": "Verb"
+    },
+    {
+      "id": 64,
+      "eo": "Atesto",
+      "fr": "Testimony",
+      "lessonId": 85,
+      "category": "Name"
+    },
+    {
+      "id": 65,
+      "eo": "Atingebla",
+      "fr": "Accessible",
+      "lessonId": 57,
+      "category": "Adjective"
+    },
+    {
+      "id": 66,
+      "eo": "Atingi",
+      "fr": "To reach / To attain",
+      "lessonId": 57,
+      "category": "Verb"
+    },
+    {
+      "id": 67,
+      "eo": "Aŭdas",
+      "fr": "To hear",
+      "lessonId": 13,
+      "category": "Verb"
+    },
+    {
+      "id": 68,
+      "eo": "Aŭdata",
+      "fr": "Heard (audible)",
+      "lessonId": 45,
+      "category": "Adjective (Past Part.)"
+    },
+    {
+      "id": 69,
+      "eo": "Aŭdinda",
+      "fr": "Worth hearing",
+      "lessonId": 57,
+      "category": "Adjective"
+    },
+    {
+      "id": 70,
+      "eo": "Aŭgusto",
+      "fr": "August",
+      "lessonId": 43,
+      "category": "Name"
+    },
+    {
+      "id": 71,
+      "eo": "Aŭskultos",
+      "fr": "To listen",
+      "lessonId": 13,
+      "category": "Verb"
+    },
+    {
+      "id": 72,
+      "eo": "Aŭto",
+      "fr": "Car",
+      "lessonId": 18,
+      "category": "Name"
+    },
+    {
+      "id": 73,
+      "eo": "Aŭtuno",
+      "fr": "Autumn",
+      "lessonId": 43,
+      "category": "Name"
+    },
+    {
+      "id": 74,
+      "eo": "Aventuro",
+      "fr": "Adventure",
+      "lessonId": 90,
+      "category": "Name"
+    },
+    {
+      "id": 75,
+      "eo": "Averto",
+      "fr": "Warning",
+      "lessonId": 66,
+      "category": "Name"
+    },
+    {
+      "id": 76,
+      "eo": "Avido",
+      "fr": "Greed / Covetousness",
+      "lessonId": 73,
+      "category": "Name"
+    },
+    {
+      "id": 77,
+      "eo": "Avo",
+      "fr": "Grandfather",
+      "lessonId": 73,
+      "category": "Name"
+    },
+    {
+      "id": 78,
+      "eo": "Bagatelo",
+      "fr": "Trifle / Insignificant matter",
+      "lessonId": 90,
+      "category": "Name"
+    },
+    {
+      "id": 79,
+      "eo": "Baldaŭ",
+      "fr": "Soon",
+      "lessonId": 12,
+      "category": "Adverb"
+    },
+    {
+      "id": 80,
+      "eo": "Balistiko",
+      "fr": "Ballistics",
+      "lessonId": 78,
+      "category": "Name"
+    },
+    {
+      "id": 81,
+      "eo": "Bankkonto",
+      "fr": "Bank account",
+      "lessonId": 80,
+      "category": "Name"
+    },
+    {
+      "id": 82,
+      "eo": "Banko",
+      "fr": "Bank",
+      "lessonId": 68,
+      "category": "Name"
+    },
+    {
+      "id": 83,
+      "eo": "Barbo",
+      "fr": "Beard",
+      "lessonId": 26,
+      "category": "Name"
+    },
+    {
+      "id": 84,
+      "eo": "Bari",
+      "fr": "To bar / block",
+      "lessonId": 45,
+      "category": "Verb"
+    },
+    {
+      "id": 85,
+      "eo": "Barita",
+      "fr": "Barred / Blocked",
+      "lessonId": 45,
+      "category": "Adjective (Past Part.)"
+    },
+    {
+      "id": 86,
+      "eo": "Batado",
+      "fr": "Beating / Thrashing",
+      "lessonId": 53,
+      "category": "Noun (-AD-)"
+    },
+    {
+      "id": 87,
+      "eo": "Batali",
+      "fr": "To fight",
+      "lessonId": 47,
+      "category": "Verb"
+    },
+    {
+      "id": 88,
+      "eo": "Batalo",
+      "fr": "Battle",
+      "lessonId": 47,
+      "category": "Name"
+    },
+    {
+      "id": 89,
+      "eo": "Bati",
+      "fr": "To beat",
+      "lessonId": 53,
+      "category": "Verb"
+    },
+    {
+      "id": 90,
+      "eo": "Bela",
+      "fr": "Beautiful",
+      "lessonId": 2,
+      "category": "Adjective"
+    },
+    {
+      "id": 91,
+      "eo": "Besto",
+      "fr": "Beast / Animal",
+      "lessonId": 33,
+      "category": "Name"
+    },
+    {
+      "id": 92,
+      "eo": "Bezoni",
+      "fr": "To need",
+      "lessonId": 29,
+      "category": "Verb"
+    },
+    {
+      "id": 93,
+      "eo": "Biblioteko",
+      "fr": "Library",
+      "lessonId": 38,
+      "category": "Name"
+    },
+    {
+      "id": 94,
+      "eo": "Bildo",
+      "fr": "Image / Picture",
+      "lessonId": 36,
+      "category": "Name"
+    },
+    {
+      "id": 95,
+      "eo": "Bistroestro",
+      "fr": "Bistro owner",
+      "lessonId": 82,
+      "category": "Name"
+    },
+    {
+      "id": 96,
+      "eo": "Bistroo",
+      "fr": "Bistro / Café-restaurant",
+      "lessonId": 81,
+      "category": "Name"
+    },
+    {
+      "id": 97,
+      "eo": "Blokita",
+      "fr": "Blocked",
+      "lessonId": 48,
+      "category": "Adjective (Past Part.)"
+    },
+    {
+      "id": 98,
+      "eo": "Blonda(j)(n)",
+      "fr": "Blond",
+      "lessonId": 9,
+      "category": "Adjective"
+    },
+    {
+      "id": 99,
+      "eo": "Blovi",
+      "fr": "To blow",
+      "lessonId": 66,
+      "category": "Verb"
+    },
+    {
+      "id": 100,
+      "eo": "Blua",
+      "fr": "Blue",
+      "lessonId": 50,
+      "category": "Adjective"
+    },
+    {
+      "id": 101,
+      "eo": "Bluiĝi",
+      "fr": "To turn blue",
+      "lessonId": 50,
+      "category": "Verb"
+    },
+    {
+      "id": 102,
+      "eo": "Boatejo",
+      "fr": "Boathouse",
+      "lessonId": 62,
+      "category": "Name"
+    },
+    {
+      "id": 103,
+      "eo": "Boato(n)",
+      "fr": "Boat",
+      "lessonId": 12,
+      "category": "Name"
+    },
+    {
+      "id": 104,
+      "eo": "Bofrato",
+      "fr": "Brother-in-law",
+      "lessonId": 55,
+      "category": "Name"
+    },
+    {
+      "id": 105,
+      "eo": "Boligi",
+      "fr": "To boil (sth)",
+      "lessonId": 51,
+      "category": "Verb"
+    },
+    {
+      "id": 106,
+      "eo": "Bona(j)",
+      "fr": "Good",
+      "lessonId": 6,
+      "category": "Adjective"
+    },
+    {
+      "id": 107,
+      "eo": "Bonegan",
+      "fr": "Good (greeting)",
+      "lessonId": 8,
+      "category": "Adjective"
+    },
+    {
+      "id": 108,
+      "eo": "Bonege",
+      "fr": "Excellent",
+      "lessonId": 20,
+      "category": "Adverb"
+    },
+    {
+      "id": 109,
+      "eo": "Bonŝanco",
+      "fr": "Good luck",
+      "lessonId": 31,
+      "category": "Expression"
+    },
+    {
+      "id": 110,
+      "eo": "Bopatrino",
+      "fr": "Mother-in-law",
+      "lessonId": 55,
+      "category": "Name"
+    },
+    {
+      "id": 111,
+      "eo": "Bopatro",
+      "fr": "Father-in-law",
+      "lessonId": 55,
+      "category": "Name"
+    },
+    {
+      "id": 112,
+      "eo": "Bordo",
+      "fr": "Coast / Shore",
+      "lessonId": 65,
+      "category": "Name"
+    },
+    {
+      "id": 113,
+      "eo": "Boto",
+      "fr": "Boot",
+      "lessonId": 68,
+      "category": "Name"
+    },
+    {
+      "id": 114,
+      "eo": "Botono(j)",
+      "fr": "Button",
+      "lessonId": 5,
+      "category": "Name"
+    },
+    {
+      "id": 115,
+      "eo": "Brakhorloĝo",
+      "fr": "Wristwatch",
+      "lessonId": 41,
+      "category": "Name"
+    },
+    {
+      "id": 116,
+      "eo": "Brako",
+      "fr": "Arm",
+      "lessonId": 75,
+      "category": "Name"
+    },
+    {
+      "id": 117,
+      "eo": "Brakumi",
+      "fr": "To hug / embrace",
+      "lessonId": 67,
+      "category": "Verb"
+    },
+    {
+      "id": 118,
+      "eo": "Bretaro",
+      "fr": "Shelf",
+      "lessonId": 39,
+      "category": "Name"
+    },
+    {
+      "id": 119,
+      "eo": "Brilanta",
+      "fr": "Shining / Bright",
+      "lessonId": 72,
+      "category": "Adjective"
+    },
+    {
+      "id": 120,
+      "eo": "Brili",
+      "fr": "To shine",
+      "lessonId": 64,
+      "category": "Verb"
+    },
+    {
+      "id": 121,
+      "eo": "Brueto",
+      "fr": "Small noise",
+      "lessonId": 23,
+      "category": "Name"
+    },
+    {
+      "id": 122,
+      "eo": "Bruli",
+      "fr": "To burn (intr.)",
+      "lessonId": 46,
+      "category": "Verb"
+    },
+    {
+      "id": 123,
+      "eo": "Bruligi",
+      "fr": "To burn (tr.)",
+      "lessonId": 46,
+      "category": "Verb"
+    },
+    {
+      "id": 124,
+      "eo": "Bruo(n)",
+      "fr": "Noise",
+      "lessonId": 13,
+      "category": "Name"
+    },
+    {
+      "id": 125,
+      "eo": "Buŝo",
+      "fr": "Mouth",
+      "lessonId": 44,
+      "category": "Name"
+    },
+    {
+      "id": 126,
+      "eo": "Celi",
+      "fr": "To aim / To have as a goal",
+      "lessonId": 78,
+      "category": "Verb"
+    },
+    {
+      "id": 127,
+      "eo": "Cento",
+      "fr": "Hundred (group of a hundred)",
+      "lessonId": 65,
+      "category": "Name"
+    },
+    {
+      "id": 128,
+      "eo": "Ceremonio",
+      "fr": "Ceremony",
+      "lessonId": 86,
+      "category": "Name"
+    },
+    {
+      "id": 129,
+      "eo": "Certaj",
+      "fr": "Sure / Safe (plural)",
+      "lessonId": 4,
+      "category": "Adjective"
+    },
+    {
+      "id": 130,
+      "eo": "Cifero",
+      "fr": "Digit / Number",
+      "lessonId": 66,
+      "category": "Name"
+    },
+    {
+      "id": 131,
+      "eo": "Ciferplato",
+      "fr": "Dial / Clock face",
+      "lessonId": 41,
+      "category": "Name"
+    },
+    {
+      "id": 132,
+      "eo": "Cirklo",
+      "fr": "Circle",
+      "lessonId": 71,
+      "category": "Name"
+    },
+    {
+      "id": 133,
+      "eo": "Ĉambraro",
+      "fr": "Apartment / Suite",
+      "lessonId": 60,
+      "category": "Name"
+    },
+    {
+      "id": 134,
+      "eo": "Ĉambro",
+      "fr": "Room",
+      "lessonId": 20,
+      "category": "Name"
+    },
+    {
+      "id": 135,
+      "eo": "Ĉapitro",
+      "fr": "Chapter",
+      "lessonId": 90,
+      "category": "Name"
+    },
+    {
+      "id": 136,
+      "eo": "Ĉar",
+      "fr": "Because / For",
+      "lessonId": 27,
+      "category": "Conjunction"
+    },
+    {
+      "id": 137,
+      "eo": "Ĉasado",
+      "fr": "Hunt / Chase",
+      "lessonId": 53,
+      "category": "Noun (-AD-)"
+    },
+    {
+      "id": 138,
+      "eo": "Ĉasi",
+      "fr": "To hunt",
+      "lessonId": 53,
+      "category": "Verb"
+    },
+    {
+      "id": 139,
+      "eo": "Ĉefurbo",
+      "fr": "Capital city / Metropolis",
+      "lessonId": 82,
+      "category": "Name"
+    },
+    {
+      "id": 140,
+      "eo": "Ĉesi (i)",
+      "fr": "To cease / stop",
+      "lessonId": 37,
+      "category": "Verb"
+    },
+    {
+      "id": 141,
+      "eo": "Ĉia",
+      "fr": "All kinds of",
+      "lessonId": 36,
+      "category": "Adjective (Corr.)"
+    },
+    {
+      "id": 142,
+      "eo": "Ĉial",
+      "fr": "For every reason",
+      "lessonId": 27,
+      "category": "Adverb"
+    },
+    {
+      "id": 143,
+      "eo": "Ĉiam",
+      "fr": "Always",
+      "lessonId": 25,
+      "category": "Adverb"
+    },
+    {
+      "id": 144,
+      "eo": "Ĉie",
+      "fr": "Everywhere",
+      "lessonId": 13,
+      "category": "Adverb"
+    },
+    {
+      "id": 145,
+      "eo": "Ĉiel",
+      "fr": "In every way",
+      "lessonId": 26,
+      "category": "Adverb"
+    },
+    {
+      "id": 146,
+      "eo": "Ĉien",
+      "fr": "Everywhere (direction)",
+      "lessonId": 62,
+      "category": "Correlative"
+    },
+    {
+      "id": 147,
+      "eo": "Ĉies",
+      "fr": "To everyone",
+      "lessonId": 30,
+      "category": "Adverb"
+    },
+    {
+      "id": 148,
+      "eo": "Ĉiom",
+      "fr": "All / Everything (quantity)",
+      "lessonId": 29,
+      "category": "Adverb"
+    },
+    {
+      "id": 149,
+      "eo": "Ĉion",
+      "fr": "Everything (object)",
+      "lessonId": 10,
+      "category": "Pronoun"
+    },
+    {
+      "id": 150,
+      "eo": "Ĉirkaŭ",
+      "fr": "Around / Toward",
+      "lessonId": 65,
+      "category": "Preposition"
+    },
+    {
+      "id": 151,
+      "eo": "Ĉirkaŭi",
+      "fr": "To surround / To encircle",
+      "lessonId": 82,
+      "category": "Verb"
+    },
+    {
+      "id": 152,
+      "eo": "Ĉiu",
+      "fr": "Each / Every",
+      "lessonId": 15,
+      "category": "Pronoun/Adj"
+    },
+    {
+      "id": 153,
+      "eo": "Ĉiufoje",
+      "fr": "Every time",
+      "lessonId": 80,
+      "category": "Adverb"
+    },
+    {
+      "id": 154,
+      "eo": "Ĉu",
+      "fr": "Is / Are (yes/no question)",
+      "lessonId": 1,
+      "category": "Interrogative"
+    },
+    {
+      "id": 155,
+      "eo": "Ĉu ne?",
+      "fr": "Isn't it? / Don't you? (tag question)",
+      "lessonId": 81,
+      "category": "Phrase"
+    },
+    {
+      "id": 156,
+      "eo": "Danĝera",
+      "fr": "Dangerous",
+      "lessonId": 19,
+      "category": "Adjective"
+    },
+    {
+      "id": 157,
+      "eo": "Danĝerinda",
+      "fr": "Perilous",
+      "lessonId": 23,
+      "category": "Adjective"
+    },
+    {
+      "id": 158,
+      "eo": "Danĝero",
+      "fr": "Danger",
+      "lessonId": 12,
+      "category": "Name"
+    },
+    {
+      "id": 159,
+      "eo": "Dankema",
+      "fr": "Grateful",
+      "lessonId": 87,
+      "category": "Adjective"
+    },
+    {
+      "id": 160,
+      "eo": "Dato",
+      "fr": "Date",
+      "lessonId": 43,
+      "category": "Name"
+    },
+    {
+      "id": 161,
+      "eo": "Daŭri",
+      "fr": "To last",
+      "lessonId": 65,
+      "category": "Verb"
+    },
+    {
+      "id": 162,
+      "eo": "Daŭrigi",
+      "fr": "To continue",
+      "lessonId": 24,
+      "category": "Verb"
+    },
+    {
+      "id": 163,
+      "eo": "De",
+      "fr": "Of / From",
+      "lessonId": 3,
+      "category": "Preposition"
+    },
+    {
+      "id": 164,
+      "eo": "Decembro",
+      "fr": "December",
+      "lessonId": 43,
+      "category": "Name"
+    },
+    {
+      "id": 165,
+      "eo": "Decidi",
+      "fr": "To decide",
+      "lessonId": 87,
+      "category": "Verb"
+    },
+    {
+      "id": 166,
+      "eo": "Deĉifri",
+      "fr": "To decipher",
+      "lessonId": 88,
+      "category": "Verb"
+    },
+    {
+      "id": 167,
+      "eo": "Defekto",
+      "fr": "Flaw / Defect",
+      "lessonId": 72,
+      "category": "Name"
+    },
+    {
+      "id": 168,
+      "eo": "Defio",
+      "fr": "Challenge",
+      "lessonId": 66,
+      "category": "Name"
+    },
+    {
+      "id": 169,
+      "eo": "Dek",
+      "fr": "Ten",
+      "lessonId": 10,
+      "category": "Number"
+    },
+    {
+      "id": 170,
+      "eo": "Dek du",
+      "fr": "Twelve",
+      "lessonId": 12,
+      "category": "Number"
+    },
+    {
+      "id": 171,
+      "eo": "Dek kvar",
+      "fr": "Fourteen",
+      "lessonId": 14,
+      "category": "Number"
+    },
+    {
+      "id": 172,
+      "eo": "Dek kvin",
+      "fr": "Fifteen",
+      "lessonId": 15,
+      "category": "Number"
+    },
+    {
+      "id": 173,
+      "eo": "Dek naŭ",
+      "fr": "Nineteen",
+      "lessonId": 19,
+      "category": "Number"
+    },
+    {
+      "id": 174,
+      "eo": "Dek ok",
+      "fr": "Eighteen",
+      "lessonId": 18,
+      "category": "Number"
+    },
+    {
+      "id": 175,
+      "eo": "Dek sep",
+      "fr": "Seventeen",
+      "lessonId": 17,
+      "category": "Number"
+    },
+    {
+      "id": 176,
+      "eo": "Dek ses",
+      "fr": "Sixteen",
+      "lessonId": 16,
+      "category": "Number"
+    },
+    {
+      "id": 177,
+      "eo": "Dekstren",
+      "fr": "To the right",
+      "lessonId": 62,
+      "category": "Adverb"
+    },
+    {
+      "id": 178,
+      "eo": "Dek tri",
+      "fr": "Thirteen",
+      "lessonId": 13,
+      "category": "Number"
+    },
+    {
+      "id": 179,
+      "eo": "Dek unu",
+      "fr": "Eleven",
+      "lessonId": 11,
+      "category": "Number"
+    },
+    {
+      "id": 180,
+      "eo": "Demandi",
+      "fr": "To ask",
+      "lessonId": 27,
+      "category": "Verb"
+    },
+    {
+      "id": 181,
+      "eo": "Denove",
+      "fr": "Again",
+      "lessonId": 14,
+      "category": "Adverb"
+    },
+    {
+      "id": 182,
+      "eo": "Densa",
+      "fr": "Dense",
+      "lessonId": 24,
+      "category": "Adjective"
+    },
+    {
+      "id": 183,
+      "eo": "Dentrado",
+      "fr": "Gear",
+      "lessonId": 41,
+      "category": "Name"
+    },
+    {
+      "id": 184,
+      "eo": "Des",
+      "fr": "The ... (correlative in ju... des...)",
+      "lessonId": 69,
+      "category": "Adverb"
+    },
+    {
+      "id": 185,
+      "eo": "Desegni",
+      "fr": "To draw",
+      "lessonId": 88,
+      "category": "Verb"
+    },
+    {
+      "id": 186,
+      "eo": "Detalo",
+      "fr": "Detail",
+      "lessonId": 40,
+      "category": "Name"
+    },
+    {
+      "id": 187,
+      "eo": "Detrui",
+      "fr": "To destroy",
+      "lessonId": 45,
+      "category": "Verb"
+    },
+    {
+      "id": 188,
+      "eo": "Detruita",
+      "fr": "Destroyed",
+      "lessonId": 45,
+      "category": "Adjective (Past Part.)"
+    },
+    {
+      "id": 189,
+      "eo": "Devas",
+      "fr": "Must / To have to",
+      "lessonId": 13,
+      "category": "Verb"
+    },
+    {
+      "id": 190,
+      "eo": "Digno",
+      "fr": "Dignity",
+      "lessonId": 85,
+      "category": "Name"
+    },
+    {
+      "id": 191,
+      "eo": "Dimanĉo",
+      "fr": "Sunday",
+      "lessonId": 43,
+      "category": "Name"
+    },
+    {
+      "id": 192,
+      "eo": "Dio",
+      "fr": "God",
+      "lessonId": 31,
+      "category": "Name"
+    },
+    {
+      "id": 193,
+      "eo": "Direkto",
+      "fr": "Direction",
+      "lessonId": 54,
+      "category": "Name"
+    },
+    {
+      "id": 194,
+      "eo": "Direktoro",
+      "fr": "Director",
+      "lessonId": 67,
+      "category": "Name"
+    },
+    {
+      "id": 195,
+      "eo": "Diri",
+      "fr": "Say / Tell",
+      "lessonId": 31,
+      "category": "Verb"
+    },
+    {
+      "id": 196,
+      "eo": "Disbati",
+      "fr": "To scatter (by force)",
+      "lessonId": 54,
+      "category": "Verb"
+    },
+    {
+      "id": 197,
+      "eo": "Disdoni",
+      "fr": "To distribute",
+      "lessonId": 54,
+      "category": "Verb"
+    },
+    {
+      "id": 198,
+      "eo": "Disiĝi",
+      "fr": "To separate / disperse",
+      "lessonId": 54,
+      "category": "Verb"
+    },
+    {
+      "id": 199,
+      "eo": "Disiri",
+      "fr": "To part ways (walking)",
+      "lessonId": 54,
+      "category": "Verb"
+    },
+    {
+      "id": 200,
+      "eo": "Disĵeti",
+      "fr": "To scatter",
+      "lessonId": 54,
+      "category": "Verb"
+    },
+    {
+      "id": 201,
+      "eo": "Diskonigi",
+      "fr": "To disclose / divulge",
+      "lessonId": 54,
+      "category": "Verb"
+    },
+    {
+      "id": 202,
+      "eo": "Diskreta",
+      "fr": "Discreet",
+      "lessonId": 26,
+      "category": "Adjective"
+    },
+    {
+      "id": 203,
+      "eo": "Disrompi",
+      "fr": "To shatter / smash",
+      "lessonId": 54,
+      "category": "Verb"
+    },
+    {
+      "id": 204,
+      "eo": "Disŝiri",
+      "fr": "To tear to pieces",
+      "lessonId": 54,
+      "category": "Verb"
+    },
+    {
+      "id": 205,
+      "eo": "Distanco",
+      "fr": "Distance",
+      "lessonId": 23,
+      "category": "Name"
+    },
+    {
+      "id": 206,
+      "eo": "Disvastigi",
+      "fr": "To spread / propagate",
+      "lessonId": 54,
+      "category": "Verb"
+    },
+    {
+      "id": 207,
+      "eo": "Do",
+      "fr": "So / Therefore",
+      "lessonId": 18,
+      "category": "Conjunction"
+    },
+    {
+      "id": 208,
+      "eo": "Doktoro",
+      "fr": "Doctor / Physician",
+      "lessonId": 79,
+      "category": "Name"
+    },
+    {
+      "id": 209,
+      "eo": "Dokumentaro",
+      "fr": "Documentation",
+      "lessonId": 17,
+      "category": "Name"
+    },
+    {
+      "id": 210,
+      "eo": "Doloro",
+      "fr": "Pain",
+      "lessonId": 50,
+      "category": "Name"
+    },
+    {
+      "id": 211,
+      "eo": "Domaĉo",
+      "fr": "Hovel / Slum",
+      "lessonId": 67,
+      "category": "Name"
+    },
+    {
+      "id": 212,
+      "eo": "Domaro",
+      "fr": "Estate / Domain",
+      "lessonId": 17,
+      "category": "Name"
+    },
+    {
+      "id": 213,
+      "eo": "Domego",
+      "fr": "Manor",
+      "lessonId": 19,
+      "category": "Name"
+    },
+    {
+      "id": 214,
+      "eo": "Domo",
+      "fr": "House",
+      "lessonId": 16,
+      "category": "Name"
+    },
+    {
+      "id": 215,
+      "eo": "Doni",
+      "fr": "Give",
+      "lessonId": 31,
+      "category": "Verb"
+    },
+    {
+      "id": 216,
+      "eo": "Dormi",
+      "fr": "To sleep",
+      "lessonId": 25,
+      "category": "Verb"
+    },
+    {
+      "id": 217,
+      "eo": "Dormis",
+      "fr": "Slept (past)",
+      "lessonId": 11,
+      "category": "Verb"
+    },
+    {
+      "id": 218,
+      "eo": "Dosiero",
+      "fr": "File / Dossier",
+      "lessonId": 80,
+      "category": "Name"
+    },
+    {
+      "id": 219,
+      "eo": "Dozo",
+      "fr": "Dose",
+      "lessonId": 79,
+      "category": "Name"
+    },
+    {
+      "id": 220,
+      "eo": "Droni",
+      "fr": "To drown",
+      "lessonId": 75,
+      "category": "Verb"
+    },
+    {
+      "id": 221,
+      "eo": "Du",
+      "fr": "Two",
+      "lessonId": 2,
+      "category": "Number"
+    },
+    {
+      "id": 222,
+      "eo": "Dudek",
+      "fr": "Twenty",
+      "lessonId": 20,
+      "category": "Number"
+    },
+    {
+      "id": 223,
+      "eo": "Dudek du",
+      "fr": "Twenty-two",
+      "lessonId": 22,
+      "category": "Number"
+    },
+    {
+      "id": 224,
+      "eo": "Dudek tri",
+      "fr": "Twenty-three",
+      "lessonId": 23,
+      "category": "Number"
+    },
+    {
+      "id": 225,
+      "eo": "Dudek unu",
+      "fr": "Twenty-one",
+      "lessonId": 21,
+      "category": "Number"
+    },
+    {
+      "id": 226,
+      "eo": "Dum",
+      "fr": "During / For",
+      "lessonId": 41,
+      "category": "Preposition"
+    },
+    {
+      "id": 227,
+      "eo": "Dungi",
+      "fr": "To hire / To engage",
+      "lessonId": 80,
+      "category": "Verb"
+    },
+    {
+      "id": 228,
+      "eo": "Duobla",
+      "fr": "Double",
+      "lessonId": 78,
+      "category": "Adjective"
+    },
+    {
+      "id": 229,
+      "eo": "Duono",
+      "fr": "Half",
+      "lessonId": 41,
+      "category": "Name"
+    },
+    {
+      "id": 230,
+      "eo": "Duope",
+      "fr": "In pairs / By twos",
+      "lessonId": 78,
+      "category": "Adverb"
+    },
+    {
+      "id": 231,
+      "eo": "Ebla",
+      "fr": "Possible",
+      "lessonId": 57,
+      "category": "Adjective"
+    },
+    {
+      "id": 232,
+      "eo": "Eble",
+      "fr": "Maybe / Perhaps",
+      "lessonId": 11,
+      "category": "Adverb"
+    },
+    {
+      "id": 233,
+      "eo": "Eĉ",
+      "fr": "Even / Same",
+      "lessonId": 68,
+      "category": "Adverb"
+    },
+    {
+      "id": 234,
+      "eo": "Efektive",
+      "fr": "Indeed / Actually / In reality",
+      "lessonId": 81,
+      "category": "Adverb"
+    },
+    {
+      "id": 235,
+      "eo": "Egoismo",
+      "fr": "Selfishness / Egoism",
+      "lessonId": 85,
+      "category": "Name"
+    },
+    {
+      "id": 236,
+      "eo": "Ekaŭdi",
+      "fr": "To hear (suddenly)",
+      "lessonId": 52,
+      "category": "Verb"
+    },
+    {
+      "id": 237,
+      "eo": "Ekbrili",
+      "fr": "To sparkle / twinkle",
+      "lessonId": 52,
+      "category": "Verb"
+    },
+    {
+      "id": 238,
+      "eo": "Ekde",
+      "fr": "Since / From",
+      "lessonId": 65,
+      "category": "Preposition"
+    },
+    {
+      "id": 239,
+      "eo": "Ekdormi",
+      "fr": "To fall asleep",
+      "lessonId": 52,
+      "category": "Verb"
+    },
+    {
+      "id": 240,
+      "eo": "Eki",
+      "fr": "To begin / start",
+      "lessonId": 52,
+      "category": "Verb"
+    },
+    {
+      "id": 241,
+      "eo": "Ekiri",
+      "fr": "To leave / set off",
+      "lessonId": 52,
+      "category": "Verb"
+    },
+    {
+      "id": 242,
+      "eo": "Ekkrii",
+      "fr": "To exclaim / cry out",
+      "lessonId": 52,
+      "category": "Verb"
+    },
+    {
+      "id": 243,
+      "eo": "Eksamiko",
+      "fr": "Old friend / Ex-friend",
+      "lessonId": 73,
+      "category": "Name"
+    },
+    {
+      "id": 244,
+      "eo": "Ekscito",
+      "fr": "Excitement",
+      "lessonId": 66,
+      "category": "Name"
+    },
+    {
+      "id": 245,
+      "eo": "Eksdirektoro",
+      "fr": "Former director / Ex-director",
+      "lessonId": 73,
+      "category": "Name"
+    },
+    {
+      "id": 246,
+      "eo": "Eksperto",
+      "fr": "Expert",
+      "lessonId": 78,
+      "category": "Name"
+    },
+    {
+      "id": 247,
+      "eo": "Ekspozicio",
+      "fr": "Exhibition",
+      "lessonId": 86,
+      "category": "Name"
+    },
+    {
+      "id": 248,
+      "eo": "Ekstari",
+      "fr": "To stand up (suddenly)",
+      "lessonId": 52,
+      "category": "Verb"
+    },
+    {
+      "id": 249,
+      "eo": "Ekster",
+      "fr": "Outside",
+      "lessonId": 18,
+      "category": "Preposition"
+    },
+    {
+      "id": 250,
+      "eo": "Ekvidi",
+      "fr": "To catch sight of / notice",
+      "lessonId": 52,
+      "category": "Verb"
+    },
+    {
+      "id": 251,
+      "eo": "Ekzamenas",
+      "fr": "To examine",
+      "lessonId": 6,
+      "category": "Verb"
+    },
+    {
+      "id": 252,
+      "eo": "El",
+      "fr": "Out of / From",
+      "lessonId": 18,
+      "category": "Preposition"
+    },
+    {
+      "id": 253,
+      "eo": "Elekti",
+      "fr": "To choose",
+      "lessonId": 47,
+      "category": "Verb"
+    },
+    {
+      "id": 254,
+      "eo": "Elektito",
+      "fr": "Chosen / Elected",
+      "lessonId": 47,
+      "category": "Noun (Participle)"
+    },
+    {
+      "id": 255,
+      "eo": "Elekto",
+      "fr": "Choice",
+      "lessonId": 32,
+      "category": "Name"
+    },
+    {
+      "id": 256,
+      "eo": "Elektronika",
+      "fr": "Electronic",
+      "lessonId": 86,
+      "category": "Adjective"
+    },
+    {
+      "id": 257,
+      "eo": "Eliras",
+      "fr": "To go out / exit",
+      "lessonId": 18,
+      "category": "Verb"
+    },
+    {
+      "id": 258,
+      "eo": "Elirejo",
+      "fr": "Exit / Way out",
+      "lessonId": 69,
+      "category": "Name"
+    },
+    {
+      "id": 259,
+      "eo": "Elkore",
+      "fr": "With all one's heart / Cordially",
+      "lessonId": 87,
+      "category": "Adverb"
+    },
+    {
+      "id": 260,
+      "eo": "Elsendi",
+      "fr": "To broadcast / Transmit",
+      "lessonId": 71,
+      "category": "Verb"
+    },
+    {
+      "id": 261,
+      "eo": "Enhavo",
+      "fr": "Contents",
+      "lessonId": 15,
+      "category": "Name"
+    },
+    {
+      "id": 262,
+      "eo": "Enigmo",
+      "fr": "Riddle",
+      "lessonId": 40,
+      "category": "Name"
+    },
+    {
+      "id": 263,
+      "eo": "Eniri",
+      "fr": "Enter",
+      "lessonId": 34,
+      "category": "Verb"
+    },
+    {
+      "id": 264,
+      "eo": "Eniris",
+      "fr": "Entered (past)",
+      "lessonId": 11,
+      "category": "Verb"
+    },
+    {
+      "id": 265,
+      "eo": "Enmeti",
+      "fr": "To insert",
+      "lessonId": 34,
+      "category": "Verb"
+    },
+    {
+      "id": 266,
+      "eo": "Entute",
+      "fr": "In total / Altogether",
+      "lessonId": 78,
+      "category": "Adverb"
+    },
+    {
+      "id": 267,
+      "eo": "Eraro",
+      "fr": "Mistake / Error",
+      "lessonId": 89,
+      "category": "Name"
+    },
+    {
+      "id": 268,
+      "eo": "Ereto",
+      "fr": "Particle / Atom",
+      "lessonId": 60,
+      "category": "Name"
+    },
+    {
+      "id": 269,
+      "eo": "Ero",
+      "fr": "Element / Fragment",
+      "lessonId": 60,
+      "category": "Name"
+    },
+    {
+      "id": 270,
+      "eo": "Escepto",
+      "fr": "Exception",
+      "lessonId": 85,
+      "category": "Name"
+    },
+    {
+      "id": 271,
+      "eo": "Eskapo",
+      "fr": "Escape",
+      "lessonId": 23,
+      "category": "Name"
+    },
+    {
+      "id": 272,
+      "eo": "Esperantisto",
+      "fr": "Esperantist",
+      "lessonId": 89,
+      "category": "Name"
+    },
+    {
+      "id": 273,
+      "eo": "Esperanto",
+      "fr": "Esperanto",
+      "lessonId": 89,
+      "category": "Proper noun"
+    },
+    {
+      "id": 274,
+      "eo": "Esplori",
+      "fr": "To investigate / Explore / Analyze",
+      "lessonId": 76,
+      "category": "Verb"
+    },
+    {
+      "id": 275,
+      "eo": "Estas",
+      "fr": "To be (present)",
+      "lessonId": 1,
+      "category": "Verb"
+    },
+    {
+      "id": 276,
+      "eo": "Estingi",
+      "fr": "To extinguish / put out",
+      "lessonId": 48,
+      "category": "Verb"
+    },
+    {
+      "id": 277,
+      "eo": "Estonteco",
+      "fr": "Future",
+      "lessonId": 44,
+      "category": "Name"
+    },
+    {
+      "id": 278,
+      "eo": "Estro",
+      "fr": "Chief / Leader",
+      "lessonId": 47,
+      "category": "Name"
+    },
+    {
+      "id": 279,
+      "eo": "Estu",
+      "fr": "Be",
+      "lessonId": 31,
+      "category": "Verb (Imperative)"
+    },
+    {
+      "id": 280,
+      "eo": "Etaĝo",
+      "fr": "Floor / Story",
+      "lessonId": 19,
+      "category": "Name"
+    },
+    {
+      "id": 281,
+      "eo": "Eterna",
+      "fr": "Eternal",
+      "lessonId": 37,
+      "category": "Adjective"
+    },
+    {
+      "id": 282,
+      "eo": "Eŭropo",
+      "fr": "Europe",
+      "lessonId": 22,
+      "category": "Proper noun"
+    },
+    {
+      "id": 283,
+      "eo": "Facile",
+      "fr": "Easily",
+      "lessonId": 26,
+      "category": "Adverb"
+    },
+    {
+      "id": 284,
+      "eo": "Facileco",
+      "fr": "Ease / Facility",
+      "lessonId": 89,
+      "category": "Name"
+    },
+    {
+      "id": 285,
+      "eo": "Fadeno",
+      "fr": "Thread",
+      "lessonId": 40,
+      "category": "Name"
+    },
+    {
+      "id": 286,
+      "eo": "Fajrero",
+      "fr": "Spark",
+      "lessonId": 60,
+      "category": "Name"
+    },
+    {
+      "id": 287,
+      "eo": "Fakte",
+      "fr": "In fact / Actually",
+      "lessonId": 81,
+      "category": "Adverb"
+    },
+    {
+      "id": 288,
+      "eo": "Falado",
+      "fr": "Fall",
+      "lessonId": 53,
+      "category": "Noun (-AD-)"
+    },
+    {
+      "id": 289,
+      "eo": "Fali",
+      "fr": "To fall",
+      "lessonId": 53,
+      "category": "Verb"
+    },
+    {
+      "id": 290,
+      "eo": "Falsa",
+      "fr": "Fake / Counterfeit / Adulterated",
+      "lessonId": 72,
+      "category": "Adjective"
+    },
+    {
+      "id": 291,
+      "eo": "Falsado",
+      "fr": "Falsification / Forgery",
+      "lessonId": 76,
+      "category": "Name"
+    },
+    {
+      "id": 292,
+      "eo": "Familio",
+      "fr": "Family",
+      "lessonId": 17,
+      "category": "Name"
+    },
+    {
+      "id": 293,
+      "eo": "Fantomo",
+      "fr": "Ghost",
+      "lessonId": 46,
+      "category": "Name"
+    },
+    {
+      "id": 294,
+      "eo": "Fari",
+      "fr": "To do / Make",
+      "lessonId": 45,
+      "category": "Verb"
+    },
+    {
+      "id": 295,
+      "eo": "Faris",
+      "fr": "Did / Made (past)",
+      "lessonId": 11,
+      "category": "Verb"
+    },
+    {
+      "id": 296,
+      "eo": "Farita",
+      "fr": "Done / Made",
+      "lessonId": 45,
+      "category": "Adjective (Past Part.)"
+    },
+    {
+      "id": 297,
+      "eo": "Februaro",
+      "fr": "February",
+      "lessonId": 43,
+      "category": "Name"
+    },
+    {
+      "id": 298,
+      "eo": "Feliĉe",
+      "fr": "Fortunately",
+      "lessonId": 75,
+      "category": "Adverb"
+    },
+    {
+      "id": 299,
+      "eo": "Feliĉo",
+      "fr": "Happiness",
+      "lessonId": 86,
+      "category": "Name"
+    },
+    {
+      "id": 300,
+      "eo": "Fenestreto",
+      "fr": "Skylight / Dormer window",
+      "lessonId": 23,
+      "category": "Name"
+    },
+    {
+      "id": 301,
+      "eo": "Fenestro",
+      "fr": "Window",
+      "lessonId": 4,
+      "category": "Name"
+    },
+    {
+      "id": 302,
+      "eo": "Feraĵo",
+      "fr": "Iron object",
+      "lessonId": 58,
+      "category": "Name"
+    },
+    {
+      "id": 303,
+      "eo": "Ferdeko",
+      "fr": "Deck (ship)",
+      "lessonId": 13,
+      "category": "Name"
+    },
+    {
+      "id": 304,
+      "eo": "Feriado",
+      "fr": "Vacation / Holiday",
+      "lessonId": 90,
+      "category": "Name"
+    },
+    {
+      "id": 305,
+      "eo": "Fermado",
+      "fr": "Closing / Closure",
+      "lessonId": 53,
+      "category": "Noun (-AD-)"
+    },
+    {
+      "id": 306,
+      "eo": "Fermi",
+      "fr": "To close",
+      "lessonId": 45,
+      "category": "Verb"
+    },
+    {
+      "id": 307,
+      "eo": "Fermita",
+      "fr": "Closed",
+      "lessonId": 13,
+      "category": "Adjective"
+    },
+    {
+      "id": 308,
+      "eo": "Fero",
+      "fr": "Iron (metal)",
+      "lessonId": 66,
+      "category": "Name"
+    },
+    {
+      "id": 309,
+      "eo": "Festi",
+      "fr": "To celebrate",
+      "lessonId": 81,
+      "category": "Verb"
+    },
+    {
+      "id": 310,
+      "eo": "Fiabo (sinistra)",
+      "fr": "Sinister barking",
+      "lessonId": 59,
+      "category": "Name"
+    },
+    {
+      "id": 311,
+      "eo": "Fiafero",
+      "fr": "Shady business",
+      "lessonId": 59,
+      "category": "Name"
+    },
+    {
+      "id": 312,
+      "eo": "Fiaski",
+      "fr": "To fail / To misfire",
+      "lessonId": 83,
+      "category": "Verb"
+    },
+    {
+      "id": 313,
+      "eo": "Fidi",
+      "fr": "To trust",
+      "lessonId": 26,
+      "category": "Verb"
+    },
+    {
+      "id": 314,
+      "eo": "Fiere",
+      "fr": "Proudly",
+      "lessonId": 18,
+      "category": "Adverb"
+    },
+    {
+      "id": 315,
+      "eo": "Fierulo",
+      "fr": "Proud / Arrogant person",
+      "lessonId": 82,
+      "category": "Name"
+    },
+    {
+      "id": 316,
+      "eo": "Fihomo",
+      "fr": "Villain / Scoundrel",
+      "lessonId": 59,
+      "category": "Name"
+    },
+    {
+      "id": 317,
+      "eo": "Filoko",
+      "fr": "Vile place",
+      "lessonId": 59,
+      "category": "Name"
+    },
+    {
+      "id": 318,
+      "eo": "Financa",
+      "fr": "Financial",
+      "lessonId": 80,
+      "category": "Adjective"
+    },
+    {
+      "id": 319,
+      "eo": "Fine",
+      "fr": "Finally",
+      "lessonId": 16,
+      "category": "Adverb"
+    },
+    {
+      "id": 320,
+      "eo": "Fingringo",
+      "fr": "Thimble",
+      "lessonId": 73,
+      "category": "Name"
+    },
+    {
+      "id": 321,
+      "eo": "Fini",
+      "fr": "To finish",
+      "lessonId": 44,
+      "category": "Verb"
+    },
+    {
+      "id": 322,
+      "eo": "Finigi",
+      "fr": "To finish",
+      "lessonId": 34,
+      "category": "Verb"
+    },
+    {
+      "id": 323,
+      "eo": "Finiĝi",
+      "fr": "To end / To come to an end",
+      "lessonId": 88,
+      "category": "Verb"
+    },
+    {
+      "id": 324,
+      "eo": "Fino",
+      "fr": "End",
+      "lessonId": 75,
+      "category": "Name"
+    },
+    {
+      "id": 325,
+      "eo": "Flakono",
+      "fr": "Vial / Flask",
+      "lessonId": 79,
+      "category": "Name"
+    },
+    {
+      "id": 326,
+      "eo": "Flanka",
+      "fr": "Lateral / Side",
+      "lessonId": 18,
+      "category": "Adjective"
+    },
+    {
+      "id": 327,
+      "eo": "Flanko",
+      "fr": "Side / Flank",
+      "lessonId": 83,
+      "category": "Name"
+    },
+    {
+      "id": 328,
+      "eo": "Flava",
+      "fr": "Yellow",
+      "lessonId": 30,
+      "category": "Adjective"
+    },
+    {
+      "id": 329,
+      "eo": "Floreto",
+      "fr": "Little flower",
+      "lessonId": 23,
+      "category": "Name"
+    },
+    {
+      "id": 330,
+      "eo": "Floro",
+      "fr": "Flower",
+      "lessonId": 23,
+      "category": "Name"
+    },
+    {
+      "id": 331,
+      "eo": "Flugi",
+      "fr": "To fly (like a bird)",
+      "lessonId": 38,
+      "category": "Verb"
+    },
+    {
+      "id": 332,
+      "eo": "Flui",
+      "fr": "To flow",
+      "lessonId": 45,
+      "category": "Verb"
+    },
+    {
+      "id": 333,
+      "eo": "Flustri",
+      "fr": "Whisper",
+      "lessonId": 37,
+      "category": "Verb"
+    },
+    {
+      "id": 334,
+      "eo": "Folioj",
+      "fr": "Leaves",
+      "lessonId": 25,
+      "category": "Name"
+    },
+    {
+      "id": 335,
+      "eo": "Fondi",
+      "fr": "To found / To establish",
+      "lessonId": 87,
+      "category": "Verb"
+    },
+    {
+      "id": 336,
+      "eo": "Fonduso",
+      "fr": "Foundation / Fund (financial)",
+      "lessonId": 87,
+      "category": "Name"
+    },
+    {
+      "id": 337,
+      "eo": "For",
+      "fr": "Far (in the distance)",
+      "lessonId": 64,
+      "category": "Adverb"
+    },
+    {
+      "id": 338,
+      "eo": "Forgesi",
+      "fr": "To forget",
+      "lessonId": 27,
+      "category": "Verb"
+    },
+    {
+      "id": 339,
+      "eo": "Forgesito",
+      "fr": "Forgotten",
+      "lessonId": 47,
+      "category": "Noun (Participle)"
+    },
+    {
+      "id": 340,
+      "eo": "Forigi",
+      "fr": "To eliminate / To remove / To take away",
+      "lessonId": 79,
+      "category": "Verb"
+    },
+    {
+      "id": 341,
+      "eo": "Foriras",
+      "fr": "Goes away",
+      "lessonId": 15,
+      "category": "Verb"
+    },
+    {
+      "id": 342,
+      "eo": "Foriro",
+      "fr": "Departure",
+      "lessonId": 31,
+      "category": "Name"
+    },
+    {
+      "id": 343,
+      "eo": "Forĵeti",
+      "fr": "To throw away",
+      "lessonId": 83,
+      "category": "Verb"
+    },
+    {
+      "id": 344,
+      "eo": "Forkuri",
+      "fr": "To flee (run away)",
+      "lessonId": 38,
+      "category": "Verb"
+    },
+    {
+      "id": 345,
+      "eo": "Forkuris",
+      "fr": "Fled (past)",
+      "lessonId": 11,
+      "category": "Verb"
+    },
+    {
+      "id": 346,
+      "eo": "Forlasita",
+      "fr": "Abandoned",
+      "lessonId": 25,
+      "category": "Adjective"
+    },
+    {
+      "id": 347,
+      "eo": "Formo",
+      "fr": "Shape / Form",
+      "lessonId": 34,
+      "category": "Name"
+    },
+    {
+      "id": 348,
+      "eo": "Forta",
+      "fr": "Strong / Loud",
+      "lessonId": 13,
+      "category": "Adjective"
+    },
+    {
+      "id": 349,
+      "eo": "Foti",
+      "fr": "To photograph",
+      "lessonId": 67,
+      "category": "Verb"
+    },
+    {
+      "id": 350,
+      "eo": "Foto",
+      "fr": "Photo",
+      "lessonId": 44,
+      "category": "Name"
+    },
+    {
+      "id": 351,
+      "eo": "Frapado",
+      "fr": "Knocking / Striking",
+      "lessonId": 53,
+      "category": "Noun (-AD-)"
+    },
+    {
+      "id": 352,
+      "eo": "Frapi",
+      "fr": "To strike / Hit",
+      "lessonId": 45,
+      "category": "Verb"
+    },
+    {
+      "id": 353,
+      "eo": "Fraŭlino",
+      "fr": "Miss / Young lady",
+      "lessonId": 72,
+      "category": "Name"
+    },
+    {
+      "id": 354,
+      "eo": "Fremda",
+      "fr": "Foreign / Strange",
+      "lessonId": 61,
+      "category": "Adjective"
+    },
+    {
+      "id": 355,
+      "eo": "Freneza",
+      "fr": "Crazy / Mad",
+      "lessonId": 26,
+      "category": "Adjective"
+    },
+    {
+      "id": 356,
+      "eo": "Freŝa",
+      "fr": "Fresh / Cool",
+      "lessonId": 25,
+      "category": "Adjective"
+    },
+    {
+      "id": 357,
+      "eo": "Fuĝi",
+      "fr": "To flee",
+      "lessonId": 48,
+      "category": "Verb"
+    },
+    {
+      "id": 358,
+      "eo": "Funkcii",
+      "fr": "To work / To function",
+      "lessonId": 66,
+      "category": "Verb"
+    },
+    {
+      "id": 359,
+      "eo": "Gajni",
+      "fr": "To win",
+      "lessonId": 81,
+      "category": "Verb"
+    },
+    {
+      "id": 360,
+      "eo": "Ganto",
+      "fr": "Glove",
+      "lessonId": 50,
+      "category": "Name"
+    },
+    {
+      "id": 361,
+      "eo": "Garantii",
+      "fr": "To guarantee / Ensure",
+      "lessonId": 72,
+      "category": "Verb"
+    },
+    {
+      "id": 362,
+      "eo": "Gardi",
+      "fr": "To keep / guard",
+      "lessonId": 31,
+      "category": "Verb"
+    },
+    {
+      "id": 363,
+      "eo": "Gardisto",
+      "fr": "Guard",
+      "lessonId": 8,
+      "category": "Name"
+    },
+    {
+      "id": 364,
+      "eo": "Gardoturo",
+      "fr": "Watchtower",
+      "lessonId": 65,
+      "category": "Name"
+    },
+    {
+      "id": 365,
+      "eo": "Gasto",
+      "fr": "Guest",
+      "lessonId": 27,
+      "category": "Name"
+    },
+    {
+      "id": 366,
+      "eo": "Geamikoj",
+      "fr": "Friends (mixed gender)",
+      "lessonId": 55,
+      "category": "Name"
+    },
+    {
+      "id": 367,
+      "eo": "Gefratoj",
+      "fr": "Siblings",
+      "lessonId": 55,
+      "category": "Name"
+    },
+    {
+      "id": 368,
+      "eo": "Geinstruistoj",
+      "fr": "Teachers (mixed gender)",
+      "lessonId": 55,
+      "category": "Name"
+    },
+    {
+      "id": 369,
+      "eo": "Genia",
+      "fr": "Brilliant / Awesome",
+      "lessonId": 15,
+      "category": "Adjective"
+    },
+    {
+      "id": 370,
+      "eo": "Gepatroj",
+      "fr": "Parents",
+      "lessonId": 55,
+      "category": "Name"
+    },
+    {
+      "id": 371,
+      "eo": "Gesinjoroj",
+      "fr": "Ladies and gentlemen",
+      "lessonId": 20,
+      "category": "Pronoun"
+    },
+    {
+      "id": 372,
+      "eo": "Giganta",
+      "fr": "Gigantic",
+      "lessonId": 17,
+      "category": "Adjective"
+    },
+    {
+      "id": 373,
+      "eo": "Glavingo",
+      "fr": "Scabbard / Sheath (for a sword)",
+      "lessonId": 73,
+      "category": "Name"
+    },
+    {
+      "id": 374,
+      "eo": "Glavo",
+      "fr": "Sword",
+      "lessonId": 73,
+      "category": "Name"
+    },
+    {
+      "id": 375,
+      "eo": "Gliti",
+      "fr": "Slip / Slide",
+      "lessonId": 32,
+      "category": "Verb"
+    },
+    {
+      "id": 376,
+      "eo": "Gliti",
+      "fr": "Slip / Slide",
+      "lessonId": 48,
+      "category": "Verb"
+    },
+    {
+      "id": 377,
+      "eo": "Golfeto",
+      "fr": "Cove / Small bay",
+      "lessonId": 65,
+      "category": "Name"
+    },
+    {
+      "id": 378,
+      "eo": "Granda",
+      "fr": "Big / Large",
+      "lessonId": 2,
+      "category": "Adjective"
+    },
+    {
+      "id": 379,
+      "eo": "Gratetoj",
+      "fr": "Scratches (plural)",
+      "lessonId": 83,
+      "category": "Name"
+    },
+    {
+      "id": 380,
+      "eo": "Gratuli",
+      "fr": "To congratulate",
+      "lessonId": 87,
+      "category": "Verb"
+    },
+    {
+      "id": 381,
+      "eo": "Grava(j)",
+      "fr": "Important",
+      "lessonId": 5,
+      "category": "Adjective"
+    },
+    {
+      "id": 382,
+      "eo": "Gravi",
+      "fr": "To be important / matter",
+      "lessonId": 68,
+      "category": "Verb"
+    },
+    {
+      "id": 383,
+      "eo": "Gravinda",
+      "fr": "Notable",
+      "lessonId": 23,
+      "category": "Adjective"
+    },
+    {
+      "id": 384,
+      "eo": "Grimpado",
+      "fr": "Climb / Ascent",
+      "lessonId": 65,
+      "category": "Name"
+    },
+    {
+      "id": 385,
+      "eo": "Grimpi",
+      "fr": "To climb",
+      "lessonId": 69,
+      "category": "Verb"
+    },
+    {
+      "id": 386,
+      "eo": "Griza",
+      "fr": "Gray",
+      "lessonId": 45,
+      "category": "Adjective"
+    },
+    {
+      "id": 387,
+      "eo": "Guto",
+      "fr": "Drop",
+      "lessonId": 79,
+      "category": "Name"
+    },
+    {
+      "id": 388,
+      "eo": "Gvidi",
+      "fr": "To guide",
+      "lessonId": 64,
+      "category": "Verb"
+    },
+    {
+      "id": 389,
+      "eo": "Ĝardeneto",
+      "fr": "Little garden",
+      "lessonId": 23,
+      "category": "Name"
+    },
+    {
+      "id": 390,
+      "eo": "Ĝardeno",
+      "fr": "Garden",
+      "lessonId": 19,
+      "category": "Name"
+    },
+    {
+      "id": 391,
+      "eo": "Ĝeni",
+      "fr": "To disturb / bother",
+      "lessonId": 26,
+      "category": "Verb"
+    },
+    {
+      "id": 392,
+      "eo": "Ĝi",
+      "fr": "Him/Her/It (object)",
+      "lessonId": 2,
+      "category": "Pronoun"
+    },
+    {
+      "id": 393,
+      "eo": "Ĝis",
+      "fr": "Until / Up to",
+      "lessonId": 29,
+      "category": "Preposition"
+    },
+    {
+      "id": 394,
+      "eo": "Ĝis kiam",
+      "fr": "Until / As long as",
+      "lessonId": 80,
+      "category": "Phrase"
+    },
+    {
+      "id": 395,
+      "eo": "Ĝustatempe",
+      "fr": "Just in time / In good time",
+      "lessonId": 75,
+      "category": "Adverb"
+    },
+    {
+      "id": 396,
+      "eo": "Halo",
+      "fr": "Hall",
+      "lessonId": 36,
+      "category": "Name"
+    },
+    {
+      "id": 397,
+      "eo": "Halti",
+      "fr": "To stop (oneself)",
+      "lessonId": 40,
+      "category": "Verb"
+    },
+    {
+      "id": 398,
+      "eo": "Haltigi",
+      "fr": "To stop / arrest (someone/something)",
+      "lessonId": 51,
+      "category": "Verb"
+    },
+    {
+      "id": 399,
+      "eo": "Haltigita",
+      "fr": "Stopped / Arrested (action of)",
+      "lessonId": 45,
+      "category": "Adjective (Past Part.)"
+    },
+    {
+      "id": 400,
+      "eo": "Halto",
+      "fr": "Stop / Halt",
+      "lessonId": 40,
+      "category": "Name"
+    },
+    {
+      "id": 401,
+      "eo": "Hararo",
+      "fr": "Hair (head of hair)",
+      "lessonId": 17,
+      "category": "Name"
+    },
+    {
+      "id": 402,
+      "eo": "Haro(j)(n)",
+      "fr": "Hair",
+      "lessonId": 9,
+      "category": "Name"
+    },
+    {
+      "id": 403,
+      "eo": "Haŭto",
+      "fr": "Skin",
+      "lessonId": 50,
+      "category": "Name"
+    },
+    {
+      "id": 404,
+      "eo": "Havas",
+      "fr": "To have",
+      "lessonId": 6,
+      "category": "Verb"
+    },
+    {
+      "id": 405,
+      "eo": "Haveno",
+      "fr": "Port / Harbor",
+      "lessonId": 12,
+      "category": "Name"
+    },
+    {
+      "id": 406,
+      "eo": "Hela",
+      "fr": "Bright / Luminous",
+      "lessonId": 39,
+      "category": "Adjective"
+    },
+    {
+      "id": 407,
+      "eo": "Helpi",
+      "fr": "To help",
+      "lessonId": 11,
+      "category": "Verb"
+    },
+    {
+      "id": 408,
+      "eo": "Heredaĵo",
+      "fr": "Inheritance",
+      "lessonId": 73,
+      "category": "Name"
+    },
+    {
+      "id": 409,
+      "eo": "Heredi",
+      "fr": "To inherit",
+      "lessonId": 73,
+      "category": "Verb"
+    },
+    {
+      "id": 410,
+      "eo": "Hieraŭ",
+      "fr": "Yesterday",
+      "lessonId": 8,
+      "category": "Adverb"
+    },
+    {
+      "id": 411,
+      "eo": "Hodiaŭ",
+      "fr": "Today",
+      "lessonId": 43,
+      "category": "Adverb"
+    },
+    {
+      "id": 412,
+      "eo": "Homo",
+      "fr": "Human / Person",
+      "lessonId": 18,
+      "category": "Name"
+    },
+    {
+      "id": 413,
+      "eo": "Honoro",
+      "fr": "Honor",
+      "lessonId": 86,
+      "category": "Name"
+    },
+    {
+      "id": 414,
+      "eo": "Hontinda",
+      "fr": "Shameful / Disgraceful",
+      "lessonId": 81,
+      "category": "Adjective"
+    },
+    {
+      "id": 415,
+      "eo": "Horloĝo",
+      "fr": "Clock",
+      "lessonId": 41,
+      "category": "Name"
+    },
+    {
+      "id": 416,
+      "eo": "Horo",
+      "fr": "Hour",
+      "lessonId": 41,
+      "category": "Name"
+    },
+    {
+      "id": 417,
+      "eo": "Humida",
+      "fr": "Damp / Humid",
+      "lessonId": 74,
+      "category": "Adjective"
+    },
+    {
+      "id": 418,
+      "eo": "Hundego",
+      "fr": "Big dog",
+      "lessonId": 19,
+      "category": "Name"
+    },
+    {
+      "id": 419,
+      "eo": "Hundo",
+      "fr": "Dog",
+      "lessonId": 33,
+      "category": "Name"
+    },
+    {
+      "id": 420,
+      "eo": "Ia",
+      "fr": "Some kind of (Someone)",
+      "lessonId": 36,
+      "category": "Adjective (Corr.)"
+    },
+    {
+      "id": 421,
+      "eo": "Ial",
+      "fr": "For some reason",
+      "lessonId": 27,
+      "category": "Adverb"
+    },
+    {
+      "id": 422,
+      "eo": "Iam",
+      "fr": "Sometimes / Formerly",
+      "lessonId": 25,
+      "category": "Adverb"
+    },
+    {
+      "id": 423,
+      "eo": "Idealismo",
+      "fr": "Idealism",
+      "lessonId": 85,
+      "category": "Name"
+    },
+    {
+      "id": 424,
+      "eo": "Ideo(n)",
+      "fr": "Idea",
+      "lessonId": 13,
+      "category": "Name"
+    },
+    {
+      "id": 425,
+      "eo": "Ie",
+      "fr": "Somewhere",
+      "lessonId": 24,
+      "category": "Adverb"
+    },
+    {
+      "id": 426,
+      "eo": "Iel",
+      "fr": "Somehow / In some way",
+      "lessonId": 26,
+      "category": "Adverb"
+    },
+    {
+      "id": 427,
+      "eo": "Ien",
+      "fr": "Somewhere (direction)",
+      "lessonId": 62,
+      "category": "Correlative"
+    },
+    {
+      "id": 428,
+      "eo": "Ies",
+      "fr": "To someone",
+      "lessonId": 30,
+      "category": "Adverb"
+    },
+    {
+      "id": 429,
+      "eo": "Igi",
+      "fr": "To make / render",
+      "lessonId": 51,
+      "category": "Verb"
+    },
+    {
+      "id": 430,
+      "eo": "Ignori",
+      "fr": "To ignore / To disregard",
+      "lessonId": 90,
+      "category": "Verb"
+    },
+    {
+      "id": 431,
+      "eo": "Iĝi",
+      "fr": "To become",
+      "lessonId": 50,
+      "category": "Verb"
+    },
+    {
+      "id": 432,
+      "eo": "Ili",
+      "fr": "They",
+      "lessonId": 4,
+      "category": "Pronoun"
+    },
+    {
+      "id": 433,
+      "eo": "Ilin",
+      "fr": "Them (object)",
+      "lessonId": 9,
+      "category": "Pronoun"
+    },
+    {
+      "id": 434,
+      "eo": "Inda",
+      "fr": "Worthy",
+      "lessonId": 38,
+      "category": "Adjective"
+    },
+    {
+      "id": 435,
+      "eo": "Indi",
+      "fr": "To be worth it",
+      "lessonId": 68,
+      "category": "Verb"
+    },
+    {
+      "id": 436,
+      "eo": "Indico",
+      "fr": "Clue",
+      "lessonId": 4,
+      "category": "Name"
+    },
+    {
+      "id": 437,
+      "eo": "Infaneco",
+      "fr": "Childhood",
+      "lessonId": 44,
+      "category": "Name"
+    },
+    {
+      "id": 438,
+      "eo": "Informi",
+      "fr": "To inform",
+      "lessonId": 86,
+      "category": "Verb"
+    },
+    {
+      "id": 439,
+      "eo": "Informo(j)(n)",
+      "fr": "Information",
+      "lessonId": 12,
+      "category": "Name"
+    },
+    {
+      "id": 440,
+      "eo": "Inko",
+      "fr": "Ink",
+      "lessonId": 46,
+      "category": "Name"
+    },
+    {
+      "id": 441,
+      "eo": "Inkujo",
+      "fr": "Inkwell",
+      "lessonId": 73,
+      "category": "Name"
+    },
+    {
+      "id": 442,
+      "eo": "Insulo",
+      "fr": "Island",
+      "lessonId": 62,
+      "category": "Name"
+    },
+    {
+      "id": 443,
+      "eo": "Inteligenta",
+      "fr": "Intelligent / Smart",
+      "lessonId": 22,
+      "category": "Adjective"
+    },
+    {
+      "id": 444,
+      "eo": "Inter",
+      "fr": "Between",
+      "lessonId": 16,
+      "category": "Preposition"
+    },
+    {
+      "id": 445,
+      "eo": "Interkompreno",
+      "fr": "Mutual understanding",
+      "lessonId": 89,
+      "category": "Name"
+    },
+    {
+      "id": 446,
+      "eo": "Internacia",
+      "fr": "International",
+      "lessonId": 89,
+      "category": "Adjective"
+    },
+    {
+      "id": 447,
+      "eo": "Interogacio",
+      "fr": "Interrogation",
+      "lessonId": 81,
+      "category": "Name"
+    },
+    {
+      "id": 448,
+      "eo": "Interveni",
+      "fr": "To intervene / To step in",
+      "lessonId": 83,
+      "category": "Verb"
+    },
+    {
+      "id": 449,
+      "eo": "Intervjuo",
+      "fr": "Interview",
+      "lessonId": 89,
+      "category": "Name"
+    },
+    {
+      "id": 450,
+      "eo": "Inviti",
+      "fr": "To invite",
+      "lessonId": 27,
+      "category": "Verb"
+    },
+    {
+      "id": 451,
+      "eo": "Io",
+      "fr": "Something",
+      "lessonId": 24,
+      "category": "Pronoun"
+    },
+    {
+      "id": 452,
+      "eo": "Iom",
+      "fr": "A little / Some",
+      "lessonId": 29,
+      "category": "Adverb"
+    },
+    {
+      "id": 453,
+      "eo": "Iros",
+      "fr": "Will go (future)",
+      "lessonId": 12,
+      "category": "Verb"
+    },
+    {
+      "id": 454,
+      "eo": "Iu",
+      "fr": "Someone",
+      "lessonId": 13,
+      "category": "Pronoun"
+    },
+    {
+      "id": 455,
+      "eo": "Izolita",
+      "fr": "Isolated",
+      "lessonId": 62,
+      "category": "Adjective"
+    },
+    {
+      "id": 456,
+      "eo": "Ja",
+      "fr": "Indeed",
+      "lessonId": 68,
+      "category": "Particle"
+    },
+    {
+      "id": 457,
+      "eo": "Januaro",
+      "fr": "January",
+      "lessonId": 43,
+      "category": "Name"
+    },
+    {
+      "id": 458,
+      "eo": "Jarcento",
+      "fr": "Century",
+      "lessonId": 41,
+      "category": "Name"
+    },
+    {
+      "id": 459,
+      "eo": "Jaro",
+      "fr": "Year",
+      "lessonId": 43,
+      "category": "Name"
+    },
+    {
+      "id": 460,
+      "eo": "Je",
+      "fr": "(indefinite prep.)",
+      "lessonId": 32,
+      "category": "Preposition"
+    },
+    {
+      "id": 461,
+      "eo": "Jen",
+      "fr": "Here is / Here are",
+      "lessonId": 2,
+      "category": "Adverb"
+    },
+    {
+      "id": 462,
+      "eo": "Jes",
+      "fr": "Yes",
+      "lessonId": 1,
+      "category": "Affirmation"
+    },
+    {
+      "id": 463,
+      "eo": "Ju",
+      "fr": "More (in ju pli... des pli...)",
+      "lessonId": 69,
+      "category": "Adverb"
+    },
+    {
+      "id": 464,
+      "eo": "Juĝisto",
+      "fr": "Judge",
+      "lessonId": 76,
+      "category": "Name"
+    },
+    {
+      "id": 465,
+      "eo": "Juĝo",
+      "fr": "Judgment / Trial",
+      "lessonId": 85,
+      "category": "Name"
+    },
+    {
+      "id": 466,
+      "eo": "Julio",
+      "fr": "July",
+      "lessonId": 43,
+      "category": "Name"
+    },
+    {
+      "id": 467,
+      "eo": "Juna",
+      "fr": "Young",
+      "lessonId": 44,
+      "category": "Adjective"
+    },
+    {
+      "id": 468,
+      "eo": "Junio",
+      "fr": "June",
+      "lessonId": 43,
+      "category": "Name"
+    },
+    {
+      "id": 469,
+      "eo": "Justeco",
+      "fr": "Justice (virtue/principle)",
+      "lessonId": 85,
+      "category": "Name"
+    },
+    {
+      "id": 470,
+      "eo": "Juvelaĵo",
+      "fr": "Jewel / Piece of jewelry",
+      "lessonId": 58,
+      "category": "Name"
+    },
+    {
+      "id": 471,
+      "eo": "Juvelo",
+      "fr": "Jewel",
+      "lessonId": 34,
+      "category": "Name"
+    },
+    {
+      "id": 472,
+      "eo": "Juvelŝtelisto",
+      "fr": "Jewel thief",
+      "lessonId": 82,
+      "category": "Name"
+    },
+    {
+      "id": 473,
+      "eo": "Ĵaŭdo",
+      "fr": "Thursday",
+      "lessonId": 43,
+      "category": "Name"
+    },
+    {
+      "id": 474,
+      "eo": "Ĵeti",
+      "fr": "To throw",
+      "lessonId": 54,
+      "category": "Verb"
+    },
+    {
+      "id": 475,
+      "eo": "Ĵuri",
+      "fr": "To swear / To take an oath",
+      "lessonId": 85,
+      "category": "Verb"
+    },
+    {
+      "id": 476,
+      "eo": "Ĵurnalisto",
+      "fr": "Journalist",
+      "lessonId": 86,
+      "category": "Name"
+    },
+    {
+      "id": 477,
+      "eo": "Ĵus",
+      "fr": "Just (temporal)",
+      "lessonId": 48,
+      "category": "Adverb"
+    },
+    {
+      "id": 478,
+      "eo": "Kabano",
+      "fr": "Cabin",
+      "lessonId": 25,
+      "category": "Name"
+    },
+    {
+      "id": 479,
+      "eo": "Kabineto",
+      "fr": "Study / Office",
+      "lessonId": 46,
+      "category": "Name"
+    },
+    {
+      "id": 480,
+      "eo": "Kabino",
+      "fr": "Cabin",
+      "lessonId": 13,
+      "category": "Name"
+    },
+    {
+      "id": 481,
+      "eo": "Kafejo",
+      "fr": "Café (place)",
+      "lessonId": 11,
+      "category": "Name"
+    },
+    {
+      "id": 482,
+      "eo": "Kafo",
+      "fr": "Coffee (drink)",
+      "lessonId": 81,
+      "category": "Name"
+    },
+    {
+      "id": 483,
+      "eo": "Kaj",
+      "fr": "And",
+      "lessonId": 2,
+      "category": "Conjunction"
+    },
+    {
+      "id": 484,
+      "eo": "Kajero",
+      "fr": "Notebook / Exercise book",
+      "lessonId": 88,
+      "category": "Name"
+    },
+    {
+      "id": 485,
+      "eo": "Kajo",
+      "fr": "Dock / Pier / Quay",
+      "lessonId": 61,
+      "category": "Name"
+    },
+    {
+      "id": 486,
+      "eo": "Kalendaro",
+      "fr": "Calendar",
+      "lessonId": 43,
+      "category": "Name"
+    },
+    {
+      "id": 487,
+      "eo": "Kalibro",
+      "fr": "Caliber",
+      "lessonId": 78,
+      "category": "Name"
+    },
+    {
+      "id": 488,
+      "eo": "Kameno",
+      "fr": "Fireplace",
+      "lessonId": 27,
+      "category": "Name"
+    },
+    {
+      "id": 489,
+      "eo": "Kanalo",
+      "fr": "Canal",
+      "lessonId": 19,
+      "category": "Name"
+    },
+    {
+      "id": 490,
+      "eo": "Kandelabro",
+      "fr": "Candelabrum",
+      "lessonId": 74,
+      "category": "Name"
+    },
+    {
+      "id": 491,
+      "eo": "Kandelingo",
+      "fr": "Candlestick",
+      "lessonId": 73,
+      "category": "Name"
+    },
+    {
+      "id": 492,
+      "eo": "Kandelo",
+      "fr": "Candle",
+      "lessonId": 46,
+      "category": "Name"
+    },
+    {
+      "id": 493,
+      "eo": "Kapabli",
+      "fr": "To be able to / Capable of",
+      "lessonId": 75,
+      "category": "Verb"
+    },
+    {
+      "id": 494,
+      "eo": "Kapelo",
+      "fr": "Chapel",
+      "lessonId": 72,
+      "category": "Name"
+    },
+    {
+      "id": 495,
+      "eo": "Kapitano",
+      "fr": "Captain",
+      "lessonId": 12,
+      "category": "Name"
+    },
+    {
+      "id": 496,
+      "eo": "Kapitulaci",
+      "fr": "To surrender / To capitulate",
+      "lessonId": 83,
+      "category": "Verb"
+    },
+    {
+      "id": 497,
+      "eo": "Kapo",
+      "fr": "Head",
+      "lessonId": 16,
+      "category": "Name"
+    },
+    {
+      "id": 498,
+      "eo": "Kapti",
+      "fr": "To catch / Capture",
+      "lessonId": 68,
+      "category": "Verb"
+    },
+    {
+      "id": 499,
+      "eo": "Kaptilo",
+      "fr": "Trap",
+      "lessonId": 68,
+      "category": "Name"
+    },
+    {
+      "id": 500,
+      "eo": "Kaptita",
+      "fr": "Captured",
+      "lessonId": 45,
+      "category": "Adjective (Past Part.)"
+    },
+    {
+      "id": 501,
+      "eo": "Kaptito",
+      "fr": "Captive",
+      "lessonId": 47,
+      "category": "Noun (Participle)"
+    },
+    {
+      "id": 502,
+      "eo": "Kara",
+      "fr": "Dear",
+      "lessonId": 87,
+      "category": "Adjective"
+    },
+    {
+      "id": 503,
+      "eo": "Kaŝas",
+      "fr": "To hide",
+      "lessonId": 9,
+      "category": "Verb"
+    },
+    {
+      "id": 504,
+      "eo": "Kaŝejo",
+      "fr": "Hideout",
+      "lessonId": 12,
+      "category": "Name"
+    },
+    {
+      "id": 505,
+      "eo": "Kaŝiĝi",
+      "fr": "To hide (oneself)",
+      "lessonId": 62,
+      "category": "Verb"
+    },
+    {
+      "id": 506,
+      "eo": "Kaŝu",
+      "fr": "Hide (imperative)",
+      "lessonId": 13,
+      "category": "Verb"
+    },
+    {
+      "id": 507,
+      "eo": "Kateno",
+      "fr": "Chain / Shackle",
+      "lessonId": 68,
+      "category": "Name"
+    },
+    {
+      "id": 508,
+      "eo": "Kato",
+      "fr": "Cat",
+      "lessonId": 18,
+      "category": "Name"
+    },
+    {
+      "id": 509,
+      "eo": "Kelo",
+      "fr": "Cellar / Basement",
+      "lessonId": 19,
+      "category": "Name"
+    },
+    {
+      "id": 510,
+      "eo": "Kesto",
+      "fr": "Crate / Chest",
+      "lessonId": 67,
+      "category": "Name"
+    },
+    {
+      "id": 511,
+      "eo": "Kia",
+      "fr": "What kind of",
+      "lessonId": 36,
+      "category": "Adjective (Corr.)"
+    },
+    {
+      "id": 512,
+      "eo": "Kial",
+      "fr": "Why",
+      "lessonId": 9,
+      "category": "Interrogative"
+    },
+    {
+      "id": 513,
+      "eo": "Kialo",
+      "fr": "Reason / Cause",
+      "lessonId": 27,
+      "category": "Name"
+    },
+    {
+      "id": 514,
+      "eo": "Kiam",
+      "fr": "When",
+      "lessonId": 25,
+      "category": "Adverb"
+    },
+    {
+      "id": 515,
+      "eo": "Kie",
+      "fr": "Where",
+      "lessonId": 1,
+      "category": "Adverb"
+    },
+    {
+      "id": 516,
+      "eo": "Kiel",
+      "fr": "How",
+      "lessonId": 26,
+      "category": "Adverb"
+    },
+    {
+      "id": 517,
+      "eo": "Kien?",
+      "fr": "Where to?",
+      "lessonId": 61,
+      "category": "Correlative"
+    },
+    {
+      "id": 518,
+      "eo": "Kies",
+      "fr": "To whom",
+      "lessonId": 30,
+      "category": "Adverb"
+    },
+    {
+      "id": 519,
+      "eo": "Kilometro",
+      "fr": "Kilometer",
+      "lessonId": 29,
+      "category": "Name"
+    },
+    {
+      "id": 520,
+      "eo": "Kiom (da)",
+      "fr": "How much / How many",
+      "lessonId": 29,
+      "category": "Correlative"
+    },
+    {
+      "id": 521,
+      "eo": "Klarigi",
+      "fr": "To explain / To clarify",
+      "lessonId": 89,
+      "category": "Verb"
+    },
+    {
+      "id": 522,
+      "eo": "Klarigo",
+      "fr": "Explanation / Clarification",
+      "lessonId": 89,
+      "category": "Name"
+    },
+    {
+      "id": 523,
+      "eo": "Klariĝi",
+      "fr": "To clear up",
+      "lessonId": 34,
+      "category": "Verb"
+    },
+    {
+      "id": 524,
+      "eo": "Kliento",
+      "fr": "Customer / Client",
+      "lessonId": 82,
+      "category": "Name"
+    },
+    {
+      "id": 525,
+      "eo": "Klubo",
+      "fr": "Club",
+      "lessonId": 89,
+      "category": "Name"
+    },
+    {
+      "id": 526,
+      "eo": "Kodo(n)",
+      "fr": "Code",
+      "lessonId": 6,
+      "category": "Name"
+    },
+    {
+      "id": 527,
+      "eo": "Kofro",
+      "fr": "Chest",
+      "lessonId": 29,
+      "category": "Name"
+    },
+    {
+      "id": 528,
+      "eo": "Kolektanto(n)",
+      "fr": "Collector",
+      "lessonId": 6,
+      "category": "Name"
+    },
+    {
+      "id": 529,
+      "eo": "Kolektas",
+      "fr": "To collect",
+      "lessonId": 9,
+      "category": "Verb"
+    },
+    {
+      "id": 530,
+      "eo": "Kolera",
+      "fr": "Angry",
+      "lessonId": 27,
+      "category": "Adjective"
+    },
+    {
+      "id": 531,
+      "eo": "Kolere",
+      "fr": "Angrily",
+      "lessonId": 10,
+      "category": "Adverb"
+    },
+    {
+      "id": 532,
+      "eo": "Komenco",
+      "fr": "Beginning / Start",
+      "lessonId": 88,
+      "category": "Name"
+    },
+    {
+      "id": 533,
+      "eo": "Komisaro",
+      "fr": "Commissioner",
+      "lessonId": 76,
+      "category": "Name"
+    },
+    {
+      "id": 534,
+      "eo": "Kompleta",
+      "fr": "Complete",
+      "lessonId": 20,
+      "category": "Adjective"
+    },
+    {
+      "id": 535,
+      "eo": "Kompliceco",
+      "fr": "Complicity",
+      "lessonId": 76,
+      "category": "Name"
+    },
+    {
+      "id": 536,
+      "eo": "Komplico",
+      "fr": "Accomplice",
+      "lessonId": 76,
+      "category": "Name"
+    },
+    {
+      "id": 537,
+      "eo": "Komprenas",
+      "fr": "To understand",
+      "lessonId": 5,
+      "category": "Verb"
+    },
+    {
+      "id": 538,
+      "eo": "Komuniki",
+      "fr": "To communicate",
+      "lessonId": 89,
+      "category": "Verb"
+    },
+    {
+      "id": 539,
+      "eo": "Konato",
+      "fr": "Acquaintance (person)",
+      "lessonId": 81,
+      "category": "Name"
+    },
+    {
+      "id": 540,
+      "eo": "Koncerto",
+      "fr": "Concert",
+      "lessonId": 37,
+      "category": "Name"
+    },
+    {
+      "id": 541,
+      "eo": "Kondamni",
+      "fr": "To condemn / To sentence",
+      "lessonId": 80,
+      "category": "Verb"
+    },
+    {
+      "id": 542,
+      "eo": "Kondamno",
+      "fr": "Condemnation / Sentence",
+      "lessonId": 80,
+      "category": "Name"
+    },
+    {
+      "id": 543,
+      "eo": "Konduki",
+      "fr": "To lead / drive",
+      "lessonId": 32,
+      "category": "Verb"
+    },
+    {
+      "id": 544,
+      "eo": "Konduti",
+      "fr": "To behave / To conduct oneself",
+      "lessonId": 90,
+      "category": "Verb"
+    },
+    {
+      "id": 545,
+      "eo": "Konfeso",
+      "fr": "Confession / Admission",
+      "lessonId": 81,
+      "category": "Name"
+    },
+    {
+      "id": 546,
+      "eo": "Konfirmi",
+      "fr": "To confirm",
+      "lessonId": 72,
+      "category": "Verb"
+    },
+    {
+      "id": 547,
+      "eo": "Konfuzi",
+      "fr": "To confuse / To mix up",
+      "lessonId": 54,
+      "category": "Verb"
+    },
+    {
+      "id": 548,
+      "eo": "Koni",
+      "fr": "To know (be acquainted with)",
+      "lessonId": 74,
+      "category": "Verb"
+    },
+    {
+      "id": 549,
+      "eo": "Konscienco",
+      "fr": "Conscience (moral)",
+      "lessonId": 85,
+      "category": "Name"
+    },
+    {
+      "id": 550,
+      "eo": "Konsenti",
+      "fr": "To agree / Consent",
+      "lessonId": 76,
+      "category": "Verb"
+    },
+    {
+      "id": 551,
+      "eo": "Konsideri",
+      "fr": "To consider",
+      "lessonId": 85,
+      "category": "Verb"
+    },
+    {
+      "id": 552,
+      "eo": "Konsilo",
+      "fr": "Advice",
+      "lessonId": 31,
+      "category": "Name"
+    },
+    {
+      "id": 553,
+      "eo": "Konstato",
+      "fr": "Finding / Observation",
+      "lessonId": 76,
+      "category": "Name"
+    },
+    {
+      "id": 554,
+      "eo": "Konstrui",
+      "fr": "To build",
+      "lessonId": 44,
+      "category": "Verb"
+    },
+    {
+      "id": 555,
+      "eo": "Kontinento",
+      "fr": "Continent",
+      "lessonId": 71,
+      "category": "Name"
+    },
+    {
+      "id": 556,
+      "eo": "Konto",
+      "fr": "Account (bank)",
+      "lessonId": 73,
+      "category": "Name"
+    },
+    {
+      "id": 557,
+      "eo": "Kontrakto",
+      "fr": "Contract",
+      "lessonId": 80,
+      "category": "Name"
+    },
+    {
+      "id": 558,
+      "eo": "Kontraŭ",
+      "fr": "Against",
+      "lessonId": 47,
+      "category": "Preposition"
+    },
+    {
+      "id": 559,
+      "eo": "Kontroli",
+      "fr": "To check / To verify / To inspect",
+      "lessonId": 79,
+      "category": "Verb"
+    },
+    {
+      "id": 560,
+      "eo": "Kopii",
+      "fr": "To copy",
+      "lessonId": 72,
+      "category": "Verb"
+    },
+    {
+      "id": 561,
+      "eo": "Kopio",
+      "fr": "Copy",
+      "lessonId": 72,
+      "category": "Name"
+    },
+    {
+      "id": 562,
+      "eo": "Koridoreto",
+      "fr": "Small hallway",
+      "lessonId": 23,
+      "category": "Name"
+    },
+    {
+      "id": 563,
+      "eo": "Koridoro",
+      "fr": "Hallway / Corridor",
+      "lessonId": 11,
+      "category": "Name"
+    },
+    {
+      "id": 564,
+      "eo": "Kornico",
+      "fr": "Ledge",
+      "lessonId": 48,
+      "category": "Name"
+    },
+    {
+      "id": 565,
+      "eo": "Koro",
+      "fr": "Heart",
+      "lessonId": 38,
+      "category": "Name"
+    },
+    {
+      "id": 566,
+      "eo": "Koverto(n)",
+      "fr": "Envelope",
+      "lessonId": 10,
+      "category": "Name"
+    },
+    {
+      "id": 567,
+      "eo": "Kovrilo",
+      "fr": "Cover",
+      "lessonId": 39,
+      "category": "Name"
+    },
+    {
+      "id": 568,
+      "eo": "Kovrita",
+      "fr": "Covered",
+      "lessonId": 45,
+      "category": "Adjective (Past Part.)"
+    },
+    {
+      "id": 569,
+      "eo": "Krado",
+      "fr": "Grate / Grille",
+      "lessonId": 69,
+      "category": "Name"
+    },
+    {
+      "id": 570,
+      "eo": "Kraketi",
+      "fr": "To creak / Crackle",
+      "lessonId": 75,
+      "category": "Verb"
+    },
+    {
+      "id": 571,
+      "eo": "Kreadi / Krei",
+      "fr": "To create (krei)",
+      "lessonId": 89,
+      "category": "Verb"
+    },
+    {
+      "id": 572,
+      "eo": "Kredebla",
+      "fr": "Believable",
+      "lessonId": 57,
+      "category": "Adjective"
+    },
+    {
+      "id": 573,
+      "eo": "Kredema",
+      "fr": "Gullible / Credulous",
+      "lessonId": 58,
+      "category": "Adjective"
+    },
+    {
+      "id": 574,
+      "eo": "Kreski",
+      "fr": "To grow",
+      "lessonId": 64,
+      "category": "Verb"
+    },
+    {
+      "id": 575,
+      "eo": "Kriego",
+      "fr": "Loud cry / Shout",
+      "lessonId": 83,
+      "category": "Name"
+    },
+    {
+      "id": 576,
+      "eo": "Krii",
+      "fr": "To shout",
+      "lessonId": 27,
+      "category": "Verb"
+    },
+    {
+      "id": 577,
+      "eo": "Krimo",
+      "fr": "Crime",
+      "lessonId": 71,
+      "category": "Name"
+    },
+    {
+      "id": 578,
+      "eo": "Krimulo",
+      "fr": "Criminal",
+      "lessonId": 73,
+      "category": "Name"
+    },
+    {
+      "id": 579,
+      "eo": "Kripto",
+      "fr": "Crypt",
+      "lessonId": 72,
+      "category": "Name"
+    },
+    {
+      "id": 580,
+      "eo": "Krizo",
+      "fr": "Crisis",
+      "lessonId": 75,
+      "category": "Name"
+    },
+    {
+      "id": 581,
+      "eo": "Krom",
+      "fr": "Except / Apart from",
+      "lessonId": 66,
+      "category": "Preposition"
+    },
+    {
+      "id": 582,
+      "eo": "Krom se",
+      "fr": "Unless",
+      "lessonId": 66,
+      "category": "Conjunctive phrase"
+    },
+    {
+      "id": 583,
+      "eo": "Kruciĝo",
+      "fr": "Crossroads",
+      "lessonId": 54,
+      "category": "Name"
+    },
+    {
+      "id": 584,
+      "eo": "Kruco",
+      "fr": "Cross",
+      "lessonId": 71,
+      "category": "Name"
+    },
+    {
+      "id": 585,
+      "eo": "Kruela",
+      "fr": "Cruel",
+      "lessonId": 40,
+      "category": "Adjective"
+    },
+    {
+      "id": 586,
+      "eo": "Krutaĵo",
+      "fr": "Cliff / Steep drop",
+      "lessonId": 65,
+      "category": "Name"
+    },
+    {
+      "id": 587,
+      "eo": "Kuglo",
+      "fr": "Bullet / Cannonball",
+      "lessonId": 78,
+      "category": "Name"
+    },
+    {
+      "id": 588,
+      "eo": "Kuirejo",
+      "fr": "Kitchen",
+      "lessonId": 19,
+      "category": "Name"
+    },
+    {
+      "id": 589,
+      "eo": "Kulpigi",
+      "fr": "To blame / To accuse / To incriminate",
+      "lessonId": 80,
+      "category": "Verb"
+    },
+    {
+      "id": 590,
+      "eo": "Kulpo",
+      "fr": "Guilt / Fault",
+      "lessonId": 80,
+      "category": "Name"
+    },
+    {
+      "id": 591,
+      "eo": "Kulpulo",
+      "fr": "Guilty person / Culprit",
+      "lessonId": 85,
+      "category": "Name"
+    },
+    {
+      "id": 592,
+      "eo": "Kultura",
+      "fr": "Cultural",
+      "lessonId": 87,
+      "category": "Adjective"
+    },
+    {
+      "id": 593,
+      "eo": "Kune",
+      "fr": "Together",
+      "lessonId": 12,
+      "category": "Adverb"
+    },
+    {
+      "id": 594,
+      "eo": "Kuniĝi",
+      "fr": "To gather / Come together",
+      "lessonId": 75,
+      "category": "Verb"
+    },
+    {
+      "id": 595,
+      "eo": "Kuracado",
+      "fr": "Treatment / Medical care",
+      "lessonId": 79,
+      "category": "Name"
+    },
+    {
+      "id": 596,
+      "eo": "Kuracilo",
+      "fr": "Remedy / Cure",
+      "lessonId": 51,
+      "category": "Name"
+    },
+    {
+      "id": 597,
+      "eo": "Kuracista",
+      "fr": "Medical",
+      "lessonId": 79,
+      "category": "Adjective"
+    },
+    {
+      "id": 598,
+      "eo": "Kuracisto",
+      "fr": "Doctor / Physician",
+      "lessonId": 50,
+      "category": "Name"
+    },
+    {
+      "id": 599,
+      "eo": "Kurado",
+      "fr": "Run / Race",
+      "lessonId": 53,
+      "category": "Noun (-AD-)"
+    },
+    {
+      "id": 600,
+      "eo": "Kuraĝa",
+      "fr": "Brave / Courageous",
+      "lessonId": 20,
+      "category": "Adjective"
+    },
+    {
+      "id": 601,
+      "eo": "Kuraĝe",
+      "fr": "Bravely / Courageously",
+      "lessonId": 83,
+      "category": "Adverb"
+    },
+    {
+      "id": 602,
+      "eo": "Kuraĝi",
+      "fr": "Dare",
+      "lessonId": 37,
+      "category": "Verb"
+    },
+    {
+      "id": 603,
+      "eo": "Kuraĝo",
+      "fr": "Courage",
+      "lessonId": 66,
+      "category": "Name"
+    },
+    {
+      "id": 604,
+      "eo": "Kuri",
+      "fr": "To run",
+      "lessonId": 53,
+      "category": "Verb"
+    },
+    {
+      "id": 605,
+      "eo": "Kurteno",
+      "fr": "Curtain",
+      "lessonId": 82,
+      "category": "Name"
+    },
+    {
+      "id": 606,
+      "eo": "Kuŝi",
+      "fr": "To lie / be placed",
+      "lessonId": 71,
+      "category": "Verb"
+    },
+    {
+      "id": 607,
+      "eo": "Kvankam",
+      "fr": "Although / Even though",
+      "lessonId": 66,
+      "category": "Conjunction"
+    },
+    {
+      "id": 608,
+      "eo": "Kvar",
+      "fr": "Four",
+      "lessonId": 4,
+      "category": "Number"
+    },
+    {
+      "id": 609,
+      "eo": "Kvarono",
+      "fr": "Quarter",
+      "lessonId": 41,
+      "category": "Name"
+    },
+    {
+      "id": 610,
+      "eo": "Kvazaŭ",
+      "fr": "As if / As though",
+      "lessonId": 62,
+      "category": "Conjunction"
+    },
+    {
+      "id": 611,
+      "eo": "Kverelo",
+      "fr": "Quarrel",
+      "lessonId": 30,
+      "category": "Name"
+    },
+    {
+      "id": 612,
+      "eo": "Kverko",
+      "fr": "Oak",
+      "lessonId": 24,
+      "category": "Name"
+    },
+    {
+      "id": 613,
+      "eo": "Kvin",
+      "fr": "Five",
+      "lessonId": 5,
+      "category": "Number"
+    },
+    {
+      "id": 614,
+      "eo": "La",
+      "fr": "The",
+      "lessonId": 1,
+      "category": "Article"
+    },
+    {
+      "id": 615,
+      "eo": "Laboras",
+      "fr": "To work",
+      "lessonId": 8,
+      "category": "Verb"
+    },
+    {
+      "id": 616,
+      "eo": "Laboratorio",
+      "fr": "Laboratory",
+      "lessonId": 78,
+      "category": "Name"
+    },
+    {
+      "id": 617,
+      "eo": "Laborema",
+      "fr": "Worker / Hardworking",
+      "lessonId": 58,
+      "category": "Adjective"
+    },
+    {
+      "id": 618,
+      "eo": "Laboristo",
+      "fr": "Worker / Laborer",
+      "lessonId": 18,
+      "category": "Name"
+    },
+    {
+      "id": 619,
+      "eo": "Laca",
+      "fr": "Tired",
+      "lessonId": 37,
+      "category": "Adjective"
+    },
+    {
+      "id": 620,
+      "eo": "Lace",
+      "fr": "Tiredly",
+      "lessonId": 8,
+      "category": "Adverb"
+    },
+    {
+      "id": 621,
+      "eo": "Lacigi",
+      "fr": "To tire",
+      "lessonId": 51,
+      "category": "Verb"
+    },
+    {
+      "id": 622,
+      "eo": "Lanterno",
+      "fr": "Lantern",
+      "lessonId": 39,
+      "category": "Name"
+    },
+    {
+      "id": 623,
+      "eo": "Larmo",
+      "fr": "Tear",
+      "lessonId": 46,
+      "category": "Name"
+    },
+    {
+      "id": 624,
+      "eo": "Lasi",
+      "fr": "To leave (behind)",
+      "lessonId": 48,
+      "category": "Verb"
+    },
+    {
+      "id": 625,
+      "eo": "Laŭ",
+      "fr": "According to",
+      "lessonId": 27,
+      "category": "Preposition"
+    },
+    {
+      "id": 626,
+      "eo": "Laŭdinda",
+      "fr": "Praiseworthy",
+      "lessonId": 23,
+      "category": "Adjective"
+    },
+    {
+      "id": 627,
+      "eo": "Laŭta",
+      "fr": "Loud (sound)",
+      "lessonId": 22,
+      "category": "Adjective"
+    },
+    {
+      "id": 628,
+      "eo": "Laŭte",
+      "fr": "Loud (noise)",
+      "lessonId": 33,
+      "category": "Adverb"
+    },
+    {
+      "id": 629,
+      "eo": "Leda",
+      "fr": "Leather / Made of leather",
+      "lessonId": 75,
+      "category": "Adjective"
+    },
+    {
+      "id": 630,
+      "eo": "Legas",
+      "fr": "To read",
+      "lessonId": 10,
+      "category": "Verb"
+    },
+    {
+      "id": 631,
+      "eo": "Legebla",
+      "fr": "Legible / Readable",
+      "lessonId": 57,
+      "category": "Adjective"
+    },
+    {
+      "id": 632,
+      "eo": "Legendo",
+      "fr": "Legend",
+      "lessonId": 27,
+      "category": "Name"
+    },
+    {
+      "id": 633,
+      "eo": "Leĝa",
+      "fr": "Legal",
+      "lessonId": 76,
+      "category": "Adjective"
+    },
+    {
+      "id": 634,
+      "eo": "Leĝo",
+      "fr": "Law",
+      "lessonId": 76,
+      "category": "Name"
+    },
+    {
+      "id": 635,
+      "eo": "Lernado",
+      "fr": "Learning",
+      "lessonId": 88,
+      "category": "Name"
+    },
+    {
+      "id": 636,
+      "eo": "Lerni",
+      "fr": "To learn",
+      "lessonId": 88,
+      "category": "Verb"
+    },
+    {
+      "id": 637,
+      "eo": "Letero(n)",
+      "fr": "Letter",
+      "lessonId": 10,
+      "category": "Name"
+    },
+    {
+      "id": 638,
+      "eo": "Leviĝi",
+      "fr": "To rise / Go up (intr.)",
+      "lessonId": 74,
+      "category": "Verb"
+    },
+    {
+      "id": 639,
+      "eo": "Li",
+      "fr": "He",
+      "lessonId": 3,
+      "category": "Pronoun"
+    },
+    {
+      "id": 640,
+      "eo": "Libera",
+      "fr": "Free",
+      "lessonId": 22,
+      "category": "Adjective"
+    },
+    {
+      "id": 641,
+      "eo": "Libere",
+      "fr": "Freely",
+      "lessonId": 75,
+      "category": "Adverb"
+    },
+    {
+      "id": 642,
+      "eo": "Libereco",
+      "fr": "Freedom",
+      "lessonId": 23,
+      "category": "Name"
+    },
+    {
+      "id": 643,
+      "eo": "Liberigi",
+      "fr": "Free / Liberate",
+      "lessonId": 34,
+      "category": "Verb"
+    },
+    {
+      "id": 644,
+      "eo": "Libraro",
+      "fr": "Library",
+      "lessonId": 17,
+      "category": "Name"
+    },
+    {
+      "id": 645,
+      "eo": "Libro",
+      "fr": "Book",
+      "lessonId": 38,
+      "category": "Name"
+    },
+    {
+      "id": 646,
+      "eo": "Ligna",
+      "fr": "Wooden",
+      "lessonId": 25,
+      "category": "Adjective"
+    },
+    {
+      "id": 647,
+      "eo": "Lingvistiko",
+      "fr": "Linguistics",
+      "lessonId": 89,
+      "category": "Name"
+    },
+    {
+      "id": 648,
+      "eo": "Lingvo",
+      "fr": "Language (tongue)",
+      "lessonId": 89,
+      "category": "Name"
+    },
+    {
+      "id": 649,
+      "eo": "Linio",
+      "fr": "Line",
+      "lessonId": 29,
+      "category": "Name"
+    },
+    {
+      "id": 650,
+      "eo": "Listo",
+      "fr": "List",
+      "lessonId": 47,
+      "category": "Name"
+    },
+    {
+      "id": 651,
+      "eo": "Lito",
+      "fr": "Bed",
+      "lessonId": 25,
+      "category": "Name"
+    },
+    {
+      "id": 652,
+      "eo": "Logiko",
+      "fr": "Logic",
+      "lessonId": 89,
+      "category": "Name"
+    },
+    {
+      "id": 653,
+      "eo": "Loĝanto",
+      "fr": "Inhabitant / Resident",
+      "lessonId": 46,
+      "category": "Noun (Participle)"
+    },
+    {
+      "id": 654,
+      "eo": "Loĝas",
+      "fr": "To live / reside",
+      "lessonId": 17,
+      "category": "Verb"
+    },
+    {
+      "id": 655,
+      "eo": "Loko",
+      "fr": "Square (public)",
+      "lessonId": 2,
+      "category": "Name"
+    },
+    {
+      "id": 656,
+      "eo": "Longa",
+      "fr": "Long",
+      "lessonId": 12,
+      "category": "Adjective"
+    },
+    {
+      "id": 657,
+      "eo": "Longo",
+      "fr": "Length",
+      "lessonId": 65,
+      "category": "Name"
+    },
+    {
+      "id": 658,
+      "eo": "Ludado",
+      "fr": "Game",
+      "lessonId": 37,
+      "category": "Name"
+    },
+    {
+      "id": 659,
+      "eo": "Ludo",
+      "fr": "Game",
+      "lessonId": 37,
+      "category": "Name"
+    },
+    {
+      "id": 660,
+      "eo": "Lumigi",
+      "fr": "To light / turn on",
+      "lessonId": 39,
+      "category": "Verb"
+    },
+    {
+      "id": 661,
+      "eo": "Lumo",
+      "fr": "Light",
+      "lessonId": 18,
+      "category": "Name"
+    },
+    {
+      "id": 662,
+      "eo": "Lumturo",
+      "fr": "Lighthouse",
+      "lessonId": 64,
+      "category": "Name"
+    },
+    {
+      "id": 663,
+      "eo": "Lundo",
+      "fr": "Monday",
+      "lessonId": 43,
+      "category": "Name"
+    },
+    {
+      "id": 664,
+      "eo": "Lupo",
+      "fr": "Wolf",
+      "lessonId": 33,
+      "category": "Name"
+    },
+    {
+      "id": 665,
+      "eo": "Majo",
+      "fr": "May",
+      "lessonId": 43,
+      "category": "Name"
+    },
+    {
+      "id": 666,
+      "eo": "Makulo",
+      "fr": "Stain / Spot",
+      "lessonId": 46,
+      "category": "Name"
+    },
+    {
+      "id": 667,
+      "eo": "Malamiko",
+      "fr": "Enemy",
+      "lessonId": 24,
+      "category": "Name"
+    },
+    {
+      "id": 668,
+      "eo": "Malantaŭ",
+      "fr": "Behind",
+      "lessonId": 13,
+      "category": "Preposition"
+    },
+    {
+      "id": 669,
+      "eo": "Malaperi",
+      "fr": "To disappear",
+      "lessonId": 64,
+      "category": "Verb"
+    },
+    {
+      "id": 670,
+      "eo": "Malbenaĵo",
+      "fr": "Curse",
+      "lessonId": 45,
+      "category": "Name"
+    },
+    {
+      "id": 671,
+      "eo": "Malcerte",
+      "fr": "Uncertainly",
+      "lessonId": 8,
+      "category": "Adverb"
+    },
+    {
+      "id": 672,
+      "eo": "Maldekstren",
+      "fr": "To the left",
+      "lessonId": 61,
+      "category": "Adverb"
+    },
+    {
+      "id": 673,
+      "eo": "Malermiĝi",
+      "fr": "Open (intransitive)",
+      "lessonId": 34,
+      "category": "Verb"
+    },
+    {
+      "id": 674,
+      "eo": "Malesperu",
+      "fr": "To despair",
+      "lessonId": 11,
+      "category": "Verb"
+    },
+    {
+      "id": 675,
+      "eo": "Malfacile",
+      "fr": "With difficulty / Hardly",
+      "lessonId": 8,
+      "category": "Adverb"
+    },
+    {
+      "id": 676,
+      "eo": "Malferminda",
+      "fr": "To be opened",
+      "lessonId": 23,
+      "category": "Adjective"
+    },
+    {
+      "id": 677,
+      "eo": "Malfermis",
+      "fr": "Opened (past)",
+      "lessonId": 11,
+      "category": "Verb"
+    },
+    {
+      "id": 678,
+      "eo": "Malfermu",
+      "fr": "Open (imperative)",
+      "lessonId": 10,
+      "category": "Verb"
+    },
+    {
+      "id": 679,
+      "eo": "Malforta",
+      "fr": "Faint / Weak",
+      "lessonId": 24,
+      "category": "Adjective"
+    },
+    {
+      "id": 680,
+      "eo": "Malfrue",
+      "fr": "Late",
+      "lessonId": 20,
+      "category": "Adverb"
+    },
+    {
+      "id": 681,
+      "eo": "Malgranda",
+      "fr": "Small / Little",
+      "lessonId": 4,
+      "category": "Adjective"
+    },
+    {
+      "id": 682,
+      "eo": "Malgraŭ",
+      "fr": "Despite",
+      "lessonId": 66,
+      "category": "Preposition"
+    },
+    {
+      "id": 683,
+      "eo": "Malĝoja",
+      "fr": "Sad",
+      "lessonId": 36,
+      "category": "Adjective"
+    },
+    {
+      "id": 684,
+      "eo": "Malhela",
+      "fr": "Dark",
+      "lessonId": 39,
+      "category": "Adjective"
+    },
+    {
+      "id": 685,
+      "eo": "Malhelpi",
+      "fr": "To prevent / To hinder",
+      "lessonId": 79,
+      "category": "Verb"
+    },
+    {
+      "id": 686,
+      "eo": "Maljuna",
+      "fr": "Old",
+      "lessonId": 44,
+      "category": "Adjective"
+    },
+    {
+      "id": 687,
+      "eo": "Malkovro",
+      "fr": "Discovery",
+      "lessonId": 68,
+      "category": "Name"
+    },
+    {
+      "id": 688,
+      "eo": "Mallarĝa",
+      "fr": "Narrow",
+      "lessonId": 24,
+      "category": "Adjective"
+    },
+    {
+      "id": 689,
+      "eo": "Mallarĝe",
+      "fr": "Narrowly / Tightly",
+      "lessonId": 69,
+      "category": "Adverb"
+    },
+    {
+      "id": 690,
+      "eo": "Mallaŭte",
+      "fr": "Basely / Meanly",
+      "lessonId": 20,
+      "category": "Adverb"
+    },
+    {
+      "id": 691,
+      "eo": "Malliberejo",
+      "fr": "Prison",
+      "lessonId": 85,
+      "category": "Name"
+    },
+    {
+      "id": 692,
+      "eo": "Malluma",
+      "fr": "Dark",
+      "lessonId": 22,
+      "category": "Adjective"
+    },
+    {
+      "id": 693,
+      "eo": "Mallumo",
+      "fr": "Darkness",
+      "lessonId": 39,
+      "category": "Name"
+    },
+    {
+      "id": 694,
+      "eo": "Malnova",
+      "fr": "Old",
+      "lessonId": 17,
+      "category": "Adjective"
+    },
+    {
+      "id": 695,
+      "eo": "Malofta(j)",
+      "fr": "Rare",
+      "lessonId": 5,
+      "category": "Adjective"
+    },
+    {
+      "id": 696,
+      "eo": "Malplena",
+      "fr": "Empty",
+      "lessonId": 2,
+      "category": "Adjective"
+    },
+    {
+      "id": 697,
+      "eo": "Malproksime",
+      "fr": "Far / In the distance",
+      "lessonId": 64,
+      "category": "Adverb"
+    },
+    {
+      "id": 698,
+      "eo": "Malpura",
+      "fr": "Dirty",
+      "lessonId": 10,
+      "category": "Adjective"
+    },
+    {
+      "id": 699,
+      "eo": "Malrapide",
+      "fr": "Slowly",
+      "lessonId": 33,
+      "category": "Adverb"
+    },
+    {
+      "id": 700,
+      "eo": "Malsaĝa",
+      "fr": "Foolish / Idiotic",
+      "lessonId": 20,
+      "category": "Adjective"
+    },
+    {
+      "id": 701,
+      "eo": "Malsama",
+      "fr": "Different",
+      "lessonId": 40,
+      "category": "Adjective"
+    },
+    {
+      "id": 702,
+      "eo": "Malsaniĝi",
+      "fr": "To fall ill",
+      "lessonId": 50,
+      "category": "Verb"
+    },
+    {
+      "id": 703,
+      "eo": "Malsanulejo",
+      "fr": "Hospital",
+      "lessonId": 79,
+      "category": "Name"
+    },
+    {
+      "id": 704,
+      "eo": "Malseka",
+      "fr": "Damp / Humid",
+      "lessonId": 12,
+      "category": "Adjective"
+    },
+    {
+      "id": 705,
+      "eo": "Malsupre",
+      "fr": "Down / Below",
+      "lessonId": 13,
+      "category": "Adverb"
+    },
+    {
+      "id": 706,
+      "eo": "Malsupren",
+      "fr": "Downward",
+      "lessonId": 61,
+      "category": "Adverb"
+    },
+    {
+      "id": 707,
+      "eo": "Malsupren",
+      "fr": "Downward",
+      "lessonId": 32,
+      "category": "Adverb"
+    },
+    {
+      "id": 708,
+      "eo": "Malvarma",
+      "fr": "Cold",
+      "lessonId": 12,
+      "category": "Adjective"
+    },
+    {
+      "id": 709,
+      "eo": "Malvarmiĝi",
+      "fr": "To cool down / grow cold",
+      "lessonId": 50,
+      "category": "Verb"
+    },
+    {
+      "id": 710,
+      "eo": "Manĝaĵo",
+      "fr": "Food",
+      "lessonId": 29,
+      "category": "Name"
+    },
+    {
+      "id": 711,
+      "eo": "Manĝi",
+      "fr": "To eat",
+      "lessonId": 29,
+      "category": "Verb"
+    },
+    {
+      "id": 712,
+      "eo": "Maniero",
+      "fr": "Manner / Way",
+      "lessonId": 26,
+      "category": "Name"
+    },
+    {
+      "id": 713,
+      "eo": "Mankas",
+      "fr": "To miss / lack",
+      "lessonId": 8,
+      "category": "Verb"
+    },
+    {
+      "id": 714,
+      "eo": "Mankatenoj",
+      "fr": "Handcuffs",
+      "lessonId": 83,
+      "category": "Name"
+    },
+    {
+      "id": 715,
+      "eo": "Mano",
+      "fr": "Hand",
+      "lessonId": 18,
+      "category": "Name"
+    },
+    {
+      "id": 716,
+      "eo": "Manpafilo",
+      "fr": "Pistol / Handgun",
+      "lessonId": 82,
+      "category": "Name"
+    },
+    {
+      "id": 717,
+      "eo": "Mantelo",
+      "fr": "Coat",
+      "lessonId": 69,
+      "category": "Name"
+    },
+    {
+      "id": 718,
+      "eo": "Manuskripto",
+      "fr": "Manuscript",
+      "lessonId": 90,
+      "category": "Name"
+    },
+    {
+      "id": 719,
+      "eo": "Mapo",
+      "fr": "Map / Card",
+      "lessonId": 27,
+      "category": "Name"
+    },
+    {
+      "id": 720,
+      "eo": "Marbordo",
+      "fr": "Shore / Seashore",
+      "lessonId": 74,
+      "category": "Name"
+    },
+    {
+      "id": 721,
+      "eo": "Mardo",
+      "fr": "Tuesday",
+      "lessonId": 43,
+      "category": "Name"
+    },
+    {
+      "id": 722,
+      "eo": "Marfluo",
+      "fr": "Sea current / Tide",
+      "lessonId": 74,
+      "category": "Name"
+    },
+    {
+      "id": 723,
+      "eo": "Maristo",
+      "fr": "Sailor",
+      "lessonId": 62,
+      "category": "Name"
+    },
+    {
+      "id": 724,
+      "eo": "Marnivelo",
+      "fr": "Sea level",
+      "lessonId": 74,
+      "category": "Name"
+    },
+    {
+      "id": 725,
+      "eo": "Maro",
+      "fr": "Sea",
+      "lessonId": 62,
+      "category": "Name"
+    },
+    {
+      "id": 726,
+      "eo": "Marŝas",
+      "fr": "To walk",
+      "lessonId": 18,
+      "category": "Verb"
+    },
+    {
+      "id": 727,
+      "eo": "Marto",
+      "fr": "March",
+      "lessonId": 43,
+      "category": "Name"
+    },
+    {
+      "id": 728,
+      "eo": "Mateno",
+      "fr": "Morning",
+      "lessonId": 41,
+      "category": "Name"
+    },
+    {
+      "id": 729,
+      "eo": "Megafono",
+      "fr": "Megaphone",
+      "lessonId": 83,
+      "category": "Name"
+    },
+    {
+      "id": 730,
+      "eo": "Mekanismo",
+      "fr": "Mechanism",
+      "lessonId": 34,
+      "category": "Name"
+    },
+    {
+      "id": 731,
+      "eo": "Mem",
+      "fr": "Even / Same",
+      "lessonId": 17,
+      "category": "Adverb"
+    },
+    {
+      "id": 732,
+      "eo": "Memori",
+      "fr": "To remember / To memorize",
+      "lessonId": 88,
+      "category": "Verb"
+    },
+    {
+      "id": 733,
+      "eo": "Memorinda",
+      "fr": "Memorable",
+      "lessonId": 57,
+      "category": "Adjective"
+    },
+    {
+      "id": 734,
+      "eo": "Memoro",
+      "fr": "Memory",
+      "lessonId": 44,
+      "category": "Name"
+    },
+    {
+      "id": 735,
+      "eo": "Mencii",
+      "fr": "To mention",
+      "lessonId": 81,
+      "category": "Verb"
+    },
+    {
+      "id": 736,
+      "eo": "Menskribo",
+      "fr": "Manuscript",
+      "lessonId": 40,
+      "category": "Name"
+    },
+    {
+      "id": 737,
+      "eo": "Mensogema",
+      "fr": "Liar",
+      "lessonId": 58,
+      "category": "Adjective"
+    },
+    {
+      "id": 738,
+      "eo": "Merkredo",
+      "fr": "Wednesday",
+      "lessonId": 43,
+      "category": "Name"
+    },
+    {
+      "id": 739,
+      "eo": "Mesaĝo",
+      "fr": "Message",
+      "lessonId": 71,
+      "category": "Name"
+    },
+    {
+      "id": 740,
+      "eo": "Metala",
+      "fr": "Metallic",
+      "lessonId": 66,
+      "category": "Adjective"
+    },
+    {
+      "id": 741,
+      "eo": "Meti",
+      "fr": "To put / place",
+      "lessonId": 48,
+      "category": "Verb"
+    },
+    {
+      "id": 742,
+      "eo": "Metro",
+      "fr": "Meter",
+      "lessonId": 65,
+      "category": "Name"
+    },
+    {
+      "id": 743,
+      "eo": "Metu",
+      "fr": "Put (imperative)",
+      "lessonId": 16,
+      "category": "Verb"
+    },
+    {
+      "id": 744,
+      "eo": "Meze de",
+      "fr": "In the middle of",
+      "lessonId": 24,
+      "category": "Phrase"
+    },
+    {
+      "id": 745,
+      "eo": "Mi",
+      "fr": "I",
+      "lessonId": 1,
+      "category": "Pronoun"
+    },
+    {
+      "id": 746,
+      "eo": "Mia(n)",
+      "fr": "My",
+      "lessonId": 10,
+      "category": "Possessive adj."
+    },
+    {
+      "id": 747,
+      "eo": "Mikroskopo",
+      "fr": "Microscope",
+      "lessonId": 78,
+      "category": "Name"
+    },
+    {
+      "id": 748,
+      "eo": "Minaci",
+      "fr": "To threaten",
+      "lessonId": 27,
+      "category": "Verb"
+    },
+    {
+      "id": 749,
+      "eo": "Minuto",
+      "fr": "Minute",
+      "lessonId": 41,
+      "category": "Name"
+    },
+    {
+      "id": 750,
+      "eo": "Mirinda",
+      "fr": "Wonderful / Marvelous",
+      "lessonId": 36,
+      "category": "Adjective"
+    },
+    {
+      "id": 751,
+      "eo": "Miro",
+      "fr": "Astonishment",
+      "lessonId": 62,
+      "category": "Name"
+    },
+    {
+      "id": 752,
+      "eo": "Misagi",
+      "fr": "To act wrongly",
+      "lessonId": 59,
+      "category": "Verb"
+    },
+    {
+      "id": 753,
+      "eo": "Misas",
+      "fr": "To go wrong",
+      "lessonId": 59,
+      "category": "Verb"
+    },
+    {
+      "id": 754,
+      "eo": "Miskompreni",
+      "fr": "To misunderstand",
+      "lessonId": 59,
+      "category": "Verb"
+    },
+    {
+      "id": 755,
+      "eo": "Miskonduki",
+      "fr": "To mislead",
+      "lessonId": 59,
+      "category": "Verb"
+    },
+    {
+      "id": 756,
+      "eo": "Misloki",
+      "fr": "To misplace",
+      "lessonId": 59,
+      "category": "Verb"
+    },
+    {
+      "id": 757,
+      "eo": "Mispaŝi",
+      "fr": "To misstep",
+      "lessonId": 59,
+      "category": "Verb"
+    },
+    {
+      "id": 758,
+      "eo": "Misuzi",
+      "fr": "To misuse / abuse",
+      "lessonId": 59,
+      "category": "Verb"
+    },
+    {
+      "id": 759,
+      "eo": "Modifi",
+      "fr": "To modify",
+      "lessonId": 76,
+      "category": "Verb"
+    },
+    {
+      "id": 760,
+      "eo": "Momento",
+      "fr": "Moment",
+      "lessonId": 31,
+      "category": "Name"
+    },
+    {
+      "id": 761,
+      "eo": "Monato",
+      "fr": "Month",
+      "lessonId": 43,
+      "category": "Name"
+    },
+    {
+      "id": 762,
+      "eo": "Mondo",
+      "fr": "World",
+      "lessonId": 22,
+      "category": "Name"
+    },
+    {
+      "id": 763,
+      "eo": "Monero",
+      "fr": "Coin",
+      "lessonId": 60,
+      "category": "Name"
+    },
+    {
+      "id": 764,
+      "eo": "Mono",
+      "fr": "Money",
+      "lessonId": 29,
+      "category": "Name"
+    },
+    {
+      "id": 765,
+      "eo": "Montri",
+      "fr": "To show",
+      "lessonId": 29,
+      "category": "Verb"
+    },
+    {
+      "id": 766,
+      "eo": "Montrilo",
+      "fr": "Hand (clock)",
+      "lessonId": 41,
+      "category": "Name"
+    },
+    {
+      "id": 767,
+      "eo": "Morgaŭ",
+      "fr": "Tomorrow",
+      "lessonId": 11,
+      "category": "Adverb"
+    },
+    {
+      "id": 768,
+      "eo": "Morta",
+      "fr": "Dead / Death",
+      "lessonId": 40,
+      "category": "Adjective"
+    },
+    {
+      "id": 769,
+      "eo": "Mortiga",
+      "fr": "Fatal / Deadly",
+      "lessonId": 79,
+      "category": "Adjective"
+    },
+    {
+      "id": 770,
+      "eo": "Mortigi",
+      "fr": "To kill",
+      "lessonId": 51,
+      "category": "Verb"
+    },
+    {
+      "id": 771,
+      "eo": "Mortinto",
+      "fr": "Dead (deceased)",
+      "lessonId": 47,
+      "category": "Noun (Participle)"
+    },
+    {
+      "id": 772,
+      "eo": "Movi",
+      "fr": "To move",
+      "lessonId": 33,
+      "category": "Verb"
+    },
+    {
+      "id": 773,
+      "eo": "Mozaiko",
+      "fr": "Mosaic",
+      "lessonId": 43,
+      "category": "Name"
+    },
+    {
+      "id": 774,
+      "eo": "Multe (da)",
+      "fr": "Much / Many / A lot (of)",
+      "lessonId": 29,
+      "category": "Adverb"
+    },
+    {
+      "id": 775,
+      "eo": "Murdi",
+      "fr": "To murder",
+      "lessonId": 47,
+      "category": "Verb"
+    },
+    {
+      "id": 776,
+      "eo": "Murdito",
+      "fr": "Victim (murder)",
+      "lessonId": 47,
+      "category": "Noun (Participle)"
+    },
+    {
+      "id": 777,
+      "eo": "Muro",
+      "fr": "Wall",
+      "lessonId": 16,
+      "category": "Name"
+    },
+    {
+      "id": 778,
+      "eo": "Muzeo",
+      "fr": "Museum",
+      "lessonId": 3,
+      "category": "Name"
+    },
+    {
+      "id": 779,
+      "eo": "Muzikisto",
+      "fr": "Musician",
+      "lessonId": 37,
+      "category": "Name"
+    },
+    {
+      "id": 780,
+      "eo": "Muziko",
+      "fr": "Music",
+      "lessonId": 36,
+      "category": "Name"
+    },
+    {
+      "id": 781,
+      "eo": "Naskiĝtago",
+      "fr": "Birthday",
+      "lessonId": 43,
+      "category": "Name"
+    },
+    {
+      "id": 782,
+      "eo": "Naŭ",
+      "fr": "Nine",
+      "lessonId": 9,
+      "category": "Number"
+    },
+    {
+      "id": 783,
+      "eo": "Navigi",
+      "fr": "To sail / To navigate",
+      "lessonId": 64,
+      "category": "Verb"
+    },
+    {
+      "id": 784,
+      "eo": "Naztuko",
+      "fr": "Handkerchief",
+      "lessonId": 51,
+      "category": "Name"
+    },
+    {
+      "id": 785,
+      "eo": "Ne",
+      "fr": "Not (negation)",
+      "lessonId": 2,
+      "category": "Adverb"
+    },
+    {
+      "id": 786,
+      "eo": "Nebulo",
+      "fr": "Fog",
+      "lessonId": 62,
+      "category": "Name"
+    },
+    {
+      "id": 787,
+      "eo": "Necesa",
+      "fr": "Necessary",
+      "lessonId": 24,
+      "category": "Adjective"
+    },
+    {
+      "id": 788,
+      "eo": "Necesa",
+      "fr": "Necessary",
+      "lessonId": 48,
+      "category": "Adjective"
+    },
+    {
+      "id": 789,
+      "eo": "Neĝero",
+      "fr": "Snowflake",
+      "lessonId": 60,
+      "category": "Name"
+    },
+    {
+      "id": 790,
+      "eo": "Nei",
+      "fr": "To deny",
+      "lessonId": 81,
+      "category": "Verb"
+    },
+    {
+      "id": 791,
+      "eo": "Nek",
+      "fr": "Neither / Nor",
+      "lessonId": 66,
+      "category": "Conjunction"
+    },
+    {
+      "id": 792,
+      "eo": "Neklara",
+      "fr": "Unclear / Blurry",
+      "lessonId": 67,
+      "category": "Adjective"
+    },
+    {
+      "id": 793,
+      "eo": "Nekredeble",
+      "fr": "Incredible / Unbelievable",
+      "lessonId": 20,
+      "category": "Adverb"
+    },
+    {
+      "id": 794,
+      "eo": "Nenia",
+      "fr": "No kind of",
+      "lessonId": 36,
+      "category": "Adjective (Corr.)"
+    },
+    {
+      "id": 795,
+      "eo": "Nenial",
+      "fr": "For no reason",
+      "lessonId": 27,
+      "category": "Adverb"
+    },
+    {
+      "id": 796,
+      "eo": "Neniam",
+      "fr": "Never",
+      "lessonId": 25,
+      "category": "Adverb"
+    },
+    {
+      "id": 797,
+      "eo": "Nenie",
+      "fr": "Nowhere",
+      "lessonId": 13,
+      "category": "Adverb"
+    },
+    {
+      "id": 798,
+      "eo": "Neniel",
+      "fr": "In no way",
+      "lessonId": 26,
+      "category": "Adverb"
+    },
+    {
+      "id": 799,
+      "eo": "Nenien",
+      "fr": "Nowhere (direction)",
+      "lessonId": 62,
+      "category": "Correlative"
+    },
+    {
+      "id": 800,
+      "eo": "Nenies",
+      "fr": "To no one",
+      "lessonId": 30,
+      "category": "Adverb"
+    },
+    {
+      "id": 801,
+      "eo": "Neniom",
+      "fr": "Nothing (quantity)",
+      "lessonId": 29,
+      "category": "Adverb"
+    },
+    {
+      "id": 802,
+      "eo": "Neniu",
+      "fr": "No one / Nobody",
+      "lessonId": 15,
+      "category": "Pronoun/Adj"
+    },
+    {
+      "id": 803,
+      "eo": "Nervoza",
+      "fr": "Nervous",
+      "lessonId": 5,
+      "category": "Adjective"
+    },
+    {
+      "id": 804,
+      "eo": "Neŭtrala",
+      "fr": "Neutral",
+      "lessonId": 89,
+      "category": "Adjective"
+    },
+    {
+      "id": 805,
+      "eo": "Nevideblaĵo",
+      "fr": "Invisible thing",
+      "lessonId": 47,
+      "category": "Name"
+    },
+    {
+      "id": 806,
+      "eo": "Nevino",
+      "fr": "Niece",
+      "lessonId": 87,
+      "category": "Name"
+    },
+    {
+      "id": 807,
+      "eo": "Ni",
+      "fr": "We",
+      "lessonId": 4,
+      "category": "Pronoun"
+    },
+    {
+      "id": 808,
+      "eo": "Nigra",
+      "fr": "Black",
+      "lessonId": 18,
+      "category": "Adjective"
+    },
+    {
+      "id": 809,
+      "eo": "Nokta",
+      "fr": "Nocturnal / Night",
+      "lessonId": 8,
+      "category": "Adjective"
+    },
+    {
+      "id": 810,
+      "eo": "Noktgardisto",
+      "fr": "Night watchman",
+      "lessonId": 82,
+      "category": "Name"
+    },
+    {
+      "id": 811,
+      "eo": "Nokto",
+      "fr": "Night",
+      "lessonId": 41,
+      "category": "Name"
+    },
+    {
+      "id": 812,
+      "eo": "Noktomezo",
+      "fr": "Midnight",
+      "lessonId": 41,
+      "category": "Name"
+    },
+    {
+      "id": 813,
+      "eo": "Nome",
+      "fr": "Namely / That is to say",
+      "lessonId": 81,
+      "category": "Adverb"
+    },
+    {
+      "id": 814,
+      "eo": "Nomo",
+      "fr": "Name",
+      "lessonId": 47,
+      "category": "Name"
+    },
+    {
+      "id": 815,
+      "eo": "Norda",
+      "fr": "Northern",
+      "lessonId": 65,
+      "category": "Adjective"
+    },
+    {
+      "id": 816,
+      "eo": "Normala",
+      "fr": "Normal",
+      "lessonId": 36,
+      "category": "Adjective"
+    },
+    {
+      "id": 817,
+      "eo": "Noto",
+      "fr": "Note",
+      "lessonId": 30,
+      "category": "Name"
+    },
+    {
+      "id": 818,
+      "eo": "Nova",
+      "fr": "New",
+      "lessonId": 2,
+      "category": "Adjective"
+    },
+    {
+      "id": 819,
+      "eo": "Novaĵo",
+      "fr": "News (piece of news)",
+      "lessonId": 90,
+      "category": "Name"
+    },
+    {
+      "id": 820,
+      "eo": "Novembro",
+      "fr": "November",
+      "lessonId": 43,
+      "category": "Name"
+    },
+    {
+      "id": 821,
+      "eo": "Nubo",
+      "fr": "Cloud",
+      "lessonId": 64,
+      "category": "Name"
+    },
+    {
+      "id": 822,
+      "eo": "Numero",
+      "fr": "Number",
+      "lessonId": 13,
+      "category": "Name"
+    },
+    {
+      "id": 823,
+      "eo": "Nun",
+      "fr": "Now",
+      "lessonId": 6,
+      "category": "Adverb"
+    },
+    {
+      "id": 824,
+      "eo": "Objekto",
+      "fr": "Object",
+      "lessonId": 4,
+      "category": "Name"
+    },
+    {
+      "id": 825,
+      "eo": "Oficejo",
+      "fr": "Office",
+      "lessonId": 16,
+      "category": "Name"
+    },
+    {
+      "id": 826,
+      "eo": "Ok",
+      "fr": "Eight",
+      "lessonId": 8,
+      "category": "Number"
+    },
+    {
+      "id": 827,
+      "eo": "Okazis",
+      "fr": "Happened (past)",
+      "lessonId": 11,
+      "category": "Verb"
+    },
+    {
+      "id": 828,
+      "eo": "Okazo(n)",
+      "fr": "Opportunity / Chance",
+      "lessonId": 11,
+      "category": "Name"
+    },
+    {
+      "id": 829,
+      "eo": "Oktobro",
+      "fr": "October",
+      "lessonId": 43,
+      "category": "Name"
+    },
+    {
+      "id": 830,
+      "eo": "Okulo(j)",
+      "fr": "Eye",
+      "lessonId": 6,
+      "category": "Name"
+    },
+    {
+      "id": 831,
+      "eo": "Ol",
+      "fr": "Than (comparison)",
+      "lessonId": 22,
+      "category": "Conjunction"
+    },
+    {
+      "id": 832,
+      "eo": "Ombro",
+      "fr": "Shadow",
+      "lessonId": 20,
+      "category": "Name"
+    },
+    {
+      "id": 833,
+      "eo": "Ondo",
+      "fr": "Wave",
+      "lessonId": 64,
+      "category": "Name"
+    },
+    {
+      "id": 834,
+      "eo": "Oni",
+      "fr": "One / They / People (indefinite)",
+      "lessonId": 64,
+      "category": "Pronoun"
+    },
+    {
+      "id": 835,
+      "eo": "Operacio",
+      "fr": "Operation (surgical / military)",
+      "lessonId": 79,
+      "category": "Name"
+    },
+    {
+      "id": 836,
+      "eo": "Ora",
+      "fr": "Made of gold / Golden",
+      "lessonId": 16,
+      "category": "Adjective"
+    },
+    {
+      "id": 837,
+      "eo": "Ordoni",
+      "fr": "To order",
+      "lessonId": 64,
+      "category": "Verb"
+    },
+    {
+      "id": 838,
+      "eo": "Orelo",
+      "fr": "Ear",
+      "lessonId": 33,
+      "category": "Name"
+    },
+    {
+      "id": 839,
+      "eo": "Paca",
+      "fr": "Peaceful / Pacific",
+      "lessonId": 88,
+      "category": "Adjective"
+    },
+    {
+      "id": 840,
+      "eo": "Pacienco",
+      "fr": "Patience",
+      "lessonId": 86,
+      "category": "Name"
+    },
+    {
+      "id": 841,
+      "eo": "Paciento",
+      "fr": "Patient",
+      "lessonId": 79,
+      "category": "Name"
+    },
+    {
+      "id": 842,
+      "eo": "Paco",
+      "fr": "Peace",
+      "lessonId": 25,
+      "category": "Name"
+    },
+    {
+      "id": 843,
+      "eo": "Pado",
+      "fr": "Path / Trail",
+      "lessonId": 65,
+      "category": "Name"
+    },
+    {
+      "id": 844,
+      "eo": "Pafado",
+      "fr": "Gunfight / Shootout",
+      "lessonId": 53,
+      "category": "Noun (-AD-)"
+    },
+    {
+      "id": 845,
+      "eo": "Pafaĵo",
+      "fr": "Projectile / Ammunition",
+      "lessonId": 78,
+      "category": "Name"
+    },
+    {
+      "id": 846,
+      "eo": "Pafi",
+      "fr": "Pull",
+      "lessonId": 53,
+      "category": "Verb"
+    },
+    {
+      "id": 847,
+      "eo": "Pafilo",
+      "fr": "Firearm / Gun",
+      "lessonId": 69,
+      "category": "Name"
+    },
+    {
+      "id": 848,
+      "eo": "Pafisto",
+      "fr": "Shooter",
+      "lessonId": 78,
+      "category": "Name"
+    },
+    {
+      "id": 849,
+      "eo": "Pafo",
+      "fr": "Gunshot",
+      "lessonId": 53,
+      "category": "Name"
+    },
+    {
+      "id": 850,
+      "eo": "Paĝo",
+      "fr": "Page",
+      "lessonId": 17,
+      "category": "Name"
+    },
+    {
+      "id": 851,
+      "eo": "Palaco",
+      "fr": "Palace",
+      "lessonId": 67,
+      "category": "Name"
+    },
+    {
+      "id": 852,
+      "eo": "Paliĝi",
+      "fr": "To turn pale",
+      "lessonId": 47,
+      "category": "Verb"
+    },
+    {
+      "id": 853,
+      "eo": "Palpeble",
+      "fr": "Palpably",
+      "lessonId": 72,
+      "category": "Adverb"
+    },
+    {
+      "id": 854,
+      "eo": "Pano",
+      "fr": "Bread",
+      "lessonId": 25,
+      "category": "Name"
+    },
+    {
+      "id": 855,
+      "eo": "Papero",
+      "fr": "Paper",
+      "lessonId": 16,
+      "category": "Name"
+    },
+    {
+      "id": 856,
+      "eo": "Parolado",
+      "fr": "Speech",
+      "lessonId": 53,
+      "category": "Noun (-AD-)"
+    },
+    {
+      "id": 857,
+      "eo": "Parolas",
+      "fr": "Speaks",
+      "lessonId": 3,
+      "category": "Verb"
+    },
+    {
+      "id": 858,
+      "eo": "Parolema",
+      "fr": "Talkative",
+      "lessonId": 58,
+      "category": "Adjective"
+    },
+    {
+      "id": 859,
+      "eo": "Parto",
+      "fr": "Part",
+      "lessonId": 39,
+      "category": "Name"
+    },
+    {
+      "id": 860,
+      "eo": "Pasejo",
+      "fr": "Passage",
+      "lessonId": 39,
+      "category": "Name"
+    },
+    {
+      "id": 861,
+      "eo": "Pasi",
+      "fr": "Pass",
+      "lessonId": 33,
+      "category": "Verb"
+    },
+    {
+      "id": 862,
+      "eo": "Pasiĝi",
+      "fr": "To happen",
+      "lessonId": 50,
+      "category": "Verb"
+    },
+    {
+      "id": 863,
+      "eo": "Pasinta",
+      "fr": "Past",
+      "lessonId": 11,
+      "category": "Adjective"
+    },
+    {
+      "id": 864,
+      "eo": "Pasinteco",
+      "fr": "Past",
+      "lessonId": 44,
+      "category": "Name"
+    },
+    {
+      "id": 865,
+      "eo": "Paŝadi",
+      "fr": "To march / To stride (continuous walking)",
+      "lessonId": 65,
+      "category": "Verb"
+    },
+    {
+      "id": 866,
+      "eo": "Paŝado",
+      "fr": "Sound of footsteps / Marching",
+      "lessonId": 68,
+      "category": "Name"
+    },
+    {
+      "id": 867,
+      "eo": "Paŝo",
+      "fr": "Step / Footstep",
+      "lessonId": 25,
+      "category": "Name"
+    },
+    {
+      "id": 868,
+      "eo": "Paŝo",
+      "fr": "Step / Footstep",
+      "lessonId": 48,
+      "category": "Name"
+    },
+    {
+      "id": 869,
+      "eo": "Patro",
+      "fr": "Father",
+      "lessonId": 30,
+      "category": "Name"
+    },
+    {
+      "id": 870,
+      "eo": "Patrujo",
+      "fr": "Homeland / Fatherland",
+      "lessonId": 73,
+      "category": "Name"
+    },
+    {
+      "id": 871,
+      "eo": "Paŭzo",
+      "fr": "Pause / Break",
+      "lessonId": 37,
+      "category": "Name"
+    },
+    {
+      "id": 872,
+      "eo": "Peceto",
+      "fr": "Small piece",
+      "lessonId": 15,
+      "category": "Name"
+    },
+    {
+      "id": 873,
+      "eo": "Pensado",
+      "fr": "Thought / Reflection",
+      "lessonId": 53,
+      "category": "Noun (-AD-)"
+    },
+    {
+      "id": 874,
+      "eo": "Pensas",
+      "fr": "To think",
+      "lessonId": 11,
+      "category": "Verb"
+    },
+    {
+      "id": 875,
+      "eo": "Penso",
+      "fr": "Thought",
+      "lessonId": 53,
+      "category": "Name"
+    },
+    {
+      "id": 876,
+      "eo": "Pentraĵo",
+      "fr": "Painting",
+      "lessonId": 39,
+      "category": "Name"
+    },
+    {
+      "id": 877,
+      "eo": "Pentri",
+      "fr": "Paint",
+      "lessonId": 39,
+      "category": "Verb"
+    },
+    {
+      "id": 878,
+      "eo": "Perfidi",
+      "fr": "To betray",
+      "lessonId": 67,
+      "category": "Verb"
+    },
+    {
+      "id": 879,
+      "eo": "Perfido",
+      "fr": "Betrayal",
+      "lessonId": 67,
+      "category": "Name"
+    },
+    {
+      "id": 880,
+      "eo": "Petas",
+      "fr": "To ask / request",
+      "lessonId": 14,
+      "category": "Verb"
+    },
+    {
+      "id": 881,
+      "eo": "Peza",
+      "fr": "Heavy",
+      "lessonId": 15,
+      "category": "Adjective"
+    },
+    {
+      "id": 882,
+      "eo": "Pezeco",
+      "fr": "Heaviness / Weight",
+      "lessonId": 72,
+      "category": "Name"
+    },
+    {
+      "id": 883,
+      "eo": "Piedon",
+      "fr": "Foot",
+      "lessonId": 32,
+      "category": "Name"
+    },
+    {
+      "id": 884,
+      "eo": "Pinto",
+      "fr": "Tip / Point",
+      "lessonId": 33,
+      "category": "Name"
+    },
+    {
+      "id": 885,
+      "eo": "Placo",
+      "fr": "Square (public)",
+      "lessonId": 90,
+      "category": "Name"
+    },
+    {
+      "id": 886,
+      "eo": "Plafono",
+      "fr": "Ceiling",
+      "lessonId": 68,
+      "category": "Name"
+    },
+    {
+      "id": 887,
+      "eo": "Plankon",
+      "fr": "Floor / Ground",
+      "lessonId": 4,
+      "category": "Name"
+    },
+    {
+      "id": 888,
+      "eo": "Plano",
+      "fr": "Plan",
+      "lessonId": 18,
+      "category": "Name"
+    },
+    {
+      "id": 889,
+      "eo": "Plej",
+      "fr": "The most",
+      "lessonId": 22,
+      "category": "Adverb"
+    },
+    {
+      "id": 890,
+      "eo": "Plena",
+      "fr": "Full",
+      "lessonId": 20,
+      "category": "Adjective"
+    },
+    {
+      "id": 891,
+      "eo": "Plenumi",
+      "fr": "To fulfill / fill",
+      "lessonId": 67,
+      "category": "Verb"
+    },
+    {
+      "id": 892,
+      "eo": "Pli",
+      "fr": "More",
+      "lessonId": 22,
+      "category": "Adverb"
+    },
+    {
+      "id": 893,
+      "eo": "Plori",
+      "fr": "To cry",
+      "lessonId": 44,
+      "category": "Verb"
+    },
+    {
+      "id": 894,
+      "eo": "Plu",
+      "fr": "Anymore / Any longer (duration)",
+      "lessonId": 64,
+      "category": "Adverb"
+    },
+    {
+      "id": 895,
+      "eo": "Plumo",
+      "fr": "Feather / Pen",
+      "lessonId": 46,
+      "category": "Name"
+    },
+    {
+      "id": 896,
+      "eo": "Pluvado",
+      "fr": "Continuous rain / Prolonged downpour",
+      "lessonId": 88,
+      "category": "Name"
+    },
+    {
+      "id": 897,
+      "eo": "Pluvero",
+      "fr": "Raindrop",
+      "lessonId": 60,
+      "category": "Name"
+    },
+    {
+      "id": 898,
+      "eo": "Pluvguto",
+      "fr": "Raindrop",
+      "lessonId": 82,
+      "category": "Name"
+    },
+    {
+      "id": 899,
+      "eo": "Pluvmantelo",
+      "fr": "Raincoat",
+      "lessonId": 88,
+      "category": "Name"
+    },
+    {
+      "id": 900,
+      "eo": "Po",
+      "fr": "Apiece / At the rate of (distributive)",
+      "lessonId": 78,
+      "category": "Preposition"
+    },
+    {
+      "id": 901,
+      "eo": "Policano",
+      "fr": "Police officer",
+      "lessonId": 74,
+      "category": "Name"
+    },
+    {
+      "id": 902,
+      "eo": "Policaŭto",
+      "fr": "Police car",
+      "lessonId": 82,
+      "category": "Name"
+    },
+    {
+      "id": 903,
+      "eo": "Polico",
+      "fr": "Police",
+      "lessonId": 71,
+      "category": "Name"
+    },
+    {
+      "id": 904,
+      "eo": "Polvero",
+      "fr": "Speck of dust",
+      "lessonId": 60,
+      "category": "Name"
+    },
+    {
+      "id": 905,
+      "eo": "Polvo",
+      "fr": "Dust",
+      "lessonId": 44,
+      "category": "Name"
+    },
+    {
+      "id": 906,
+      "eo": "Ponto",
+      "fr": "Bridge",
+      "lessonId": 32,
+      "category": "Name"
+    },
+    {
+      "id": 907,
+      "eo": "Pordego",
+      "fr": "Gate",
+      "lessonId": 18,
+      "category": "Name"
+    },
+    {
+      "id": 908,
+      "eo": "Pordotenilo",
+      "fr": "Door handle",
+      "lessonId": 82,
+      "category": "Name"
+    },
+    {
+      "id": 909,
+      "eo": "Por ke",
+      "fr": "So that / In order that",
+      "lessonId": 31,
+      "category": "Conjunction"
+    },
+    {
+      "id": 910,
+      "eo": "Portas",
+      "fr": "To carry / wear",
+      "lessonId": 18,
+      "category": "Verb"
+    },
+    {
+      "id": 911,
+      "eo": "Portreto",
+      "fr": "Portrait",
+      "lessonId": 55,
+      "category": "Name"
+    },
+    {
+      "id": 912,
+      "eo": "Post",
+      "fr": "After",
+      "lessonId": 41,
+      "category": "Preposition"
+    },
+    {
+      "id": 913,
+      "eo": "Poste",
+      "fr": "After",
+      "lessonId": 11,
+      "category": "Adverb"
+    },
+    {
+      "id": 914,
+      "eo": "Posten",
+      "fr": "Backward / Back",
+      "lessonId": 62,
+      "category": "Adverb"
+    },
+    {
+      "id": 915,
+      "eo": "Post kiam",
+      "fr": "After",
+      "lessonId": 80,
+      "category": "Phrase"
+    },
+    {
+      "id": 916,
+      "eo": "Posttagmezo",
+      "fr": "Afternoon",
+      "lessonId": 41,
+      "category": "Name"
+    },
+    {
+      "id": 917,
+      "eo": "Postuli",
+      "fr": "To demand / To require",
+      "lessonId": 85,
+      "category": "Verb"
+    },
+    {
+      "id": 918,
+      "eo": "Poŝlampo",
+      "fr": "Flashlight",
+      "lessonId": 69,
+      "category": "Name"
+    },
+    {
+      "id": 919,
+      "eo": "Poŝo",
+      "fr": "Pocket",
+      "lessonId": 12,
+      "category": "Name"
+    },
+    {
+      "id": 920,
+      "eo": "Poŝtmarko",
+      "fr": "Postage stamp",
+      "lessonId": 87,
+      "category": "Name"
+    },
+    {
+      "id": 921,
+      "eo": "Poŝto",
+      "fr": "Mail / Post",
+      "lessonId": 87,
+      "category": "Name"
+    },
+    {
+      "id": 922,
+      "eo": "Potenco",
+      "fr": "Power",
+      "lessonId": 27,
+      "category": "Name"
+    },
+    {
+      "id": 923,
+      "eo": "Povo",
+      "fr": "Power",
+      "lessonId": 30,
+      "category": "Name"
+    },
+    {
+      "id": 924,
+      "eo": "Povus",
+      "fr": "Could",
+      "lessonId": 38,
+      "category": "Verb (Cond.)"
+    },
+    {
+      "id": 925,
+      "eo": "Praavo",
+      "fr": "Great-grandfather",
+      "lessonId": 73,
+      "category": "Name"
+    },
+    {
+      "id": 926,
+      "eo": "Prago",
+      "fr": "Prague",
+      "lessonId": 90,
+      "category": "Proper noun"
+    },
+    {
+      "id": 927,
+      "eo": "Pratempo",
+      "fr": "Distant past / Prehistory",
+      "lessonId": 73,
+      "category": "Name"
+    },
+    {
+      "id": 928,
+      "eo": "Prava",
+      "fr": "To be right",
+      "lessonId": 5,
+      "category": "Adjective"
+    },
+    {
+      "id": 929,
+      "eo": "Precipe",
+      "fr": "Especially / Mainly",
+      "lessonId": 86,
+      "category": "Adverb"
+    },
+    {
+      "id": 930,
+      "eo": "Precize",
+      "fr": "Precisely",
+      "lessonId": 24,
+      "category": "Adverb"
+    },
+    {
+      "id": 931,
+      "eo": "Preferi",
+      "fr": "Prefer",
+      "lessonId": 32,
+      "category": "Verb"
+    },
+    {
+      "id": 932,
+      "eo": "Preĝejo",
+      "fr": "Church",
+      "lessonId": 74,
+      "category": "Name"
+    },
+    {
+      "id": 933,
+      "eo": "Premu",
+      "fr": "Press (imperative)",
+      "lessonId": 16,
+      "category": "Verb"
+    },
+    {
+      "id": 934,
+      "eo": "Preni",
+      "fr": "To take",
+      "lessonId": 48,
+      "category": "Verb"
+    },
+    {
+      "id": 935,
+      "eo": "Prenis",
+      "fr": "Took (past)",
+      "lessonId": 11,
+      "category": "Verb"
+    },
+    {
+      "id": 936,
+      "eo": "Preskaŭ",
+      "fr": "Almost",
+      "lessonId": 25,
+      "category": "Adverb"
+    },
+    {
+      "id": 937,
+      "eo": "Preta",
+      "fr": "Ready",
+      "lessonId": 3,
+      "category": "Adjective"
+    },
+    {
+      "id": 938,
+      "eo": "Preteksto",
+      "fr": "Pretext / Excuse",
+      "lessonId": 81,
+      "category": "Name"
+    },
+    {
+      "id": 939,
+      "eo": "Pri",
+      "fr": "About / Concerning",
+      "lessonId": 39,
+      "category": "Preposition"
+    },
+    {
+      "id": 940,
+      "eo": "Pridemandi",
+      "fr": "To interrogate / Question",
+      "lessonId": 76,
+      "category": "Verb"
+    },
+    {
+      "id": 941,
+      "eo": "Princino",
+      "fr": "Princess",
+      "lessonId": 36,
+      "category": "Name"
+    },
+    {
+      "id": 942,
+      "eo": "Printempo",
+      "fr": "Spring",
+      "lessonId": 43,
+      "category": "Name"
+    },
+    {
+      "id": 943,
+      "eo": "Priskribo",
+      "fr": "Description",
+      "lessonId": 40,
+      "category": "Name"
+    },
+    {
+      "id": 944,
+      "eo": "Profitegulo",
+      "fr": "Big profiteer",
+      "lessonId": 82,
+      "category": "Name"
+    },
+    {
+      "id": 945,
+      "eo": "Proksimiĝi",
+      "fr": "To approach",
+      "lessonId": 48,
+      "category": "Verb"
+    },
+    {
+      "id": 946,
+      "eo": "Proksimume",
+      "fr": "Around / Approximately",
+      "lessonId": 29,
+      "category": "Adverb"
+    },
+    {
+      "id": 947,
+      "eo": "Prokuroro",
+      "fr": "Prosecutor",
+      "lessonId": 85,
+      "category": "Name"
+    },
+    {
+      "id": 948,
+      "eo": "Propra",
+      "fr": "Clean",
+      "lessonId": 30,
+      "category": "Adjective"
+    },
+    {
+      "id": 949,
+      "eo": "Protekto",
+      "fr": "Protection / Cover",
+      "lessonId": 83,
+      "category": "Name"
+    },
+    {
+      "id": 950,
+      "eo": "Pro tio, ke",
+      "fr": "Because / Due to the fact that",
+      "lessonId": 71,
+      "category": "Conjunctive phrase"
+    },
+    {
+      "id": 951,
+      "eo": "Protokolo",
+      "fr": "Police report / Official record",
+      "lessonId": 76,
+      "category": "Name"
+    },
+    {
+      "id": 952,
+      "eo": "Proverbo",
+      "fr": "Proverb",
+      "lessonId": 88,
+      "category": "Name"
+    },
+    {
+      "id": 953,
+      "eo": "Provos",
+      "fr": "To try",
+      "lessonId": 13,
+      "category": "Verb"
+    },
+    {
+      "id": 954,
+      "eo": "Prudenta",
+      "fr": "Careful / Prudent",
+      "lessonId": 31,
+      "category": "Adjective"
+    },
+    {
+      "id": 955,
+      "eo": "Pruvaĵo",
+      "fr": "Piece of evidence / Exhibit",
+      "lessonId": 78,
+      "category": "Name"
+    },
+    {
+      "id": 956,
+      "eo": "Pruvi",
+      "fr": "To prove",
+      "lessonId": 67,
+      "category": "Verb"
+    },
+    {
+      "id": 957,
+      "eo": "Pruvo",
+      "fr": "Proof / Evidence",
+      "lessonId": 67,
+      "category": "Name"
+    },
+    {
+      "id": 958,
+      "eo": "Publiko",
+      "fr": "Audience / Public",
+      "lessonId": 86,
+      "category": "Name"
+    },
+    {
+      "id": 959,
+      "eo": "Pulso",
+      "fr": "Pulse",
+      "lessonId": 79,
+      "category": "Name"
+    },
+    {
+      "id": 960,
+      "eo": "Pulvo",
+      "fr": "Gunpowder",
+      "lessonId": 78,
+      "category": "Name"
+    },
+    {
+      "id": 961,
+      "eo": "Puno",
+      "fr": "Punishment / Penalty",
+      "lessonId": 85,
+      "category": "Name"
+    },
+    {
+      "id": 962,
+      "eo": "Pura",
+      "fr": "Clean",
+      "lessonId": 4,
+      "category": "Adjective"
+    },
+    {
+      "id": 963,
+      "eo": "Purigi",
+      "fr": "To clean",
+      "lessonId": 51,
+      "category": "Verb"
+    },
+    {
+      "id": 964,
+      "eo": "Puŝi",
+      "fr": "To push",
+      "lessonId": 26,
+      "category": "Verb"
+    },
+    {
+      "id": 965,
+      "eo": "Putra",
+      "fr": "Rotten",
+      "lessonId": 32,
+      "category": "Adjective"
+    },
+    {
+      "id": 966,
+      "eo": "Radiko",
+      "fr": "Root (of a word / of a tree)",
+      "lessonId": 89,
+      "category": "Name"
+    },
+    {
+      "id": 967,
+      "eo": "Radio",
+      "fr": "Radio",
+      "lessonId": 13,
+      "category": "Name"
+    },
+    {
+      "id": 968,
+      "eo": "Rajti",
+      "fr": "To have the right to",
+      "lessonId": 75,
+      "category": "Verb"
+    },
+    {
+      "id": 969,
+      "eo": "Rajto(n)",
+      "fr": "Straight / Right",
+      "lessonId": 10,
+      "category": "Name"
+    },
+    {
+      "id": 970,
+      "eo": "Rakontanto",
+      "fr": "Storyteller",
+      "lessonId": 46,
+      "category": "Noun (Participle)"
+    },
+    {
+      "id": 971,
+      "eo": "Rakonti",
+      "fr": "To tell (a story)",
+      "lessonId": 46,
+      "category": "Verb"
+    },
+    {
+      "id": 972,
+      "eo": "Rampi",
+      "fr": "To crawl",
+      "lessonId": 69,
+      "category": "Verb"
+    },
+    {
+      "id": 973,
+      "eo": "Rando",
+      "fr": "Edge / Ledge",
+      "lessonId": 69,
+      "category": "Name"
+    },
+    {
+      "id": 974,
+      "eo": "Rapidaj",
+      "fr": "Fast / Rapid (plural)",
+      "lessonId": 4,
+      "category": "Adjective"
+    },
+    {
+      "id": 975,
+      "eo": "Rapidigi",
+      "fr": "To speed up / accelerate",
+      "lessonId": 51,
+      "category": "Verb"
+    },
+    {
+      "id": 976,
+      "eo": "Reala",
+      "fr": "Real",
+      "lessonId": 72,
+      "category": "Adjective"
+    },
+    {
+      "id": 977,
+      "eo": "Rebrili",
+      "fr": "To reflect",
+      "lessonId": 52,
+      "category": "Verb"
+    },
+    {
+      "id": 978,
+      "eo": "Redoni",
+      "fr": "To give back / return",
+      "lessonId": 52,
+      "category": "Verb"
+    },
+    {
+      "id": 979,
+      "eo": "Reflekto",
+      "fr": "Reflection",
+      "lessonId": 36,
+      "category": "Name"
+    },
+    {
+      "id": 980,
+      "eo": "Regulo",
+      "fr": "Rule / Regulation",
+      "lessonId": 86,
+      "category": "Name"
+    },
+    {
+      "id": 981,
+      "eo": "Reiri",
+      "fr": "To go back / return",
+      "lessonId": 52,
+      "category": "Verb"
+    },
+    {
+      "id": 982,
+      "eo": "Rekompenco",
+      "fr": "Reward",
+      "lessonId": 86,
+      "category": "Name"
+    },
+    {
+      "id": 983,
+      "eo": "Rekta",
+      "fr": "Straight / Direct",
+      "lessonId": 29,
+      "category": "Adjective"
+    },
+    {
+      "id": 984,
+      "eo": "Rekte",
+      "fr": "Directly",
+      "lessonId": 61,
+      "category": "Adverb"
+    },
+    {
+      "id": 985,
+      "eo": "Relegadi",
+      "fr": "To reread repeatedly / regularly",
+      "lessonId": 88,
+      "category": "Verb"
+    },
+    {
+      "id": 986,
+      "eo": "Relegi",
+      "fr": "To reread",
+      "lessonId": 52,
+      "category": "Verb"
+    },
+    {
+      "id": 987,
+      "eo": "Relikvujo",
+      "fr": "Reliquary",
+      "lessonId": 74,
+      "category": "Name"
+    },
+    {
+      "id": 988,
+      "eo": "Remi",
+      "fr": "To row",
+      "lessonId": 64,
+      "category": "Verb"
+    },
+    {
+      "id": 989,
+      "eo": "Renaskiĝi",
+      "fr": "To be reborn",
+      "lessonId": 52,
+      "category": "Verb"
+    },
+    {
+      "id": 990,
+      "eo": "Renkonti",
+      "fr": "To meet",
+      "lessonId": 52,
+      "category": "Verb"
+    },
+    {
+      "id": 991,
+      "eo": "Resaniĝi",
+      "fr": "To recover / heal (Intr.)",
+      "lessonId": 50,
+      "category": "Verb"
+    },
+    {
+      "id": 992,
+      "eo": "Resaniĝo",
+      "fr": "Recovery / Healing",
+      "lessonId": 79,
+      "category": "Name"
+    },
+    {
+      "id": 993,
+      "eo": "Respondi",
+      "fr": "To answer",
+      "lessonId": 27,
+      "category": "Verb"
+    },
+    {
+      "id": 994,
+      "eo": "Resti",
+      "fr": "To stay",
+      "lessonId": 26,
+      "category": "Verb"
+    },
+    {
+      "id": 995,
+      "eo": "Reto",
+      "fr": "Net / Network",
+      "lessonId": 68,
+      "category": "Name"
+    },
+    {
+      "id": 996,
+      "eo": "Reveni",
+      "fr": "To come back / return",
+      "lessonId": 52,
+      "category": "Verb"
+    },
+    {
+      "id": 997,
+      "eo": "Revidi",
+      "fr": "To see again",
+      "lessonId": 52,
+      "category": "Verb"
+    },
+    {
+      "id": 998,
+      "eo": "Revolvero",
+      "fr": "Revolver",
+      "lessonId": 24,
+      "category": "Name"
+    },
+    {
+      "id": 999,
+      "eo": "Riĉulo",
+      "fr": "Rich (person)",
+      "lessonId": 17,
+      "category": "Name"
+    },
+    {
+      "id": 1000,
+      "eo": "Ridar",
+      "fr": "To laugh",
+      "lessonId": 20,
+      "category": "Verb"
+    },
+    {
+      "id": 1001,
+      "eo": "Ridinda",
+      "fr": "Ridiculous",
+      "lessonId": 23,
+      "category": "Adjective"
+    },
+    {
+      "id": 1002,
+      "eo": "Rifuĝejo",
+      "fr": "Refuge / Hideout",
+      "lessonId": 67,
+      "category": "Name"
+    },
+    {
+      "id": 1003,
+      "eo": "Rifuĝo",
+      "fr": "Shelter / Refuge",
+      "lessonId": 25,
+      "category": "Name"
+    },
+    {
+      "id": 1004,
+      "eo": "Rigardas",
+      "fr": "Looks / Look",
+      "lessonId": 4,
+      "category": "Verb"
+    },
+    {
+      "id": 1005,
+      "eo": "Rigardo",
+      "fr": "Gaze / Look",
+      "lessonId": 40,
+      "category": "Name"
+    },
+    {
+      "id": 1006,
+      "eo": "Rilati (al)",
+      "fr": "To relate to / Concern",
+      "lessonId": 72,
+      "category": "Verb"
+    },
+    {
+      "id": 1007,
+      "eo": "Ripetado",
+      "fr": "Repetition",
+      "lessonId": 37,
+      "category": "Name"
+    },
+    {
+      "id": 1008,
+      "eo": "Ripozo",
+      "fr": "Rest",
+      "lessonId": 88,
+      "category": "Name"
+    },
+    {
+      "id": 1009,
+      "eo": "Riproĉi",
+      "fr": "To reproach / To blame",
+      "lessonId": 81,
+      "category": "Verb"
+    },
+    {
+      "id": 1010,
+      "eo": "Rivero",
+      "fr": "River",
+      "lessonId": 17,
+      "category": "Name"
+    },
+    {
+      "id": 1011,
+      "eo": "Robo",
+      "fr": "Dress",
+      "lessonId": 36,
+      "category": "Name"
+    },
+    {
+      "id": 1012,
+      "eo": "Roko",
+      "fr": "Rock",
+      "lessonId": 64,
+      "category": "Name"
+    },
+    {
+      "id": 1013,
+      "eo": "Rompi",
+      "fr": "To break",
+      "lessonId": 45,
+      "category": "Verb"
+    },
+    {
+      "id": 1014,
+      "eo": "Rompiĝas",
+      "fr": "To break (intr.)",
+      "lessonId": 32,
+      "category": "Verb"
+    },
+    {
+      "id": 1015,
+      "eo": "Rompita",
+      "fr": "Broken",
+      "lessonId": 45,
+      "category": "Adjective (Past Part.)"
+    },
+    {
+      "id": 1016,
+      "eo": "Ronda",
+      "fr": "Round",
+      "lessonId": 71,
+      "category": "Adjective"
+    },
+    {
+      "id": 1017,
+      "eo": "Ruĝa",
+      "fr": "Red",
+      "lessonId": 50,
+      "category": "Adjective"
+    },
+    {
+      "id": 1018,
+      "eo": "Ruĝiĝi",
+      "fr": "To blush / turn red",
+      "lessonId": 50,
+      "category": "Verb"
+    },
+    {
+      "id": 1019,
+      "eo": "Rustita",
+      "fr": "Rusted",
+      "lessonId": 66,
+      "category": "Adjective"
+    },
+    {
+      "id": 1020,
+      "eo": "Sabato",
+      "fr": "Saturday",
+      "lessonId": 43,
+      "category": "Name"
+    },
+    {
+      "id": 1021,
+      "eo": "Sablo",
+      "fr": "Sand",
+      "lessonId": 45,
+      "category": "Name"
+    },
+    {
+      "id": 1022,
+      "eo": "Sablohorloĝo",
+      "fr": "Hourglass",
+      "lessonId": 45,
+      "category": "Name"
+    },
+    {
+      "id": 1023,
+      "eo": "Saĝa",
+      "fr": "Wise",
+      "lessonId": 20,
+      "category": "Adjective"
+    },
+    {
+      "id": 1024,
+      "eo": "Saĝo",
+      "fr": "Wisdom",
+      "lessonId": 38,
+      "category": "Name"
+    },
+    {
+      "id": 1025,
+      "eo": "Sako",
+      "fr": "Bag",
+      "lessonId": 18,
+      "category": "Name"
+    },
+    {
+      "id": 1026,
+      "eo": "Sakstrato",
+      "fr": "Dead end",
+      "lessonId": 54,
+      "category": "Name"
+    },
+    {
+      "id": 1027,
+      "eo": "Saleta",
+      "fr": "Salty",
+      "lessonId": 61,
+      "category": "Adjective"
+    },
+    {
+      "id": 1028,
+      "eo": "Saloni",
+      "fr": "To jump",
+      "lessonId": 19,
+      "category": "Verb"
+    },
+    {
+      "id": 1029,
+      "eo": "Salono",
+      "fr": "Living room / Drawing room",
+      "lessonId": 4,
+      "category": "Name"
+    },
+    {
+      "id": 1030,
+      "eo": "Salti",
+      "fr": "To jump",
+      "lessonId": 48,
+      "category": "Verb"
+    },
+    {
+      "id": 1031,
+      "eo": "Saluti",
+      "fr": "To greet",
+      "lessonId": 87,
+      "category": "Verb"
+    },
+    {
+      "id": 1032,
+      "eo": "Saluton",
+      "fr": "Hello / Hi",
+      "lessonId": 1,
+      "category": "Greeting"
+    },
+    {
+      "id": 1033,
+      "eo": "Sama",
+      "fr": "Same / Identical",
+      "lessonId": 71,
+      "category": "Adjective"
+    },
+    {
+      "id": 1034,
+      "eo": "Samtempe",
+      "fr": "At the same time",
+      "lessonId": 48,
+      "category": "Adverb"
+    },
+    {
+      "id": 1035,
+      "eo": "Sangi",
+      "fr": "To bleed",
+      "lessonId": 75,
+      "category": "Verb"
+    },
+    {
+      "id": 1036,
+      "eo": "Sangmakulo",
+      "fr": "Bloodstain",
+      "lessonId": 82,
+      "category": "Name"
+    },
+    {
+      "id": 1037,
+      "eo": "Sango",
+      "fr": "Blood",
+      "lessonId": 46,
+      "category": "Name"
+    },
+    {
+      "id": 1038,
+      "eo": "Sanigi",
+      "fr": "To heal / cure (Tr.)",
+      "lessonId": 51,
+      "category": "Verb"
+    },
+    {
+      "id": 1039,
+      "eo": "Sankta",
+      "fr": "Sacred / Holy",
+      "lessonId": 74,
+      "category": "Adjective"
+    },
+    {
+      "id": 1040,
+      "eo": "Savi",
+      "fr": "To save / To rescue",
+      "lessonId": 64,
+      "category": "Verb"
+    },
+    {
+      "id": 1041,
+      "eo": "Saviĝi",
+      "fr": "To escape / Get away",
+      "lessonId": 68,
+      "category": "Verb"
+    },
+    {
+      "id": 1042,
+      "eo": "Savita",
+      "fr": "Saved / Rescued",
+      "lessonId": 75,
+      "category": "Adjective"
+    },
+    {
+      "id": 1043,
+      "eo": "Sciigi",
+      "fr": "To announce / To make known",
+      "lessonId": 86,
+      "category": "Verb"
+    },
+    {
+      "id": 1044,
+      "eo": "Scio",
+      "fr": "Knowledge (Noun)",
+      "lessonId": 38,
+      "category": "Name"
+    },
+    {
+      "id": 1045,
+      "eo": "Scios",
+      "fr": "Will know (future)",
+      "lessonId": 12,
+      "category": "Verb"
+    },
+    {
+      "id": 1046,
+      "eo": "Se",
+      "fr": "If",
+      "lessonId": 38,
+      "category": "Conjunction"
+    },
+    {
+      "id": 1047,
+      "eo": "Seĝo(n)",
+      "fr": "Chair",
+      "lessonId": 9,
+      "category": "Name"
+    },
+    {
+      "id": 1048,
+      "eo": "Seka",
+      "fr": "Dry",
+      "lessonId": 25,
+      "category": "Adjective"
+    },
+    {
+      "id": 1049,
+      "eo": "Sekreta(j)(n)",
+      "fr": "Secret",
+      "lessonId": 10,
+      "category": "Adjective"
+    },
+    {
+      "id": 1050,
+      "eo": "Sekreto",
+      "fr": "Secret (Noun)",
+      "lessonId": 40,
+      "category": "Name"
+    },
+    {
+      "id": 1051,
+      "eo": "Sekundo",
+      "fr": "Second",
+      "lessonId": 41,
+      "category": "Name"
+    },
+    {
+      "id": 1052,
+      "eo": "Sekura",
+      "fr": "Safe / Sure",
+      "lessonId": 5,
+      "category": "Adjective"
+    },
+    {
+      "id": 1053,
+      "eo": "Sekure",
+      "fr": "Safely / Securely",
+      "lessonId": 69,
+      "category": "Adverb"
+    },
+    {
+      "id": 1054,
+      "eo": "Sekureco",
+      "fr": "Security / Safety",
+      "lessonId": 86,
+      "category": "Name"
+    },
+    {
+      "id": 1055,
+      "eo": "Sekvi",
+      "fr": "Follow",
+      "lessonId": 48,
+      "category": "Verb"
+    },
+    {
+      "id": 1056,
+      "eo": "Sekvi",
+      "fr": "Follow",
+      "lessonId": 31,
+      "category": "Verb"
+    },
+    {
+      "id": 1057,
+      "eo": "Semajno",
+      "fr": "Week",
+      "lessonId": 43,
+      "category": "Name"
+    },
+    {
+      "id": 1058,
+      "eo": "Sen",
+      "fr": "Without",
+      "lessonId": 74,
+      "category": "Preposition"
+    },
+    {
+      "id": 1059,
+      "eo": "Senarmigi",
+      "fr": "To disarm",
+      "lessonId": 83,
+      "category": "Verb"
+    },
+    {
+      "id": 1060,
+      "eo": "Sendi",
+      "fr": "To send",
+      "lessonId": 47,
+      "category": "Verb"
+    },
+    {
+      "id": 1061,
+      "eo": "Sendilo",
+      "fr": "Transmitter",
+      "lessonId": 71,
+      "category": "Name"
+    },
+    {
+      "id": 1062,
+      "eo": "Sendito",
+      "fr": "Sent",
+      "lessonId": 47,
+      "category": "Noun (Participle)"
+    },
+    {
+      "id": 1063,
+      "eo": "Senespera",
+      "fr": "Desperate / Hopeless",
+      "lessonId": 67,
+      "category": "Adjective"
+    },
+    {
+      "id": 1064,
+      "eo": "Senfina",
+      "fr": "Endless",
+      "lessonId": 37,
+      "category": "Adjective"
+    },
+    {
+      "id": 1065,
+      "eo": "Senkulpa",
+      "fr": "Innocent",
+      "lessonId": 9,
+      "category": "Adjective"
+    },
+    {
+      "id": 1066,
+      "eo": "Senkulpeco",
+      "fr": "Innocence",
+      "lessonId": 80,
+      "category": "Name"
+    },
+    {
+      "id": 1067,
+      "eo": "Senkuraĝa",
+      "fr": "Without courage / Discouraged",
+      "lessonId": 67,
+      "category": "Adjective"
+    },
+    {
+      "id": 1068,
+      "eo": "Senluma",
+      "fr": "Without light / Dark",
+      "lessonId": 89,
+      "category": "Adjective"
+    },
+    {
+      "id": 1069,
+      "eo": "Senmaskigi",
+      "fr": "To unmask",
+      "lessonId": 81,
+      "category": "Verb"
+    },
+    {
+      "id": 1070,
+      "eo": "Senpage",
+      "fr": "For free / Free of charge",
+      "lessonId": 29,
+      "category": "Adverb"
+    },
+    {
+      "id": 1071,
+      "eo": "Sentaŭga",
+      "fr": "Useless / Good for nothing",
+      "lessonId": 66,
+      "category": "Adjective"
+    },
+    {
+      "id": 1072,
+      "eo": "Sep",
+      "fr": "Seven",
+      "lessonId": 7,
+      "category": "Number"
+    },
+    {
+      "id": 1073,
+      "eo": "Septembro",
+      "fr": "September",
+      "lessonId": 43,
+      "category": "Name"
+    },
+    {
+      "id": 1074,
+      "eo": "Serĉas",
+      "fr": "Searches / Looks for",
+      "lessonId": 4,
+      "category": "Verb"
+    },
+    {
+      "id": 1075,
+      "eo": "Serĉinda",
+      "fr": "Worth seeking",
+      "lessonId": 57,
+      "category": "Adjective"
+    },
+    {
+      "id": 1076,
+      "eo": "Seruro",
+      "fr": "Lock",
+      "lessonId": 22,
+      "category": "Name"
+    },
+    {
+      "id": 1077,
+      "eo": "Servisto",
+      "fr": "Servant",
+      "lessonId": 17,
+      "category": "Name"
+    },
+    {
+      "id": 1078,
+      "eo": "Ses",
+      "fr": "Six",
+      "lessonId": 6,
+      "category": "Number"
+    },
+    {
+      "id": 1079,
+      "eo": "Severa",
+      "fr": "Stern / Severe",
+      "lessonId": 26,
+      "category": "Adjective"
+    },
+    {
+      "id": 1080,
+      "eo": "Sezono",
+      "fr": "Season",
+      "lessonId": 43,
+      "category": "Name"
+    },
+    {
+      "id": 1081,
+      "eo": "Sia",
+      "fr": "His / Her / Its / Their (reflexive)",
+      "lessonId": 32,
+      "category": "Adjective"
+    },
+    {
+      "id": 1082,
+      "eo": "Sidos",
+      "fr": "To sit / be seated",
+      "lessonId": 11,
+      "category": "Verb"
+    },
+    {
+      "id": 1083,
+      "eo": "Sigeli",
+      "fr": "To seal",
+      "lessonId": 76,
+      "category": "Verb"
+    },
+    {
+      "id": 1084,
+      "eo": "Sigelilo",
+      "fr": "Seal / Stamp",
+      "lessonId": 74,
+      "category": "Name"
+    },
+    {
+      "id": 1085,
+      "eo": "Sigelita",
+      "fr": "Sealed",
+      "lessonId": 74,
+      "category": "Adjective"
+    },
+    {
+      "id": 1086,
+      "eo": "Signalo",
+      "fr": "Signal",
+      "lessonId": 71,
+      "category": "Name"
+    },
+    {
+      "id": 1087,
+      "eo": "Signifi",
+      "fr": "Mean / Signify",
+      "lessonId": 30,
+      "category": "Verb"
+    },
+    {
+      "id": 1088,
+      "eo": "Signo",
+      "fr": "Sign / Mark",
+      "lessonId": 62,
+      "category": "Name"
+    },
+    {
+      "id": 1089,
+      "eo": "Silenta",
+      "fr": "Silent",
+      "lessonId": 31,
+      "category": "Adjective"
+    },
+    {
+      "id": 1090,
+      "eo": "Silentis",
+      "fr": "Fell silent (past)",
+      "lessonId": 11,
+      "category": "Verb"
+    },
+    {
+      "id": 1091,
+      "eo": "Silento",
+      "fr": "Silence",
+      "lessonId": 38,
+      "category": "Name"
+    },
+    {
+      "id": 1092,
+      "eo": "Simila",
+      "fr": "Similar",
+      "lessonId": 14,
+      "category": "Adjective"
+    },
+    {
+      "id": 1093,
+      "eo": "Simple",
+      "fr": "Simply",
+      "lessonId": 26,
+      "category": "Adverb"
+    },
+    {
+      "id": 1094,
+      "eo": "Simptomo",
+      "fr": "Symptom",
+      "lessonId": 79,
+      "category": "Name"
+    },
+    {
+      "id": 1095,
+      "eo": "Sincera",
+      "fr": "Sincere",
+      "lessonId": 87,
+      "category": "Adjective"
+    },
+    {
+      "id": 1096,
+      "eo": "Singarda",
+      "fr": "Careful / Prudent",
+      "lessonId": 19,
+      "category": "Adjective"
+    },
+    {
+      "id": 1097,
+      "eo": "Singardema",
+      "fr": "Careful / Prudent",
+      "lessonId": 58,
+      "category": "Adjective"
+    },
+    {
+      "id": 1098,
+      "eo": "Sireno",
+      "fr": "Siren",
+      "lessonId": 73,
+      "category": "Name"
+    },
+    {
+      "id": 1099,
+      "eo": "Siringo",
+      "fr": "Syringe",
+      "lessonId": 79,
+      "category": "Name"
+    },
+    {
+      "id": 1100,
+      "eo": "Si (Sin)",
+      "fr": "Oneself / Himself / Herself / Themselves",
+      "lessonId": 32,
+      "category": "Pronoun"
+    },
+    {
+      "id": 1101,
+      "eo": "Sistemo",
+      "fr": "System",
+      "lessonId": 89,
+      "category": "Name"
+    },
+    {
+      "id": 1102,
+      "eo": "Skatolo(j)(n)",
+      "fr": "Box",
+      "lessonId": 13,
+      "category": "Name"
+    },
+    {
+      "id": 1103,
+      "eo": "Skribaĉo",
+      "fr": "Scribble",
+      "lessonId": 67,
+      "category": "Name"
+    },
+    {
+      "id": 1104,
+      "eo": "Skribaĵo",
+      "fr": "Inscription",
+      "lessonId": 58,
+      "category": "Name"
+    },
+    {
+      "id": 1105,
+      "eo": "Skribaĵo",
+      "fr": "Inscription",
+      "lessonId": 34,
+      "category": "Name"
+    },
+    {
+      "id": 1106,
+      "eo": "Skribo",
+      "fr": "Writing",
+      "lessonId": 30,
+      "category": "Name"
+    },
+    {
+      "id": 1107,
+      "eo": "Skribotablo",
+      "fr": "Desk (piece of furniture)",
+      "lessonId": 46,
+      "category": "Name"
+    },
+    {
+      "id": 1108,
+      "eo": "Skui",
+      "fr": "To shake",
+      "lessonId": 90,
+      "category": "Verb"
+    },
+    {
+      "id": 1109,
+      "eo": "Smeraldo",
+      "fr": "Emerald",
+      "lessonId": 1,
+      "category": "Name"
+    },
+    {
+      "id": 1110,
+      "eo": "Sojlo",
+      "fr": "Threshold",
+      "lessonId": 72,
+      "category": "Name"
+    },
+    {
+      "id": 1111,
+      "eo": "Sola(j)",
+      "fr": "Alone",
+      "lessonId": 14,
+      "category": "Adjective"
+    },
+    {
+      "id": 1112,
+      "eo": "Solena",
+      "fr": "Solemn",
+      "lessonId": 86,
+      "category": "Adjective"
+    },
+    {
+      "id": 1113,
+      "eo": "Solida",
+      "fr": "Solid / Sturdy",
+      "lessonId": 32,
+      "category": "Adjective"
+    },
+    {
+      "id": 1114,
+      "eo": "Solvi",
+      "fr": "To solve (a mystery/puzzle)",
+      "lessonId": 81,
+      "category": "Verb"
+    },
+    {
+      "id": 1115,
+      "eo": "Somero",
+      "fr": "Summer",
+      "lessonId": 43,
+      "category": "Name"
+    },
+    {
+      "id": 1116,
+      "eo": "Sonĝi",
+      "fr": "Dream",
+      "lessonId": 33,
+      "category": "Verb"
+    },
+    {
+      "id": 1117,
+      "eo": "Sono",
+      "fr": "Sound",
+      "lessonId": 44,
+      "category": "Name"
+    },
+    {
+      "id": 1118,
+      "eo": "Sonori",
+      "fr": "To ring / To resound",
+      "lessonId": 90,
+      "category": "Verb"
+    },
+    {
+      "id": 1119,
+      "eo": "Speguli",
+      "fr": "To reflect / Mirror",
+      "lessonId": 72,
+      "category": "Verb"
+    },
+    {
+      "id": 1120,
+      "eo": "Spegulo",
+      "fr": "Mirror",
+      "lessonId": 36,
+      "category": "Name"
+    },
+    {
+      "id": 1121,
+      "eo": "Spioni",
+      "fr": "To spy",
+      "lessonId": 69,
+      "category": "Verb"
+    },
+    {
+      "id": 1122,
+      "eo": "Spirado",
+      "fr": "Breathing",
+      "lessonId": 53,
+      "category": "Noun (-AD-)"
+    },
+    {
+      "id": 1123,
+      "eo": "Spiri",
+      "fr": "Breathe",
+      "lessonId": 48,
+      "category": "Verb"
+    },
+    {
+      "id": 1124,
+      "eo": "Spiri",
+      "fr": "Breathe",
+      "lessonId": 24,
+      "category": "Verb"
+    },
+    {
+      "id": 1125,
+      "eo": "Splenda",
+      "fr": "Splendid / Magnificent",
+      "lessonId": 75,
+      "category": "Adjective"
+    },
+    {
+      "id": 1126,
+      "eo": "Spuri",
+      "fr": "To trace / To track / To follow the trail",
+      "lessonId": 78,
+      "category": "Verb"
+    },
+    {
+      "id": 1127,
+      "eo": "Spuro(j)(n)",
+      "fr": "Trace / Track",
+      "lessonId": 11,
+      "category": "Name"
+    },
+    {
+      "id": 1128,
+      "eo": "Stari",
+      "fr": "Stand",
+      "lessonId": 31,
+      "category": "Verb"
+    },
+    {
+      "id": 1129,
+      "eo": "Stariĝi",
+      "fr": "To stand up / To get up",
+      "lessonId": 82,
+      "category": "Verb"
+    },
+    {
+      "id": 1130,
+      "eo": "Statuo",
+      "fr": "Statue",
+      "lessonId": 45,
+      "category": "Name"
+    },
+    {
+      "id": 1131,
+      "eo": "Stelaro",
+      "fr": "Constellation / Starry sky",
+      "lessonId": 64,
+      "category": "Name"
+    },
+    {
+      "id": 1132,
+      "eo": "Stelo",
+      "fr": "Star",
+      "lessonId": 12,
+      "category": "Name"
+    },
+    {
+      "id": 1133,
+      "eo": "Stipendio",
+      "fr": "Scholarship / Study grant",
+      "lessonId": 87,
+      "category": "Name"
+    },
+    {
+      "id": 1134,
+      "eo": "Stranga(j)",
+      "fr": "Strange",
+      "lessonId": 6,
+      "category": "Adjective"
+    },
+    {
+      "id": 1135,
+      "eo": "Stratangulo",
+      "fr": "Street corner",
+      "lessonId": 82,
+      "category": "Name"
+    },
+    {
+      "id": 1136,
+      "eo": "Studinda",
+      "fr": "Worth studying",
+      "lessonId": 57,
+      "category": "Adjective"
+    },
+    {
+      "id": 1137,
+      "eo": "Sub",
+      "fr": "Under",
+      "lessonId": 16,
+      "category": "Preposition"
+    },
+    {
+      "id": 1138,
+      "eo": "Subite",
+      "fr": "Suddenly",
+      "lessonId": 32,
+      "category": "Adverb"
+    },
+    {
+      "id": 1139,
+      "eo": "Subskribi",
+      "fr": "To sign",
+      "lessonId": 80,
+      "category": "Verb"
+    },
+    {
+      "id": 1140,
+      "eo": "Subskribo",
+      "fr": "Signature",
+      "lessonId": 80,
+      "category": "Name"
+    },
+    {
+      "id": 1141,
+      "eo": "Subteni",
+      "fr": "To support / To back",
+      "lessonId": 87,
+      "category": "Verb"
+    },
+    {
+      "id": 1142,
+      "eo": "Subtera",
+      "fr": "Underground / Subterranean",
+      "lessonId": 67,
+      "category": "Adjective"
+    },
+    {
+      "id": 1143,
+      "eo": "Suferi",
+      "fr": "To suffer",
+      "lessonId": 51,
+      "category": "Verb"
+    },
+    {
+      "id": 1144,
+      "eo": "Suferigi",
+      "fr": "To make suffer",
+      "lessonId": 51,
+      "category": "Verb"
+    },
+    {
+      "id": 1145,
+      "eo": "Sufiĉe (da)",
+      "fr": "Enough",
+      "lessonId": 29,
+      "category": "Adverb"
+    },
+    {
+      "id": 1146,
+      "eo": "Sukcesi",
+      "fr": "Succeed",
+      "lessonId": 33,
+      "category": "Verb"
+    },
+    {
+      "id": 1147,
+      "eo": "Sukceso",
+      "fr": "Success",
+      "lessonId": 66,
+      "category": "Name"
+    },
+    {
+      "id": 1148,
+      "eo": "Suno",
+      "fr": "Sun",
+      "lessonId": 88,
+      "category": "Name"
+    },
+    {
+      "id": 1149,
+      "eo": "Super",
+      "fr": "Above / Over",
+      "lessonId": 16,
+      "category": "Preposition"
+    },
+    {
+      "id": 1150,
+      "eo": "Supren",
+      "fr": "Upward / Up",
+      "lessonId": 62,
+      "category": "Adverb"
+    },
+    {
+      "id": 1151,
+      "eo": "Sur",
+      "fr": "On",
+      "lessonId": 5,
+      "category": "Preposition"
+    },
+    {
+      "id": 1152,
+      "eo": "Suspektato",
+      "fr": "Suspect (suspected person)",
+      "lessonId": 76,
+      "category": "Name"
+    },
+    {
+      "id": 1153,
+      "eo": "Suspektinda",
+      "fr": "Suspect",
+      "lessonId": 13,
+      "category": "Adjective"
+    },
+    {
+      "id": 1154,
+      "eo": "Suspekto",
+      "fr": "Suspicion",
+      "lessonId": 11,
+      "category": "Name"
+    },
+    {
+      "id": 1155,
+      "eo": "Svislando",
+      "fr": "Switzerland",
+      "lessonId": 71,
+      "category": "Proper noun"
+    },
+    {
+      "id": 1156,
+      "eo": "Ŝajni",
+      "fr": "To seem",
+      "lessonId": 26,
+      "category": "Verb"
+    },
+    {
+      "id": 1157,
+      "eo": "Ŝajnigi",
+      "fr": "To pretend / Feign",
+      "lessonId": 72,
+      "category": "Verb"
+    },
+    {
+      "id": 1158,
+      "eo": "Ŝanĝi",
+      "fr": "Change",
+      "lessonId": 30,
+      "category": "Verb"
+    },
+    {
+      "id": 1159,
+      "eo": "Ŝanĝiĝi",
+      "fr": "To change (Intr.)",
+      "lessonId": 50,
+      "category": "Verb"
+    },
+    {
+      "id": 1160,
+      "eo": "Ŝanĝo",
+      "fr": "Change",
+      "lessonId": 50,
+      "category": "Name"
+    },
+    {
+      "id": 1161,
+      "eo": "Ŝi",
+      "fr": "She (person)",
+      "lessonId": 2,
+      "category": "Pronoun"
+    },
+    {
+      "id": 1162,
+      "eo": "Ŝildo",
+      "fr": "Shield",
+      "lessonId": 83,
+      "category": "Name"
+    },
+    {
+      "id": 1163,
+      "eo": "Ŝiparo",
+      "fr": "Fleet",
+      "lessonId": 60,
+      "category": "Name"
+    },
+    {
+      "id": 1164,
+      "eo": "Ŝipestro",
+      "fr": "Shipmaster / Ship captain",
+      "lessonId": 73,
+      "category": "Name"
+    },
+    {
+      "id": 1165,
+      "eo": "Ŝipeto",
+      "fr": "Small boat / Rowboat",
+      "lessonId": 62,
+      "category": "Name"
+    },
+    {
+      "id": 1166,
+      "eo": "Ŝipo",
+      "fr": "Ship / Boat",
+      "lessonId": 62,
+      "category": "Name"
+    },
+    {
+      "id": 1167,
+      "eo": "Ŝiri",
+      "fr": "To tear",
+      "lessonId": 54,
+      "category": "Verb"
+    },
+    {
+      "id": 1168,
+      "eo": "Ŝlosila",
+      "fr": "Key",
+      "lessonId": 16,
+      "category": "Name"
+    },
+    {
+      "id": 1169,
+      "eo": "Ŝlosilaro",
+      "fr": "Keyring / Bunch of keys",
+      "lessonId": 60,
+      "category": "Name"
+    },
+    {
+      "id": 1170,
+      "eo": "Ŝlosita",
+      "fr": "Locked",
+      "lessonId": 26,
+      "category": "Adjective"
+    },
+    {
+      "id": 1171,
+      "eo": "Ŝnuro",
+      "fr": "Rope",
+      "lessonId": 32,
+      "category": "Name"
+    },
+    {
+      "id": 1172,
+      "eo": "Ŝranketo",
+      "fr": "Small safe / Small cabinet",
+      "lessonId": 71,
+      "category": "Name"
+    },
+    {
+      "id": 1173,
+      "eo": "Ŝranko",
+      "fr": "Wardrobe / Cabinet",
+      "lessonId": 68,
+      "category": "Name"
+    },
+    {
+      "id": 1174,
+      "eo": "Ŝtala",
+      "fr": "Steel / Made of steel",
+      "lessonId": 71,
+      "category": "Adjective"
+    },
+    {
+      "id": 1175,
+      "eo": "Ŝteli",
+      "fr": "To steal / Rob",
+      "lessonId": 68,
+      "category": "Verb"
+    },
+    {
+      "id": 1176,
+      "eo": "Ŝtelisto",
+      "fr": "Thief",
+      "lessonId": 11,
+      "category": "Name"
+    },
+    {
+      "id": 1177,
+      "eo": "Ŝtelo",
+      "fr": "Theft / Larceny",
+      "lessonId": 68,
+      "category": "Name"
+    },
+    {
+      "id": 1178,
+      "eo": "Ŝtelplano",
+      "fr": "Theft plan",
+      "lessonId": 82,
+      "category": "Name"
+    },
+    {
+      "id": 1179,
+      "eo": "Ŝtoniĝi",
+      "fr": "To turn to stone / Freeze",
+      "lessonId": 75,
+      "category": "Verb"
+    },
+    {
+      "id": 1180,
+      "eo": "Ŝtono",
+      "fr": "Stone",
+      "lessonId": 30,
+      "category": "Name"
+    },
+    {
+      "id": 1181,
+      "eo": "Ŝtormo",
+      "fr": "Storm",
+      "lessonId": 64,
+      "category": "Name"
+    },
+    {
+      "id": 1182,
+      "eo": "Ŝtupareto",
+      "fr": "Small staircase / Stepladder",
+      "lessonId": 74,
+      "category": "Name"
+    },
+    {
+      "id": 1183,
+      "eo": "Ŝtuparo",
+      "fr": "Staircase / Stairs",
+      "lessonId": 19,
+      "category": "Name"
+    },
+    {
+      "id": 1184,
+      "eo": "Ŝtupo",
+      "fr": "Step (of stairs)",
+      "lessonId": 65,
+      "category": "Name"
+    },
+    {
+      "id": 1185,
+      "eo": "Ŝuldo",
+      "fr": "Debt",
+      "lessonId": 80,
+      "category": "Name"
+    },
+    {
+      "id": 1186,
+      "eo": "Ŝultro",
+      "fr": "Shoulder",
+      "lessonId": 47,
+      "category": "Name"
+    },
+    {
+      "id": 1187,
+      "eo": "Ŝviti",
+      "fr": "To sweat",
+      "lessonId": 69,
+      "category": "Verb"
+    },
+    {
+      "id": 1188,
+      "eo": "Tablo",
+      "fr": "Table",
+      "lessonId": 16,
+      "category": "Name"
+    },
+    {
+      "id": 1189,
+      "eo": "Taglibro",
+      "fr": "Diary / Journal",
+      "lessonId": 46,
+      "category": "Name"
+    },
+    {
+      "id": 1190,
+      "eo": "Tagmezo",
+      "fr": "Noon / Midday",
+      "lessonId": 41,
+      "category": "Name"
+    },
+    {
+      "id": 1191,
+      "eo": "Tago",
+      "fr": "Day",
+      "lessonId": 41,
+      "category": "Name"
+    },
+    {
+      "id": 1192,
+      "eo": "Tajdo",
+      "fr": "Tide",
+      "lessonId": 74,
+      "category": "Name"
+    },
+    {
+      "id": 1193,
+      "eo": "Taso",
+      "fr": "Cup",
+      "lessonId": 27,
+      "category": "Name"
+    },
+    {
+      "id": 1194,
+      "eo": "Taŭgi",
+      "fr": "To suit / To be useful for",
+      "lessonId": 88,
+      "category": "Verb"
+    },
+    {
+      "id": 1195,
+      "eo": "Tegmento",
+      "fr": "Roof",
+      "lessonId": 82,
+      "category": "Name"
+    },
+    {
+      "id": 1196,
+      "eo": "Telefona",
+      "fr": "Telephone (adj.)",
+      "lessonId": 80,
+      "category": "Adjective"
+    },
+    {
+      "id": 1197,
+      "eo": "Telefono",
+      "fr": "Telephone",
+      "lessonId": 90,
+      "category": "Name"
+    },
+    {
+      "id": 1198,
+      "eo": "Telero",
+      "fr": "Plate",
+      "lessonId": 19,
+      "category": "Name"
+    },
+    {
+      "id": 1199,
+      "eo": "Temi (pri)",
+      "fr": "To be about / Concern",
+      "lessonId": 68,
+      "category": "Verb"
+    },
+    {
+      "id": 1200,
+      "eo": "Tempo",
+      "fr": "Time",
+      "lessonId": 23,
+      "category": "Name"
+    },
+    {
+      "id": 1201,
+      "eo": "Teni",
+      "fr": "Hold",
+      "lessonId": 32,
+      "category": "Verb"
+    },
+    {
+      "id": 1202,
+      "eo": "Tenilo",
+      "fr": "Handle",
+      "lessonId": 34,
+      "category": "Name"
+    },
+    {
+      "id": 1203,
+      "eo": "Tenilo",
+      "fr": "Handle",
+      "lessonId": 48,
+      "category": "Name"
+    },
+    {
+      "id": 1204,
+      "eo": "Teo",
+      "fr": "Tea",
+      "lessonId": 27,
+      "category": "Name"
+    },
+    {
+      "id": 1205,
+      "eo": "Terura",
+      "fr": "Terrible / Dreadful",
+      "lessonId": 68,
+      "category": "Adjective"
+    },
+    {
+      "id": 1206,
+      "eo": "Tia",
+      "fr": "Such (Quality)",
+      "lessonId": 36,
+      "category": "Adjective (Corr.)"
+    },
+    {
+      "id": 1207,
+      "eo": "Tial",
+      "fr": "That's why / Therefore",
+      "lessonId": 27,
+      "category": "Adverb"
+    },
+    {
+      "id": 1208,
+      "eo": "Tiam",
+      "fr": "Then",
+      "lessonId": 25,
+      "category": "Adverb"
+    },
+    {
+      "id": 1209,
+      "eo": "Tiamaniere",
+      "fr": "In this manner / Like this",
+      "lessonId": 26,
+      "category": "Adverb"
+    },
+    {
+      "id": 1210,
+      "eo": "Tie",
+      "fr": "There",
+      "lessonId": 1,
+      "category": "Adverb"
+    },
+    {
+      "id": 1211,
+      "eo": "Tiel",
+      "fr": "Thus / So",
+      "lessonId": 26,
+      "category": "Adverb"
+    },
+    {
+      "id": 1212,
+      "eo": "Tien",
+      "fr": "Over there (direction)",
+      "lessonId": 62,
+      "category": "Correlative"
+    },
+    {
+      "id": 1213,
+      "eo": "Ties",
+      "fr": "That one's / His / Hers",
+      "lessonId": 30,
+      "category": "Adverb"
+    },
+    {
+      "id": 1214,
+      "eo": "Timiga",
+      "fr": "Frightening",
+      "lessonId": 25,
+      "category": "Adjective"
+    },
+    {
+      "id": 1215,
+      "eo": "Timinda",
+      "fr": "Fearsome",
+      "lessonId": 57,
+      "category": "Adjective"
+    },
+    {
+      "id": 1216,
+      "eo": "Timis",
+      "fr": "Feared (past)",
+      "lessonId": 11,
+      "category": "Verb"
+    },
+    {
+      "id": 1217,
+      "eo": "Timo",
+      "fr": "Fear",
+      "lessonId": 45,
+      "category": "Name"
+    },
+    {
+      "id": 1218,
+      "eo": "Tiom (da)",
+      "fr": "So much",
+      "lessonId": 29,
+      "category": "Correlative"
+    },
+    {
+      "id": 1219,
+      "eo": "Tion",
+      "fr": "That",
+      "lessonId": 6,
+      "category": "Pronoun"
+    },
+    {
+      "id": 1220,
+      "eo": "Tiri",
+      "fr": "Pull",
+      "lessonId": 39,
+      "category": "Verb"
+    },
+    {
+      "id": 1221,
+      "eo": "Tiuj(n)",
+      "fr": "Those / These",
+      "lessonId": 9,
+      "category": "Demonstrative"
+    },
+    {
+      "id": 1222,
+      "eo": "Toksa",
+      "fr": "Toxic",
+      "lessonId": 79,
+      "category": "Adjective"
+    },
+    {
+      "id": 1223,
+      "eo": "Torĉo",
+      "fr": "Torch",
+      "lessonId": 74,
+      "category": "Name"
+    },
+    {
+      "id": 1224,
+      "eo": "Tra",
+      "fr": "Through",
+      "lessonId": 19,
+      "category": "Preposition"
+    },
+    {
+      "id": 1225,
+      "eo": "Trafi",
+      "fr": "To hit / To strike (the target)",
+      "lessonId": 83,
+      "category": "Verb"
+    },
+    {
+      "id": 1226,
+      "eo": "Trajektorio",
+      "fr": "Trajectory",
+      "lessonId": 78,
+      "category": "Name"
+    },
+    {
+      "id": 1227,
+      "eo": "Trajno",
+      "fr": "Train",
+      "lessonId": 90,
+      "category": "Name"
+    },
+    {
+      "id": 1228,
+      "eo": "Tranĉilo",
+      "fr": "Knife",
+      "lessonId": 15,
+      "category": "Name"
+    },
+    {
+      "id": 1229,
+      "eo": "Trankvila",
+      "fr": "Quiet / Calm",
+      "lessonId": 50,
+      "category": "Adjective"
+    },
+    {
+      "id": 1230,
+      "eo": "Trankvileco",
+      "fr": "Tranquility / Serenity",
+      "lessonId": 88,
+      "category": "Name"
+    },
+    {
+      "id": 1231,
+      "eo": "Trans",
+      "fr": "Beyond / Across",
+      "lessonId": 62,
+      "category": "Preposition"
+    },
+    {
+      "id": 1232,
+      "eo": "Transdoni",
+      "fr": "To hand over / To transfer",
+      "lessonId": 80,
+      "category": "Verb"
+    },
+    {
+      "id": 1233,
+      "eo": "Transdono",
+      "fr": "Transfer / Handover",
+      "lessonId": 80,
+      "category": "Name"
+    },
+    {
+      "id": 1234,
+      "eo": "Transiri",
+      "fr": "Cross",
+      "lessonId": 32,
+      "category": "Verb"
+    },
+    {
+      "id": 1235,
+      "eo": "Trapasi",
+      "fr": "Cross",
+      "lessonId": 43,
+      "category": "Verb"
+    },
+    {
+      "id": 1236,
+      "eo": "Tre",
+      "fr": "Very",
+      "lessonId": 2,
+      "category": "Adverb"
+    },
+    {
+      "id": 1237,
+      "eo": "Tremi",
+      "fr": "Tremble",
+      "lessonId": 34,
+      "category": "Verb"
+    },
+    {
+      "id": 1238,
+      "eo": "Tremo",
+      "fr": "Trembling / Shiver",
+      "lessonId": 75,
+      "category": "Name"
+    },
+    {
+      "id": 1239,
+      "eo": "Trezorejo",
+      "fr": "Treasury / Vault",
+      "lessonId": 71,
+      "category": "Name"
+    },
+    {
+      "id": 1240,
+      "eo": "Trezoro",
+      "fr": "Treasure",
+      "lessonId": 16,
+      "category": "Name"
+    },
+    {
+      "id": 1241,
+      "eo": "Tri",
+      "fr": "Three",
+      "lessonId": 3,
+      "category": "Number"
+    },
+    {
+      "id": 1242,
+      "eo": "Tribunalo",
+      "fr": "Court / Tribunal",
+      "lessonId": 76,
+      "category": "Name"
+    },
+    {
+      "id": 1243,
+      "eo": "Trinkaĵo",
+      "fr": "Drink / Beverage",
+      "lessonId": 58,
+      "category": "Name"
+    },
+    {
+      "id": 1244,
+      "eo": "Trinkema",
+      "fr": "Inclined to drink",
+      "lessonId": 58,
+      "category": "Adjective"
+    },
+    {
+      "id": 1245,
+      "eo": "Triobla",
+      "fr": "Triple",
+      "lessonId": 78,
+      "category": "Adjective"
+    },
+    {
+      "id": 1246,
+      "eo": "Triono",
+      "fr": "One third",
+      "lessonId": 78,
+      "category": "Name"
+    },
+    {
+      "id": 1247,
+      "eo": "Tro (da)",
+      "fr": "Too / Too much",
+      "lessonId": 29,
+      "category": "Adverb"
+    },
+    {
+      "id": 1248,
+      "eo": "Trompi",
+      "fr": "To deceive / To trick",
+      "lessonId": 81,
+      "category": "Verb"
+    },
+    {
+      "id": 1249,
+      "eo": "Trompo",
+      "fr": "Deception / Trickery",
+      "lessonId": 81,
+      "category": "Name"
+    },
+    {
+      "id": 1250,
+      "eo": "Trovas",
+      "fr": "Finds",
+      "lessonId": 4,
+      "category": "Verb"
+    },
+    {
+      "id": 1251,
+      "eo": "Troviĝi",
+      "fr": "Be located / Find oneself",
+      "lessonId": 36,
+      "category": "Verb"
+    },
+    {
+      "id": 1252,
+      "eo": "Truo",
+      "fr": "Hole",
+      "lessonId": 14,
+      "category": "Name"
+    },
+    {
+      "id": 1253,
+      "eo": "Tubaro",
+      "fr": "Piping / Network of ducts",
+      "lessonId": 69,
+      "category": "Name"
+    },
+    {
+      "id": 1254,
+      "eo": "Tubo",
+      "fr": "Pipe / Duct",
+      "lessonId": 69,
+      "category": "Name"
+    },
+    {
+      "id": 1255,
+      "eo": "Tuj",
+      "fr": "Right away",
+      "lessonId": 64,
+      "category": "Adverb"
+    },
+    {
+      "id": 1256,
+      "eo": "Tuj kiam",
+      "fr": "As soon as",
+      "lessonId": 80,
+      "category": "Phrase"
+    },
+    {
+      "id": 1257,
+      "eo": "Tunelo",
+      "fr": "Tunnel",
+      "lessonId": 67,
+      "category": "Name"
+    },
+    {
+      "id": 1258,
+      "eo": "Turni",
+      "fr": "To turn",
+      "lessonId": 47,
+      "category": "Verb"
+    },
+    {
+      "id": 1259,
+      "eo": "Turniĝi",
+      "fr": "To turn (oneself)",
+      "lessonId": 48,
+      "category": "Verb"
+    },
+    {
+      "id": 1260,
+      "eo": "Turo",
+      "fr": "Tower",
+      "lessonId": 41,
+      "category": "Name"
+    },
+    {
+      "id": 1261,
+      "eo": "Tusi",
+      "fr": "Touch",
+      "lessonId": 37,
+      "category": "Verb"
+    },
+    {
+      "id": 1262,
+      "eo": "Tute",
+      "fr": "Completely",
+      "lessonId": 8,
+      "category": "Adverb"
+    },
+    {
+      "id": 1263,
+      "eo": "Uniformo",
+      "fr": "Uniform",
+      "lessonId": 36,
+      "category": "Name"
+    },
+    {
+      "id": 1264,
+      "eo": "Universala",
+      "fr": "Universal",
+      "lessonId": 89,
+      "category": "Adjective"
+    },
+    {
+      "id": 1265,
+      "eo": "Unu",
+      "fr": "One",
+      "lessonId": 1,
+      "category": "Number"
+    },
+    {
+      "id": 1266,
+      "eo": "Unua",
+      "fr": "First",
+      "lessonId": 4,
+      "category": "Adjective"
+    },
+    {
+      "id": 1267,
+      "eo": "Unue",
+      "fr": "Firstly",
+      "lessonId": 32,
+      "category": "Adverb"
+    },
+    {
+      "id": 1268,
+      "eo": "Urbo",
+      "fr": "City",
+      "lessonId": 17,
+      "category": "Name"
+    },
+    {
+      "id": 1269,
+      "eo": "Urĝa",
+      "fr": "Urgent",
+      "lessonId": 71,
+      "category": "Adjective"
+    },
+    {
+      "id": 1270,
+      "eo": "Utila",
+      "fr": "Useful",
+      "lessonId": 22,
+      "category": "Adjective"
+    },
+    {
+      "id": 1271,
+      "eo": "Uzebla",
+      "fr": "Usable",
+      "lessonId": 57,
+      "category": "Adjective"
+    },
+    {
+      "id": 1272,
+      "eo": "Valizo",
+      "fr": "Suitcase",
+      "lessonId": 90,
+      "category": "Name"
+    },
+    {
+      "id": 1273,
+      "eo": "Valora",
+      "fr": "Precious / Valuable",
+      "lessonId": 66,
+      "category": "Adjective"
+    },
+    {
+      "id": 1274,
+      "eo": "Valoro",
+      "fr": "Value",
+      "lessonId": 87,
+      "category": "Name"
+    },
+    {
+      "id": 1275,
+      "eo": "Varma",
+      "fr": "Warm / Hot",
+      "lessonId": 27,
+      "category": "Adjective"
+    },
+    {
+      "id": 1276,
+      "eo": "Varmigi",
+      "fr": "To heat",
+      "lessonId": 51,
+      "category": "Verb"
+    },
+    {
+      "id": 1277,
+      "eo": "Vasta",
+      "fr": "Vast / Wide",
+      "lessonId": 54,
+      "category": "Adjective"
+    },
+    {
+      "id": 1278,
+      "eo": "Vejno",
+      "fr": "Vein",
+      "lessonId": 50,
+      "category": "Name"
+    },
+    {
+      "id": 1279,
+      "eo": "Veki",
+      "fr": "To wake up",
+      "lessonId": 33,
+      "category": "Verb"
+    },
+    {
+      "id": 1280,
+      "eo": "Vekiĝi",
+      "fr": "Wake up",
+      "lessonId": 33,
+      "category": "Verb"
+    },
+    {
+      "id": 1281,
+      "eo": "Veluro",
+      "fr": "Velvet",
+      "lessonId": 72,
+      "category": "Name"
+    },
+    {
+      "id": 1282,
+      "eo": "Vendredo",
+      "fr": "Friday",
+      "lessonId": 43,
+      "category": "Name"
+    },
+    {
+      "id": 1283,
+      "eo": "Veneni",
+      "fr": "To poison",
+      "lessonId": 79,
+      "category": "Verb"
+    },
+    {
+      "id": 1284,
+      "eo": "Veneno",
+      "fr": "Poison",
+      "lessonId": 79,
+      "category": "Name"
+    },
+    {
+      "id": 1285,
+      "eo": "Venĝo",
+      "fr": "Vengeance / Revenge",
+      "lessonId": 73,
+      "category": "Name"
+    },
+    {
+      "id": 1286,
+      "eo": "Venki",
+      "fr": "To win / To defeat / To conquer",
+      "lessonId": 83,
+      "category": "Verb"
+    },
+    {
+      "id": 1287,
+      "eo": "Venko",
+      "fr": "Victory",
+      "lessonId": 83,
+      "category": "Name"
+    },
+    {
+      "id": 1288,
+      "eo": "Venos",
+      "fr": "Will come (future)",
+      "lessonId": 12,
+      "category": "Verb"
+    },
+    {
+      "id": 1289,
+      "eo": "Vento",
+      "fr": "Wind",
+      "lessonId": 50,
+      "category": "Name"
+    },
+    {
+      "id": 1290,
+      "eo": "Ventolilo",
+      "fr": "Fan / Ventilator",
+      "lessonId": 69,
+      "category": "Name"
+    },
+    {
+      "id": 1291,
+      "eo": "Verda",
+      "fr": "Green",
+      "lessonId": 2,
+      "category": "Adjective"
+    },
+    {
+      "id": 1292,
+      "eo": "Verdikto",
+      "fr": "Verdict",
+      "lessonId": 85,
+      "category": "Name"
+    },
+    {
+      "id": 1293,
+      "eo": "Vere",
+      "fr": "Really / Truly",
+      "lessonId": 8,
+      "category": "Adverb"
+    },
+    {
+      "id": 1294,
+      "eo": "Verkisto",
+      "fr": "Writer",
+      "lessonId": 30,
+      "category": "Name"
+    },
+    {
+      "id": 1295,
+      "eo": "Vero",
+      "fr": "Truth",
+      "lessonId": 38,
+      "category": "Name"
+    },
+    {
+      "id": 1296,
+      "eo": "Verŝajna",
+      "fr": "Probable / Likely",
+      "lessonId": 76,
+      "category": "Adjective"
+    },
+    {
+      "id": 1297,
+      "eo": "Verŝajne",
+      "fr": "Probably",
+      "lessonId": 66,
+      "category": "Adverb"
+    },
+    {
+      "id": 1298,
+      "eo": "Verŝi",
+      "fr": "To pour",
+      "lessonId": 27,
+      "category": "Verb"
+    },
+    {
+      "id": 1299,
+      "eo": "Vespera",
+      "fr": "Evening (adj.) / Vespertine",
+      "lessonId": 88,
+      "category": "Adjective"
+    },
+    {
+      "id": 1300,
+      "eo": "Vespero",
+      "fr": "Evening",
+      "lessonId": 41,
+      "category": "Name"
+    },
+    {
+      "id": 1301,
+      "eo": "Vesto",
+      "fr": "Clothing / Garment",
+      "lessonId": 36,
+      "category": "Name"
+    },
+    {
+      "id": 1302,
+      "eo": "Veteraĉo",
+      "fr": "Foul weather / Bad weather",
+      "lessonId": 67,
+      "category": "Name"
+    },
+    {
+      "id": 1303,
+      "eo": "Vetero",
+      "fr": "Weather",
+      "lessonId": 90,
+      "category": "Name"
+    },
+    {
+      "id": 1304,
+      "eo": "Veturi",
+      "fr": "To travel (by vehicle/boat)",
+      "lessonId": 64,
+      "category": "Verb"
+    },
+    {
+      "id": 1305,
+      "eo": "Vi",
+      "fr": "You",
+      "lessonId": 1,
+      "category": "Pronoun"
+    },
+    {
+      "id": 1306,
+      "eo": "Via",
+      "fr": "Your",
+      "lessonId": 30,
+      "category": "Adjective"
+    },
+    {
+      "id": 1307,
+      "eo": "Vico",
+      "fr": "Row / Line / Turn",
+      "lessonId": 86,
+      "category": "Name"
+    },
+    {
+      "id": 1308,
+      "eo": "Vidas",
+      "fr": "Sees",
+      "lessonId": 3,
+      "category": "Verb"
+    },
+    {
+      "id": 1309,
+      "eo": "Videbla",
+      "fr": "Visible",
+      "lessonId": 24,
+      "category": "Adjective"
+    },
+    {
+      "id": 1310,
+      "eo": "Vidi",
+      "fr": "See",
+      "lessonId": 31,
+      "category": "Verb"
+    },
+    {
+      "id": 1311,
+      "eo": "Vidinda",
+      "fr": "Worth seeing",
+      "lessonId": 57,
+      "category": "Adjective"
+    },
+    {
+      "id": 1312,
+      "eo": "Vidos",
+      "fr": "Will see (future)",
+      "lessonId": 12,
+      "category": "Verb"
+    },
+    {
+      "id": 1313,
+      "eo": "Viktimo",
+      "fr": "Victim",
+      "lessonId": 47,
+      "category": "Name"
+    },
+    {
+      "id": 1314,
+      "eo": "Vintro",
+      "fr": "Winter",
+      "lessonId": 43,
+      "category": "Name"
+    },
+    {
+      "id": 1315,
+      "eo": "Violono",
+      "fr": "Violin",
+      "lessonId": 37,
+      "category": "Name"
+    },
+    {
+      "id": 1316,
+      "eo": "Viro",
+      "fr": "Man (male)",
+      "lessonId": 18,
+      "category": "Name"
+    },
+    {
+      "id": 1317,
+      "eo": "Vitra",
+      "fr": "Glass / Made of glass",
+      "lessonId": 72,
+      "category": "Adjective"
+    },
+    {
+      "id": 1318,
+      "eo": "Vitraĵo",
+      "fr": "Glass object",
+      "lessonId": 58,
+      "category": "Name"
+    },
+    {
+      "id": 1319,
+      "eo": "Vitrino",
+      "fr": "Display case / Showcase",
+      "lessonId": 86,
+      "category": "Name"
+    },
+    {
+      "id": 1320,
+      "eo": "Vitro",
+      "fr": "Glass",
+      "lessonId": 45,
+      "category": "Name"
+    },
+    {
+      "id": 1321,
+      "eo": "Vitrofenestro",
+      "fr": "Shop window / Glass window",
+      "lessonId": 82,
+      "category": "Name"
+    },
+    {
+      "id": 1322,
+      "eo": "Vivanta",
+      "fr": "Alive / Living",
+      "lessonId": 45,
+      "category": "Adjective (Active Part.)"
+    },
+    {
+      "id": 1323,
+      "eo": "Vivi",
+      "fr": "To live",
+      "lessonId": 26,
+      "category": "Verb"
+    },
+    {
+      "id": 1324,
+      "eo": "Vizaĝo",
+      "fr": "Face",
+      "lessonId": 26,
+      "category": "Name"
+    },
+    {
+      "id": 1325,
+      "eo": "Vizitado",
+      "fr": "Attendance / Frequenting",
+      "lessonId": 53,
+      "category": "Noun (-AD-)"
+    },
+    {
+      "id": 1326,
+      "eo": "Vizitanto",
+      "fr": "Visitor",
+      "lessonId": 86,
+      "category": "Name"
+    },
+    {
+      "id": 1327,
+      "eo": "Viziti",
+      "fr": "To visit",
+      "lessonId": 53,
+      "category": "Verb"
+    },
+    {
+      "id": 1328,
+      "eo": "Voĉo",
+      "fr": "Voice",
+      "lessonId": 19,
+      "category": "Name"
+    },
+    {
+      "id": 1329,
+      "eo": "Vojaĝi",
+      "fr": "To travel",
+      "lessonId": 90,
+      "category": "Verb"
+    },
+    {
+      "id": 1330,
+      "eo": "Vojo",
+      "fr": "Way / Path",
+      "lessonId": 22,
+      "category": "Name"
+    },
+    {
+      "id": 1331,
+      "eo": "Voko(n)",
+      "fr": "Call",
+      "lessonId": 13,
+      "category": "Name"
+    },
+    {
+      "id": 1332,
+      "eo": "Volas",
+      "fr": "Want",
+      "lessonId": 22,
+      "category": "Verb"
+    },
+    {
+      "id": 1333,
+      "eo": "Voli",
+      "fr": "Want",
+      "lessonId": 31,
+      "category": "Verb"
+    },
+    {
+      "id": 1334,
+      "eo": "Volus",
+      "fr": "Would like",
+      "lessonId": 38,
+      "category": "Verb (Cond.)"
+    },
+    {
+      "id": 1335,
+      "eo": "Vortaro",
+      "fr": "Dictionary",
+      "lessonId": 60,
+      "category": "Name"
+    },
+    {
+      "id": 1336,
+      "eo": "Vortfarado",
+      "fr": "Word formation",
+      "lessonId": 89,
+      "category": "Name"
+    },
+    {
+      "id": 1337,
+      "eo": "Vorto(j)(n)",
+      "fr": "Word",
+      "lessonId": 10,
+      "category": "Name"
+    },
+    {
+      "id": 1338,
+      "eo": "Vundi",
+      "fr": "Hurt / Injure",
+      "lessonId": 32,
+      "category": "Verb"
+    },
+    {
+      "id": 1339,
+      "eo": "Vundita",
+      "fr": "Injured / Wounded",
+      "lessonId": 75,
+      "category": "Adjective"
+    },
+    {
+      "id": 1340,
+      "eo": "Vundo",
+      "fr": "Wound / Injury",
+      "lessonId": 75,
+      "category": "Name"
+    },
+    {
+      "id": 1341,
+      "eo": "Zorgema",
+      "fr": "Attentive / Concerned / Thoughtful",
+      "lessonId": 90,
+      "category": "Adjective"
+    }
+  ],
+  "lang": "en"
+}

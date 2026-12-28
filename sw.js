@@ -1,4 +1,4 @@
-const CACHE_NAME = 'esperanto-pwa-v24';
+const CACHE_NAME = 'esperanto-pwa-v28';
 
 const PRECACHE_ASSETS = [
   './',
@@ -9,13 +9,20 @@ const PRECACHE_ASSETS = [
   './js/app.js',
   './js/store.js',
   './js/data.js',
+  './js/i18n.js',
   './js/markdown.js',
   './js/audio.js',
   './js/lesson-view.js',
   './js/revisions-view.js',
-  './data/lessons.json',
-  './data/vocabulary.json',
-  './data/guide.json',
+  './data/fr/lessons.json',
+  './data/fr/vocabulary.json',
+  './data/fr/guide.json',
+  './data/en/lessons.json',
+  './data/en/vocabulary.json',
+  './data/en/guide.json',
+  './data/de/lessons.json',
+  './data/de/vocabulary.json',
+  './data/de/guide.json',
   './icons/icon-192.png',
   './icons/icon-512.png'
 ];

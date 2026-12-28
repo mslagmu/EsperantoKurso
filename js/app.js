@@ -8,6 +8,7 @@ import {
   switchProfile,
   createProfile
 } from './store.js';
+import { setLang, getLang, t } from './i18n.js';
 import { escapeHtml } from './markdown.js';
 import {
   createLessonViewState,
@@ -24,6 +25,7 @@ const sidebarEl = document.getElementById('lesson-sidebar');
 const sidebarBackdrop = document.getElementById('sidebar-backdrop');
 const toggleSidebarBtn = document.getElementById('toggle-sidebar-btn');
 const networkBadge = document.getElementById('network-status');
+const langSelect = document.getElementById('lang-select');
 const profileSelect = document.getElementById('profile-select');
 const profileModal = document.getElementById('profile-modal');
 const profileModalTitle = document.getElementById('profile-modal-title');
@@ -50,12 +52,24 @@ const uiState = {
 function updateNetworkStatus() {
   if (!networkBadge) return;
   if (navigator.onLine) {
-    networkBadge.textContent = 'En ligne · Cache prêt';
+    networkBadge.textContent = t('onlineCache');
     networkBadge.classList.remove('is-offline');
   } else {
-    networkBadge.textContent = 'Mode Hors-ligne';
+    networkBadge.textContent = t('offlineMode');
     networkBadge.classList.add('is-offline');
   }
+}
+
+function applyStaticTranslations() {
+  const bannerText = installBanner?.querySelector('.install-banner-content span');
+  if (bannerText) bannerText.innerHTML = t('installBanner');
+  if (installBtn) installBtn.textContent = t('installBtn');
+  const labels = ['navLessons', 'navInvestigation', 'navLexicon', 'navRevisions'];
+  navButtons.forEach((btn, idx) => {
+    const span = btn.querySelector('span:last-child');
+    if (span && labels[idx]) span.textContent = t(labels[idx]);
+  });
+  updateNetworkStatus();
 }
 
 async function registerServiceWorker() {
@@ -90,7 +104,7 @@ function renderSidebar(lessonsData, progress) {
   sidebarEl.innerHTML = `
     <div style="margin-bottom:0.75rem;">
       <div style="display:flex;justify-content:space-between;align-items:baseline;font-size:0.85rem;">
-        <strong>Progression</strong>
+        <strong>${t('progression')}</strong>
         <span style="color:var(--accent-emerald);font-weight:700;">${completedCount}/${lessons.length} (${pct}%)</span>
       </div>
       <div class="progress-track" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100">
@@ -98,12 +112,12 @@ function renderSidebar(lessonsData, progress) {
       </div>
     </div>
 
-    <div class="pill-row" style="gap:0.35rem;margin-bottom:0.75rem;" role="tablist" aria-label="Filtrer les leçons">
-      <button class="pill ${uiState.phaseFilter === 'all' ? 'active' : ''}" data-filter="all" type="button" style="min-height:32px;padding:0.2rem 0.55rem;font-size:0.76rem;">Toutes</button>
+    <div class="pill-row" style="gap:0.35rem;margin-bottom:0.75rem;" role="tablist" aria-label="Filter lessons">
+      <button class="pill ${uiState.phaseFilter === 'all' ? 'active' : ''}" data-filter="all" type="button" style="min-height:32px;padding:0.2rem 0.55rem;font-size:0.76rem;">${t('filterAll')}</button>
       <button class="pill ${uiState.phaseFilter === '1' ? 'active' : ''}" data-filter="1" type="button" style="min-height:32px;padding:0.2rem 0.55rem;font-size:0.76rem;">1–30</button>
       <button class="pill ${uiState.phaseFilter === '2' ? 'active' : ''}" data-filter="2" type="button" style="min-height:32px;padding:0.2rem 0.55rem;font-size:0.76rem;">31–60</button>
       <button class="pill ${uiState.phaseFilter === '3' ? 'active' : ''}" data-filter="3" type="button" style="min-height:32px;padding:0.2rem 0.55rem;font-size:0.76rem;">61–91</button>
-      <button class="pill ${uiState.phaseFilter === 'revisions' ? 'active' : ''}" data-filter="revisions" type="button" style="min-height:32px;padding:0.2rem 0.55rem;font-size:0.76rem;">Rév.</button>
+      <button class="pill ${uiState.phaseFilter === 'revisions' ? 'active' : ''}" data-filter="revisions" type="button" style="min-height:32px;padding:0.2rem 0.55rem;font-size:0.76rem;">${t('filterRev')}</button>
     </div>
 
     <div class="sidebar-list">
@@ -112,12 +126,12 @@ function renderSidebar(lessonsData, progress) {
         const isActive = uiState.activeTab === 'lessons' && uiState.selectedLessonId === lesson.id;
         return `
           <button class="lesson-card ${isDone ? 'is-done' : ''} ${isActive ? 'is-active' : ''}" data-lesson-id="${lesson.id}" type="button" style="min-height:54px;padding:0.55rem 0.7rem;">
-            <span class="lesson-num" data-toggle-done-id="${lesson.id}" role="checkbox" aria-checked="${isDone}" title="${isDone ? 'Cliquer pour décocher' : 'Cliquer pour marquer terminée'}" style="width:32px;height:32px;font-size:0.85rem;">${isDone ? '✓' : String(lesson.id).padStart(2, '0')}</span>
+            <span class="lesson-num" data-toggle-done-id="${lesson.id}" role="checkbox" aria-checked="${isDone}" style="width:32px;height:32px;font-size:0.85rem;">${isDone ? '✓' : String(lesson.id).padStart(2, '0')}</span>
             <span class="lesson-info">
               <div class="lesson-title-eo" style="font-size:0.88rem;">${escapeHtml(lesson.titleEo)}</div>
-              <div class="lesson-title-fr" style="font-size:0.76rem;">${escapeHtml(lesson.titleFr || 'Leçon')}</div>
+              <div class="lesson-title-fr" style="font-size:0.76rem;">${escapeHtml(lesson.titleFr || t('lessonLabel'))}</div>
             </span>
-            ${lesson.isRevision ? '<span class="badge badge-revision">Rév</span>' : ''}
+            ${lesson.isRevision ? `<span class="badge badge-revision">${t('revShort')}</span>` : ''}
           </button>
         `;
       }).join('')}
@@ -186,19 +200,19 @@ function renderInvestigationTab(lessonsData, progress) {
 
   mainEl.innerHTML = `
     <section class="card">
-      <h1 class="card-title" style="color:var(--accent-amber);">Carnet d'Enquête de Marko</h1>
+      <h1 class="card-title" style="color:var(--accent-amber);">${t('notebookTitle')}</h1>
       <p class="muted" style="margin:0;">
-        Les notes de l'enquête se débloquent au fur et à mesure que vous terminez les leçons (anti-spoiler).
+        ${t('notebookDesc')}
       </p>
     </section>
     ${unlocked.length === 0 ? `
       <div class="card">
-        <p class="muted" style="margin:0;">Aucun indice débloqué pour le moment. Terminez la Leçon 1 pour ouvrir l'enquête !</p>
+        <p class="muted" style="margin:0;">${t('notebookEmpty')}</p>
       </div>
     ` : unlocked.map((l) => `
       <article class="card">
         <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.4rem;">
-          <strong style="color:var(--accent-amber);">Leçon ${l.id} — ${escapeHtml(l.titleEo)}</strong>
+          <strong style="color:var(--accent-amber);">${t('lessonLabel')} ${l.id} — ${escapeHtml(l.titleEo)}</strong>
         </div>
         <p style="margin:0;">${escapeHtml(l.investigationNote)}</p>
       </article>
@@ -216,16 +230,16 @@ function renderLexiconTab(vocabData) {
 
   mainEl.innerHTML = `
     <section class="card">
-      <h1 class="card-title">Lexique Hors-Ligne (${vocabData.count} mots)</h1>
+      <h1 class="card-title">${t('lexiconTitle')} (${vocabData.count} ${t('wordsUnit')})</h1>
       <input
         id="lexicon-search"
         class="input"
         type="search"
-        placeholder="Rechercher en Espéranto ou en Français..."
+        placeholder="${t('lexiconPlaceholder')}"
         value="${escapeHtml(uiState.lexiconQuery)}"
       />
       <p class="muted" style="margin:0.5rem 0 0;">
-        ${q ? `${matches.length} résultat(s)` : 'Affichage des 60 premières entrées (tapez pour filtrer)'}
+        ${q ? t('lexiconCount', { n: matches.length }) : t('lexiconInitial')}
       </p>
     </section>
 
@@ -362,10 +376,11 @@ profileSelect?.addEventListener('change', (e) => {
 async function render() {
   try {
     renderProfileSelect();
+    const lang = getLang();
     const [lessonsData, vocabData, guideData] = await Promise.all([
-      getLessonsData(),
-      getVocabularyData(),
-      getGuideData()
+      getLessonsData(lang),
+      getVocabularyData(lang),
+      getGuideData(lang)
     ]);
     const progress = loadProgress();
 
@@ -498,9 +513,21 @@ themeToggleBtn?.addEventListener('click', () => {
   applyTheme(next);
 });
 
-applyTheme(loadProgress().settings?.theme);
+langSelect?.addEventListener('change', (e) => {
+  const nextLang = ['en', 'de'].includes(e.target.value) ? e.target.value : 'fr';
+  setLang(nextLang);
+  updateSettings({ lang: nextLang });
+  applyStaticTranslations();
+  render();
+});
+
+const initialProgress = loadProgress();
+const initialLang = ['en', 'de'].includes(initialProgress.settings?.lang) ? initialProgress.settings.lang : 'fr';
+setLang(initialLang);
+if (langSelect) langSelect.value = initialLang;
+applyTheme(initialProgress.settings?.theme);
+applyStaticTranslations();
 updateInstallBannerVisibility();
-updateNetworkStatus();
 registerServiceWorker();
 showProfileStartupModal();
 render();

@@ -32,11 +32,13 @@ node scripts/serve.mjs
 ```
 Puis ouvrir **http://localhost:8080** dans votre navigateur.
 
-## 🔄 Mettre à jour les leçons (Brouillons → Validées)
-Modifiez `"lessonSourceMode"` dans `config.json` (`"drafts"`, `"validated"` ou `"hybrid"`), puis régénérez les données :
-```bash
-node scripts/parse-lessons.mjs
-```
+## 🔄 Mettre à jour les leçons & Traduire en anglais (Gemini API)
+1. Modifiez `"lessonSourceMode"` dans `config.json` (`"drafts"`, `"validated"` ou `"hybrid"`).
+2. Définissez votre clé Gemini (`$env:GEMINI_API_KEY="votre_cle"` ou dans un fichier `.env` ignoré par Git).
+3. Lancez la synchronisation complète (extraction FR + traduction incrémentale EN + incrément du cache PWA) :
+   ```bash
+   node scripts/sync-course.mjs
+   ```
 
 ## 🌐 Publier sur GitHub & Activer GitHub Pages (HTTPS)
 1. Créer un dépôt vide sur GitHub (ex. `EsperantoPWA`), sans README ni `.gitignore`.

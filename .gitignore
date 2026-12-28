@@ -9,6 +9,10 @@ desktop.ini
 # Dépendances éventuelles
 node_modules/
 
+# Secrets & Environnement
+.env
+.env.local
+
 # Fichiers temporaires
 *.tmp
 *.bak
