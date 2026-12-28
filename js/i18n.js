@@ -415,10 +415,23 @@ const DICT = {
   }
 };
 
-let currentLang = 'fr';
+const SUPPORTED_LANGS = ['fr', 'en', 'de', 'ru', 'it', 'es'];
+
+let currentLang = 'en';
+
+export function detectBrowserLang() {
+  const candidates = Array.isArray(navigator.languages) && navigator.languages.length
+    ? navigator.languages
+    : [navigator.language || 'en'];
+  for (const raw of candidates) {
+    const code = String(raw || '').toLowerCase().slice(0, 2);
+    if (SUPPORTED_LANGS.includes(code)) return code;
+  }
+  return 'en';
+}
 
 export function setLang(lang) {
-  currentLang = ['en', 'de', 'ru', 'it', 'es'].includes(lang) ? lang : 'fr';
+  currentLang = SUPPORTED_LANGS.includes(lang) ? lang : 'en';
   document.documentElement.lang = currentLang;
 }
 

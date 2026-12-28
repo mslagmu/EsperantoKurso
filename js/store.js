@@ -17,7 +17,7 @@ function createDefaultData() {
       speechRate: 0.9,
       xSystemInput: true,
       theme: 'dark',
-      lang: 'fr'
+      lang: ''
     }
   };
 }

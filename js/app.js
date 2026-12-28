@@ -8,7 +8,7 @@ import {
   switchProfile,
   createProfile
 } from './store.js';
-import { setLang, getLang, t } from './i18n.js';
+import { setLang, getLang, detectBrowserLang, t } from './i18n.js';
 import { escapeHtml } from './markdown.js';
 import {
   createLessonViewState,
@@ -522,8 +522,13 @@ themeToggleBtn?.addEventListener('click', () => {
   applyTheme(next);
 });
 
+function resolveProfileLang(progress) {
+  const saved = progress?.settings?.lang;
+  return ['fr', 'en', 'de', 'ru', 'it', 'es'].includes(saved) ? saved : detectBrowserLang();
+}
+
 langSelect?.addEventListener('change', (e) => {
-  const nextLang = ['en', 'de', 'ru', 'it', 'es'].includes(e.target.value) ? e.target.value : 'fr';
+  const nextLang = ['fr', 'en', 'de', 'ru', 'it', 'es'].includes(e.target.value) ? e.target.value : 'en';
   setLang(nextLang);
   updateSettings({ lang: nextLang });
   applyStaticTranslations();
@@ -531,7 +536,7 @@ langSelect?.addEventListener('change', (e) => {
 });
 
 const initialProgress = loadProgress();
-const initialLang = ['en', 'de', 'ru', 'it', 'es'].includes(initialProgress.settings?.lang) ? initialProgress.settings.lang : 'fr';
+const initialLang = resolveProfileLang(initialProgress);
 setLang(initialLang);
 if (langSelect) langSelect.value = initialLang;
 applyTheme(initialProgress.settings?.theme);
