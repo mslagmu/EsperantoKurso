@@ -302,9 +302,37 @@ function renderProfileSelect() {
   `;
 }
 
+let firstLaunchLangPicked = false;
+
 function showProfileStartupModal() {
   if (!profileModal || !profileModalTitle || !profileModalBody) return;
   const profiles = listProfiles();
+
+  if (profiles.length === 0 && !firstLaunchLangPicked) {
+    profileModalTitle.textContent = '🌍 Langue / Language / Sprache';
+    profileModalBody.innerHTML = `
+      <div class="modal-lang-grid">
+        ${LANG_OPTIONS.map((o) => `
+          <button class="btn modal-lang-btn ${o.code === getLang() ? 'btn-primary' : ''}" data-modal-pick-lang="${o.code}" type="button">
+            ${o.flag}<span>${o.label}</span>
+          </button>
+        `).join('')}
+      </div>
+    `;
+    profileModal.hidden = false;
+    profileModalBody.querySelectorAll('[data-modal-pick-lang]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const chosen = btn.dataset.modalPickLang;
+        firstLaunchLangPicked = true;
+        setLang(chosen);
+        renderLangDropdown(chosen);
+        applyStaticTranslations();
+        render();
+        showProfileStartupModal();
+      });
+    });
+    return;
+  }
 
   if (profiles.length === 0) {
     profileModalTitle.textContent = t('welcomeTitle');

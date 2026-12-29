@@ -600,6 +600,19 @@ body {
   font-weight: 600;
 }
 
+.modal-lang-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.55rem;
+  margin-top: 0.85rem;
+}
+
+.modal-lang-btn {
+  justify-content: flex-start;
+  gap: 0.55rem;
+  padding: 0.6rem 0.75rem;
+}
+
 .btn-icon {
   flex-shrink: 0;
   width: 32px;

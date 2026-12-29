@@ -73,3 +73,4 @@ Suivi chronologique de la conception et du développement de la PWA.
 - Menu des langues enrichi avec drapeaux et autonymes natifs (`🇫🇷 Français`, `🇬🇧 English`, `🇩🇪 Deutsch`, `🇷🇺 Русский`, `🇮🇹 Italiano`, `🇪🇸 Español`, `🇵🇹 Português`, `🇨🇳 中文`) (`esperanto-pwa-v41`).
 - Remplacement du `<select>` natif par un menu déroulant personnalisé avec vrais drapeaux SVG en couleur (visibles sur Windows comme sur mobile) (`esperanto-pwa-v42`).
 - Traduction dynamique de la fenêtre de choix/création de profil (`showProfileStartupModal`) dans la langue active (`js/app.js`, `esperanto-pwa-v43`).
+- Popup obligatoire de choix de la langue (avec drapeaux SVG et noms natifs) dès le tout premier lancement avant la création du premier profil (`js/app.js`, `css/app.css`, `esperanto-pwa-v44`).
