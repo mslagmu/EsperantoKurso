@@ -307,20 +307,20 @@ function showProfileStartupModal() {
   const profiles = listProfiles();
 
   if (profiles.length === 0) {
-    profileModalTitle.textContent = 'Bienvenue ! Créez votre profil';
+    profileModalTitle.textContent = t('welcomeTitle');
     profileModalBody.innerHTML = `
       <p class="muted" style="margin:0 0 0.85rem;">
-        Entrez votre prénom ou pseudo pour enregistrer votre progression sur cet appareil.
+        ${escapeHtml(t('welcomeSub'))}
       </p>
       <form id="modal-create-profile-form" style="display:flex;flex-direction:column;gap:0.75rem;">
-        <input id="modal-profile-input" class="input" type="text" placeholder="Votre nom (ex. Marko)" required autofocus />
-        <button class="btn btn-primary" type="submit">Commencer</button>
+        <input id="modal-profile-input" class="input" type="text" placeholder="${escapeHtml(t('namePlaceholder'))}" required autofocus />
+        <button class="btn btn-primary" type="submit">${escapeHtml(t('startBtn'))}</button>
       </form>
     `;
   } else {
-    profileModalTitle.textContent = 'Qui étudie aujourd\'hui ?';
+    profileModalTitle.textContent = t('whoStudies');
     profileModalBody.innerHTML = `
-      <p class="muted" style="margin:0;">Choisissez votre profil pour reprendre votre progression :</p>
+      <p class="muted" style="margin:0;">${escapeHtml(t('pickProfileSub'))}</p>
       <div class="modal-profile-list">
         ${profiles.map((p) => `
           <button class="btn ${p.isActive ? 'btn-primary' : ''}" data-modal-pick-profile="${escapeHtml(p.id)}" type="button" style="justify-content:space-between;">
@@ -331,8 +331,8 @@ function showProfileStartupModal() {
       </div>
       <hr class="md-hr" style="margin:0.75rem 0;" />
       <form id="modal-create-profile-form" style="display:flex;gap:0.5rem;">
-        <input id="modal-profile-input" class="input" type="text" placeholder="Nouveau profil..." style="flex:1;" />
-        <button class="btn" type="submit">Créer</button>
+        <input id="modal-profile-input" class="input" type="text" placeholder="${escapeHtml(t('newProfilePlaceholder'))}" style="flex:1;" />
+        <button class="btn" type="submit">${escapeHtml(t('createBtn'))}</button>
       </form>
     `;
   }
@@ -346,7 +346,12 @@ function showProfileStartupModal() {
       uiState.selectedLessonId = null;
       uiState.lessonViewState = createLessonViewState();
       uiState.revisionsViewState = createRevisionsViewState();
-      applyTheme(loadProgress().settings?.theme);
+      const prof = loadProgress();
+      const nextLang = resolveProfileLang(prof);
+      setLang(nextLang);
+      renderLangDropdown(nextLang);
+      applyStaticTranslations();
+      applyTheme(prof.settings?.theme);
       render();
     });
   });
@@ -356,7 +361,9 @@ function showProfileStartupModal() {
     const input = document.getElementById('modal-profile-input');
     const name = input?.value?.trim();
     if (!name) return;
+    const chosenLang = getLang();
     createProfile(name);
+    updateSettings({ lang: chosenLang });
     profileModal.hidden = true;
     uiState.selectedLessonId = null;
     uiState.lessonViewState = createLessonViewState();
@@ -617,6 +624,9 @@ langMenu?.addEventListener('click', (e) => {
   renderLangDropdown(nextLang);
   closeLangMenu();
   applyStaticTranslations();
+  if (profileModal && !profileModal.hidden) {
+    showProfileStartupModal();
+  }
   render();
 });
 

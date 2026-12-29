@@ -72,3 +72,4 @@ Suivi chronologique de la conception et du développement de la PWA.
 - Génération complète de la version chinoise simplifiée (`data/zh/lessons.json`, `data/zh/vocabulary.json`, `data/zh/guide.json` + `.translation-cache.json` de 4 495 chaînes) et ajout à `config.json`, `scripts/translate-course.mjs`, `index.html`, `js/i18n.js`, `js/app.js`, `js/data.js` et `sw.js` (`esperanto-pwa-v40`).
 - Menu des langues enrichi avec drapeaux et autonymes natifs (`🇫🇷 Français`, `🇬🇧 English`, `🇩🇪 Deutsch`, `🇷🇺 Русский`, `🇮🇹 Italiano`, `🇪🇸 Español`, `🇵🇹 Português`, `🇨🇳 中文`) (`esperanto-pwa-v41`).
 - Remplacement du `<select>` natif par un menu déroulant personnalisé avec vrais drapeaux SVG en couleur (visibles sur Windows comme sur mobile) (`esperanto-pwa-v42`).
+- Traduction dynamique de la fenêtre de choix/création de profil (`showProfileStartupModal`) dans la langue active (`js/app.js`, `esperanto-pwa-v43`).
