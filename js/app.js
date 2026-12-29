@@ -25,7 +25,9 @@ const sidebarEl = document.getElementById('lesson-sidebar');
 const sidebarBackdrop = document.getElementById('sidebar-backdrop');
 const toggleSidebarBtn = document.getElementById('toggle-sidebar-btn');
 const networkBadge = document.getElementById('network-status');
-const langSelect = document.getElementById('lang-select');
+const langDropdown = document.getElementById('lang-dropdown');
+const langSelectBtn = document.getElementById('lang-select-btn');
+const langMenu = document.getElementById('lang-menu');
 const profileSelect = document.getElementById('profile-select');
 const profileModal = document.getElementById('profile-modal');
 const profileModalTitle = document.getElementById('profile-modal-title');
@@ -529,23 +531,109 @@ themeToggleBtn?.addEventListener('click', () => {
   applyTheme(next);
 });
 
+const LANG_OPTIONS = [
+  {
+    code: 'fr',
+    label: 'Français',
+    flag: '<svg class="lang-flag" viewBox="0 0 18 12" aria-hidden="true"><rect width="6" height="12" fill="#0055A4"/><rect x="6" width="6" height="12" fill="#FFFFFF"/><rect x="12" width="6" height="12" fill="#EF4135"/></svg>'
+  },
+  {
+    code: 'en',
+    label: 'English',
+    flag: '<svg class="lang-flag" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="12" fill="#012169"/><path d="M0,0 L18,12 M18,0 L0,12" stroke="#FFFFFF" stroke-width="2.2"/><path d="M0,0 L18,12 M18,0 L0,12" stroke="#C8102E" stroke-width="1.2"/><path d="M9,0 V12 M0,6 H18" stroke="#FFFFFF" stroke-width="3.6"/><path d="M9,0 V12 M0,6 H18" stroke="#C8102E" stroke-width="2"/></svg>'
+  },
+  {
+    code: 'de',
+    label: 'Deutsch',
+    flag: '<svg class="lang-flag" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="4" fill="#000000"/><rect y="4" width="18" height="4" fill="#DD0000"/><rect y="8" width="18" height="4" fill="#FFCE00"/></svg>'
+  },
+  {
+    code: 'ru',
+    label: 'Русский',
+    flag: '<svg class="lang-flag" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="4" fill="#FFFFFF"/><rect y="4" width="18" height="4" fill="#0039A6"/><rect y="8" width="18" height="4" fill="#D52B1E"/></svg>'
+  },
+  {
+    code: 'it',
+    label: 'Italiano',
+    flag: '<svg class="lang-flag" viewBox="0 0 18 12" aria-hidden="true"><rect width="6" height="12" fill="#009246"/><rect x="6" width="6" height="12" fill="#FFFFFF"/><rect x="12" width="6" height="12" fill="#CE2B37"/></svg>'
+  },
+  {
+    code: 'es',
+    label: 'Español',
+    flag: '<svg class="lang-flag" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="3" fill="#AA151B"/><rect y="3" width="18" height="6" fill="#F1BF00"/><rect y="9" width="18" height="3" fill="#AA151B"/><rect x="4" y="4.5" width="2.2" height="3" rx="0.5" fill="#AA151B"/></svg>'
+  },
+  {
+    code: 'pt',
+    label: 'Português',
+    flag: '<svg class="lang-flag" viewBox="0 0 18 12" aria-hidden="true"><rect width="7" height="12" fill="#006600"/><rect x="7" width="11" height="12" fill="#FF0000"/><circle cx="7" cy="6" r="2.3" fill="#FFCC00"/><circle cx="7" cy="6" r="1.2" fill="#003399"/></svg>'
+  },
+  {
+    code: 'zh',
+    label: '中文',
+    flag: '<svg class="lang-flag" viewBox="0 0 18 12" aria-hidden="true"><rect width="18" height="12" fill="#DE2910"/><polygon points="3.5,1.8 4.1,3.5 5.8,3.5 4.4,4.5 4.9,6.2 3.5,5.2 2.1,6.2 2.6,4.5 1.2,3.5 2.9,3.5" fill="#FFDE00"/><circle cx="7" cy="2.2" r="0.6" fill="#FFDE00"/><circle cx="8" cy="3.6" r="0.6" fill="#FFDE00"/><circle cx="8" cy="5.4" r="0.6" fill="#FFDE00"/><circle cx="7" cy="6.8" r="0.6" fill="#FFDE00"/></svg>'
+  }
+];
+
 function resolveProfileLang(progress) {
   const saved = progress?.settings?.lang;
   return ['fr', 'en', 'de', 'ru', 'it', 'es', 'pt', 'zh'].includes(saved) ? saved : detectBrowserLang();
 }
 
-langSelect?.addEventListener('change', (e) => {
-  const nextLang = ['fr', 'en', 'de', 'ru', 'it', 'es', 'pt', 'zh'].includes(e.target.value) ? e.target.value : 'en';
+function closeLangMenu() {
+  if (langMenu) langMenu.hidden = true;
+  if (langSelectBtn) langSelectBtn.setAttribute('aria-expanded', 'false');
+}
+
+function renderLangDropdown(activeCode) {
+  const current = LANG_OPTIONS.find((o) => o.code === activeCode) || LANG_OPTIONS[1];
+  if (langSelectBtn) {
+    langSelectBtn.innerHTML = `${current.flag}<span>${current.label}</span><span class="lang-chevron" aria-hidden="true">▾</span>`;
+  }
+  if (langMenu) {
+    langMenu.innerHTML = LANG_OPTIONS.map((o) => `
+      <li role="option" aria-selected="${o.code === current.code}">
+        <button type="button" class="lang-option ${o.code === current.code ? 'active' : ''}" data-lang="${o.code}">
+          ${o.flag}<span>${o.label}</span>
+        </button>
+      </li>
+    `).join('');
+  }
+}
+
+langSelectBtn?.addEventListener('click', (e) => {
+  e.stopPropagation();
+  if (!langMenu) return;
+  const willOpen = langMenu.hidden;
+  langMenu.hidden = !willOpen;
+  langSelectBtn.setAttribute('aria-expanded', String(willOpen));
+});
+
+langMenu?.addEventListener('click', (e) => {
+  const btn = e.target.closest('[data-lang]');
+  if (!btn) return;
+  const nextLang = ['fr', 'en', 'de', 'ru', 'it', 'es', 'pt', 'zh'].includes(btn.dataset.lang) ? btn.dataset.lang : 'en';
   setLang(nextLang);
   updateSettings({ lang: nextLang });
+  renderLangDropdown(nextLang);
+  closeLangMenu();
   applyStaticTranslations();
   render();
+});
+
+document.addEventListener('click', (e) => {
+  if (langDropdown && !langDropdown.contains(e.target)) {
+    closeLangMenu();
+  }
+});
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') closeLangMenu();
 });
 
 const initialProgress = loadProgress();
 const initialLang = resolveProfileLang(initialProgress);
 setLang(initialLang);
-if (langSelect) langSelect.value = initialLang;
+renderLangDropdown(initialLang);
 applyTheme(initialProgress.settings?.theme);
 applyStaticTranslations();
 updateInstallBannerVisibility();

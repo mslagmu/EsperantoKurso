@@ -383,7 +383,7 @@ export function renderRevisionsView({
         <button class="btn" id="export-progress-btn" type="button">Exporter JSON</button>
         <label class="btn" for="import-progress-input" style="cursor:pointer;">Importer JSON</label>
         <input id="import-progress-input" type="file" accept="application/json" hidden />
-        <button class="btn" id="force-update-btn" type="button">🔄 Mettre à jour l'app (v41)</button>
+        <button class="btn" id="force-update-btn" type="button">🔄 Mettre à jour l'app (v42)</button>
         <button class="btn" id="reset-progress-btn" type="button" style="color:var(--accent-danger);">Réinitialiser</button>
       </div>
     </section>
