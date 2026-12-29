@@ -16,7 +16,8 @@ const LANG_NAMES = {
   ru: 'Russian',
   it: 'Italian',
   es: 'Spanish',
-  pt: 'Portuguese'
+  pt: 'Portuguese',
+  zh: 'Chinese (Simplified)'
 };
 
 function loadEnvKey() {

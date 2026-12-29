@@ -1,0 +1,9394 @@
+{
+  "generatedAt": "2026-12-29T11:16:44.429Z",
+  "count": 1341,
+  "entries": [
+    {
+      "id": 1,
+      "eo": "Aĉeti",
+      "fr": "购买",
+      "lessonId": 29,
+      "category": "动词"
+    },
+    {
+      "id": 2,
+      "eo": "Adreso",
+      "fr": "地址",
+      "lessonId": 87,
+      "category": "名字"
+    },
+    {
+      "id": 3,
+      "eo": "Advokato",
+      "fr": "律师",
+      "lessonId": 80,
+      "category": "名字"
+    },
+    {
+      "id": 4,
+      "eo": "Aero",
+      "fr": "空气",
+      "lessonId": 12,
+      "category": "名字"
+    },
+    {
+      "id": 5,
+      "eo": "Aerumo",
+      "fr": "通风口 / 换气孔",
+      "lessonId": 69,
+      "category": "名字"
+    },
+    {
+      "id": 6,
+      "eo": "Afabla",
+      "fr": "和蔼的 / 可爱的",
+      "lessonId": 29,
+      "category": "形容词"
+    },
+    {
+      "id": 7,
+      "eo": "Afableco",
+      "fr": "和蔼 / 亲切",
+      "lessonId": 87,
+      "category": "名字"
+    },
+    {
+      "id": 8,
+      "eo": "Afero(j)(n)",
+      "fr": "事物 / 东西",
+      "lessonId": 9,
+      "category": "名字"
+    },
+    {
+      "id": 9,
+      "eo": "Agi",
+      "fr": "行动 / 做事",
+      "lessonId": 26,
+      "category": "动词"
+    },
+    {
+      "id": 10,
+      "eo": "Ajn",
+      "fr": "无论 / 任何",
+      "lessonId": 25,
+      "category": "小品词 / 虚词"
+    },
+    {
+      "id": 11,
+      "eo": "Aĵo",
+      "fr": "事物 / 物品",
+      "lessonId": 58,
+      "category": "名字"
+    },
+    {
+      "id": 12,
+      "eo": "Akcepti",
+      "fr": "接受",
+      "lessonId": 85,
+      "category": "动词"
+    },
+    {
+      "id": 13,
+      "eo": "Akuzi",
+      "fr": "指控 / 控告",
+      "lessonId": 76,
+      "category": "动词"
+    },
+    {
+      "id": 14,
+      "eo": "Akuzito",
+      "fr": "被告 / 嫌疑人",
+      "lessonId": 85,
+      "category": "名字"
+    },
+    {
+      "id": 15,
+      "eo": "Akvo",
+      "fr": "水",
+      "lessonId": 25,
+      "category": "名字"
+    },
+    {
+      "id": 16,
+      "eo": "Al",
+      "fr": "向 / 朝",
+      "lessonId": 19,
+      "category": "介词"
+    },
+    {
+      "id": 17,
+      "eo": "Alarmo",
+      "fr": "警报",
+      "lessonId": 66,
+      "category": "名字"
+    },
+    {
+      "id": 18,
+      "eo": "Albumo",
+      "fr": "相册",
+      "lessonId": 44,
+      "category": "名字"
+    },
+    {
+      "id": 19,
+      "eo": "Alia(j)",
+      "fr": "其他的 / 另一个",
+      "lessonId": 5,
+      "category": "形容词"
+    },
+    {
+      "id": 20,
+      "eo": "Alie",
+      "fr": "以另一种方式 / 否则",
+      "lessonId": 61,
+      "category": "副词"
+    },
+    {
+      "id": 21,
+      "eo": "Almenaŭ",
+      "fr": "至少",
+      "lessonId": 65,
+      "category": "副词"
+    },
+    {
+      "id": 22,
+      "eo": "Alproksimiĝi",
+      "fr": "在附近定居 / 安顿在旁",
+      "lessonId": 37,
+      "category": "动词"
+    },
+    {
+      "id": 23,
+      "eo": "Alta",
+      "fr": "高的",
+      "lessonId": 65,
+      "category": "形容词"
+    },
+    {
+      "id": 24,
+      "eo": "Altaro",
+      "fr": "祭坛",
+      "lessonId": 74,
+      "category": "名字"
+    },
+    {
+      "id": 25,
+      "eo": "Alte",
+      "fr": "高地 / 在高处",
+      "lessonId": 69,
+      "category": "副词"
+    },
+    {
+      "id": 26,
+      "eo": "Alteco",
+      "fr": "高度 / 海拔",
+      "lessonId": 65,
+      "category": "名字"
+    },
+    {
+      "id": 27,
+      "eo": "Alvenas",
+      "fr": "到达",
+      "lessonId": 3,
+      "category": "动词"
+    },
+    {
+      "id": 28,
+      "eo": "Amiko",
+      "fr": "朋友",
+      "lessonId": 26,
+      "category": "名字"
+    },
+    {
+      "id": 29,
+      "eo": "Analizo",
+      "fr": "分析",
+      "lessonId": 79,
+      "category": "名字"
+    },
+    {
+      "id": 30,
+      "eo": "Angulo",
+      "fr": "角落 / 拐角",
+      "lessonId": 67,
+      "category": "名字"
+    },
+    {
+      "id": 31,
+      "eo": "Ankoraŭ",
+      "fr": "还 / 仍然",
+      "lessonId": 5,
+      "category": "副词"
+    },
+    {
+      "id": 32,
+      "eo": "Anstataŭ",
+      "fr": "代替 / 而不是",
+      "lessonId": 74,
+      "category": "介词"
+    },
+    {
+      "id": 33,
+      "eo": "Antaŭ",
+      "fr": "在……前面",
+      "lessonId": 16,
+      "category": "介词"
+    },
+    {
+      "id": 34,
+      "eo": "Antaŭen",
+      "fr": "向前 / 往前",
+      "lessonId": 62,
+      "category": "副词"
+    },
+    {
+      "id": 35,
+      "eo": "Antikva",
+      "fr": "古老的 / 从前的",
+      "lessonId": 3,
+      "category": "形容词"
+    },
+    {
+      "id": 36,
+      "eo": "Antikvaĵo",
+      "fr": "古董",
+      "lessonId": 17,
+      "category": "名字"
+    },
+    {
+      "id": 37,
+      "eo": "Antverpeno",
+      "fr": "安特卫普",
+      "lessonId": 90,
+      "category": "专有名词"
+    },
+    {
+      "id": 38,
+      "eo": "Aparteni (al)",
+      "fr": "属于（某人）",
+      "lessonId": 30,
+      "category": "动词"
+    },
+    {
+      "id": 39,
+      "eo": "Apenaŭ",
+      "fr": "勉强 / 几乎不 / 刚一……就",
+      "lessonId": 68,
+      "category": "副词"
+    },
+    {
+      "id": 40,
+      "eo": "Aplaŭdi",
+      "fr": "鼓掌",
+      "lessonId": 86,
+      "category": "动词"
+    },
+    {
+      "id": 41,
+      "eo": "Apogi",
+      "fr": "支持 / 支撑",
+      "lessonId": 88,
+      "category": "动词"
+    },
+    {
+      "id": 42,
+      "eo": "Aprilo",
+      "fr": "四月",
+      "lessonId": 43,
+      "category": "名字"
+    },
+    {
+      "id": 43,
+      "eo": "Apud",
+      "fr": "在……附近",
+      "lessonId": 4,
+      "category": "介词"
+    },
+    {
+      "id": 44,
+      "eo": "Arar(o)",
+      "fr": "群体 / 集合",
+      "lessonId": 17,
+      "category": "名字"
+    },
+    {
+      "id": 45,
+      "eo": "Arbaristo",
+      "fr": "护林员",
+      "lessonId": 26,
+      "category": "名字"
+    },
+    {
+      "id": 46,
+      "eo": "Arbaro",
+      "fr": "森林",
+      "lessonId": 24,
+      "category": "名字"
+    },
+    {
+      "id": 47,
+      "eo": "Arbo",
+      "fr": "树",
+      "lessonId": 24,
+      "category": "名字"
+    },
+    {
+      "id": 48,
+      "eo": "Arbusto",
+      "fr": "灌木丛",
+      "lessonId": 24,
+      "category": "名字"
+    },
+    {
+      "id": 49,
+      "eo": "Aresti",
+      "fr": "逮捕（警察）",
+      "lessonId": 47,
+      "category": "动词"
+    },
+    {
+      "id": 50,
+      "eo": "Arestito",
+      "fr": "囚犯",
+      "lessonId": 47,
+      "category": "名词（分词）"
+    },
+    {
+      "id": 51,
+      "eo": "Aresto",
+      "fr": "逮捕",
+      "lessonId": 83,
+      "category": "名字"
+    },
+    {
+      "id": 52,
+      "eo": "Arĝenta",
+      "fr": "银质的",
+      "lessonId": 5,
+      "category": "形容词"
+    },
+    {
+      "id": 53,
+      "eo": "Armilportanto",
+      "fr": "武装人员 / 持枪者",
+      "lessonId": 82,
+      "category": "名字"
+    },
+    {
+      "id": 54,
+      "eo": "Artaĵo",
+      "fr": "艺术品",
+      "lessonId": 67,
+      "category": "名字"
+    },
+    {
+      "id": 55,
+      "eo": "Arto",
+      "fr": "艺术",
+      "lessonId": 67,
+      "category": "名字"
+    },
+    {
+      "id": 56,
+      "eo": "Aspektas",
+      "fr": "似乎 / 看起来",
+      "lessonId": 8,
+      "category": "动词"
+    },
+    {
+      "id": 57,
+      "eo": "Atakanto",
+      "fr": "袭击者 / 攻击者",
+      "lessonId": 83,
+      "category": "名字"
+    },
+    {
+      "id": 58,
+      "eo": "Ataki",
+      "fr": "袭击 / 攻击",
+      "lessonId": 83,
+      "category": "动词"
+    },
+    {
+      "id": 59,
+      "eo": "Atako",
+      "fr": "袭击 / 攻击（名词）",
+      "lessonId": 83,
+      "category": "名字"
+    },
+    {
+      "id": 60,
+      "eo": "Atendi",
+      "fr": "等待",
+      "lessonId": 31,
+      "category": "动词"
+    },
+    {
+      "id": 61,
+      "eo": "Atente",
+      "fr": "仔细地",
+      "lessonId": 10,
+      "category": "副词"
+    },
+    {
+      "id": 62,
+      "eo": "Atestanto",
+      "fr": "证人",
+      "lessonId": 76,
+      "category": "名字"
+    },
+    {
+      "id": 63,
+      "eo": "Atesti",
+      "fr": "作证 / 证明",
+      "lessonId": 76,
+      "category": "动词"
+    },
+    {
+      "id": 64,
+      "eo": "Atesto",
+      "fr": "证词",
+      "lessonId": 85,
+      "category": "名字"
+    },
+    {
+      "id": 65,
+      "eo": "Atingebla",
+      "fr": "可进入的 / 易接近的",
+      "lessonId": 57,
+      "category": "形容词"
+    },
+    {
+      "id": 66,
+      "eo": "Atingi",
+      "fr": "到达 / 达到",
+      "lessonId": 57,
+      "category": "动词"
+    },
+    {
+      "id": 67,
+      "eo": "Aŭdas",
+      "fr": "听见",
+      "lessonId": 13,
+      "category": "动词"
+    },
+    {
+      "id": 68,
+      "eo": "Aŭdata",
+      "fr": "被听见的（可听到的）",
+      "lessonId": 45,
+      "category": "形容词（过去被动分词）"
+    },
+    {
+      "id": 69,
+      "eo": "Aŭdinda",
+      "fr": "值得一听的",
+      "lessonId": 57,
+      "category": "形容词"
+    },
+    {
+      "id": 70,
+      "eo": "Aŭgusto",
+      "fr": "八月",
+      "lessonId": 43,
+      "category": "名字"
+    },
+    {
+      "id": 71,
+      "eo": "Aŭskultos",
+      "fr": "倾听",
+      "lessonId": 13,
+      "category": "动词"
+    },
+    {
+      "id": 72,
+      "eo": "Aŭto",
+      "fr": "汽车",
+      "lessonId": 18,
+      "category": "名字"
+    },
+    {
+      "id": 73,
+      "eo": "Aŭtuno",
+      "fr": "秋天",
+      "lessonId": 43,
+      "category": "名字"
+    },
+    {
+      "id": 74,
+      "eo": "Aventuro",
+      "fr": "冒险",
+      "lessonId": 90,
+      "category": "名字"
+    },
+    {
+      "id": 75,
+      "eo": "Averto",
+      "fr": "警告",
+      "lessonId": 66,
+      "category": "名字"
+    },
+    {
+      "id": 76,
+      "eo": "Avido",
+      "fr": "贪婪 / 贪欲",
+      "lessonId": 73,
+      "category": "名字"
+    },
+    {
+      "id": 77,
+      "eo": "Avo",
+      "fr": "祖父 / 外祖父",
+      "lessonId": 73,
+      "category": "名字"
+    },
+    {
+      "id": 78,
+      "eo": "Bagatelo",
+      "fr": "琐事 / 小事",
+      "lessonId": 90,
+      "category": "名字"
+    },
+    {
+      "id": 79,
+      "eo": "Baldaŭ",
+      "fr": "很快",
+      "lessonId": 12,
+      "category": "副词"
+    },
+    {
+      "id": 80,
+      "eo": "Balistiko",
+      "fr": "弹道学",
+      "lessonId": 78,
+      "category": "名字"
+    },
+    {
+      "id": 81,
+      "eo": "Bankkonto",
+      "fr": "银行账户",
+      "lessonId": 80,
+      "category": "名字"
+    },
+    {
+      "id": 82,
+      "eo": "Banko",
+      "fr": "银行",
+      "lessonId": 68,
+      "category": "名字"
+    },
+    {
+      "id": 83,
+      "eo": "Barbo",
+      "fr": "胡须",
+      "lessonId": 26,
+      "category": "名字"
+    },
+    {
+      "id": 84,
+      "eo": "Bari",
+      "fr": "阻拦 / 封锁",
+      "lessonId": 45,
+      "category": "动词"
+    },
+    {
+      "id": 85,
+      "eo": "Barita",
+      "fr": "被封锁的",
+      "lessonId": 45,
+      "category": "形容词（过去被动分词）"
+    },
+    {
+      "id": 86,
+      "eo": "Batado",
+      "fr": "敲打 / 痛打",
+      "lessonId": 53,
+      "category": "名词（-AD-）"
+    },
+    {
+      "id": 87,
+      "eo": "Batali",
+      "fr": "战斗 / 对抗",
+      "lessonId": 47,
+      "category": "动词"
+    },
+    {
+      "id": 88,
+      "eo": "Batalo",
+      "fr": "战斗 / 战役",
+      "lessonId": 47,
+      "category": "名字"
+    },
+    {
+      "id": 89,
+      "eo": "Bati",
+      "fr": "打 / 敲击",
+      "lessonId": 53,
+      "category": "动词"
+    },
+    {
+      "id": 90,
+      "eo": "Bela",
+      "fr": "美丽的 / 漂亮的",
+      "lessonId": 2,
+      "category": "形容词"
+    },
+    {
+      "id": 91,
+      "eo": "Besto",
+      "fr": "野兽 / 动物",
+      "lessonId": 33,
+      "category": "名字"
+    },
+    {
+      "id": 92,
+      "eo": "Bezoni",
+      "fr": "需要",
+      "lessonId": 29,
+      "category": "动词"
+    },
+    {
+      "id": 93,
+      "eo": "Biblioteko",
+      "fr": "图书馆",
+      "lessonId": 38,
+      "category": "名字"
+    },
+    {
+      "id": 94,
+      "eo": "Bildo",
+      "fr": "图画 / 图像",
+      "lessonId": 36,
+      "category": "名字"
+    },
+    {
+      "id": 95,
+      "eo": "Bistroestro",
+      "fr": "小酒馆老板",
+      "lessonId": 82,
+      "category": "名字"
+    },
+    {
+      "id": 96,
+      "eo": "Bistroo",
+      "fr": "小酒馆 / 咖啡餐馆",
+      "lessonId": 81,
+      "category": "名字"
+    },
+    {
+      "id": 97,
+      "eo": "Blokita",
+      "fr": "被堵住的 / 被卡住的",
+      "lessonId": 48,
+      "category": "形容词（过去被动分词）"
+    },
+    {
+      "id": 98,
+      "eo": "Blonda(j)(n)",
+      "fr": "金发的",
+      "lessonId": 9,
+      "category": "形容词"
+    },
+    {
+      "id": 99,
+      "eo": "Blovi",
+      "fr": "吹",
+      "lessonId": 66,
+      "category": "动词"
+    },
+    {
+      "id": 100,
+      "eo": "Blua",
+      "fr": "蓝色的",
+      "lessonId": 50,
+      "category": "形容词"
+    },
+    {
+      "id": 101,
+      "eo": "Bluiĝi",
+      "fr": "变蓝 / 染蓝",
+      "lessonId": 50,
+      "category": "动词"
+    },
+    {
+      "id": 102,
+      "eo": "Boatejo",
+      "fr": "船库",
+      "lessonId": 62,
+      "category": "名字"
+    },
+    {
+      "id": 103,
+      "eo": "Boato(n)",
+      "fr": "船",
+      "lessonId": 12,
+      "category": "名字"
+    },
+    {
+      "id": 104,
+      "eo": "Bofrato",
+      "fr": "大舅子 / 小舅子 / 姐夫 / 妹夫（姻亲兄弟）",
+      "lessonId": 55,
+      "category": "名字"
+    },
+    {
+      "id": 105,
+      "eo": "Boligi",
+      "fr": "烧开 / 煮沸",
+      "lessonId": 51,
+      "category": "动词"
+    },
+    {
+      "id": 106,
+      "eo": "Bona(j)",
+      "fr": "好的",
+      "lessonId": 6,
+      "category": "形容词"
+    },
+    {
+      "id": 107,
+      "eo": "Bonegan",
+      "fr": "好（问候语）",
+      "lessonId": 8,
+      "category": "形容词"
+    },
+    {
+      "id": 108,
+      "eo": "Bonege",
+      "fr": "极好的 / 优秀的",
+      "lessonId": 20,
+      "category": "副词"
+    },
+    {
+      "id": 109,
+      "eo": "Bonŝanco",
+      "fr": "祝好运",
+      "lessonId": 31,
+      "category": "表达 / 短语"
+    },
+    {
+      "id": 110,
+      "eo": "Bopatrino",
+      "fr": "岳母 / 婆婆 / 继母",
+      "lessonId": 55,
+      "category": "名字"
+    },
+    {
+      "id": 111,
+      "eo": "Bopatro",
+      "fr": "岳父 / 公公 / 继父",
+      "lessonId": 55,
+      "category": "名字"
+    },
+    {
+      "id": 112,
+      "eo": "Bordo",
+      "fr": "海岸 / 岸边",
+      "lessonId": 65,
+      "category": "名字"
+    },
+    {
+      "id": 113,
+      "eo": "Boto",
+      "fr": "靴子",
+      "lessonId": 68,
+      "category": "名字"
+    },
+    {
+      "id": 114,
+      "eo": "Botono(j)",
+      "fr": "纽扣 / 按钮",
+      "lessonId": 5,
+      "category": "名字"
+    },
+    {
+      "id": 115,
+      "eo": "Brakhorloĝo",
+      "fr": "手表",
+      "lessonId": 41,
+      "category": "名字"
+    },
+    {
+      "id": 116,
+      "eo": "Brako",
+      "fr": "手臂",
+      "lessonId": 75,
+      "category": "名字"
+    },
+    {
+      "id": 117,
+      "eo": "Brakumi",
+      "fr": "拥抱",
+      "lessonId": 67,
+      "category": "动词"
+    },
+    {
+      "id": 118,
+      "eo": "Bretaro",
+      "fr": "架子 / 书架",
+      "lessonId": 39,
+      "category": "名字"
+    },
+    {
+      "id": 119,
+      "eo": "Brilanta",
+      "fr": "闪耀的 / 发光的",
+      "lessonId": 72,
+      "category": "形容词"
+    },
+    {
+      "id": 120,
+      "eo": "Brili",
+      "fr": "闪耀 / 发光",
+      "lessonId": 64,
+      "category": "动词"
+    },
+    {
+      "id": 121,
+      "eo": "Brueto",
+      "fr": "轻微的响声",
+      "lessonId": 23,
+      "category": "名字"
+    },
+    {
+      "id": 122,
+      "eo": "Bruli",
+      "fr": "燃烧（不及物）",
+      "lessonId": 46,
+      "category": "动词"
+    },
+    {
+      "id": 123,
+      "eo": "Bruligi",
+      "fr": "烧毁 / 燃烧（及物）",
+      "lessonId": 46,
+      "category": "动词"
+    },
+    {
+      "id": 124,
+      "eo": "Bruo(n)",
+      "fr": "声音 / 噪音",
+      "lessonId": 13,
+      "category": "名字"
+    },
+    {
+      "id": 125,
+      "eo": "Buŝo",
+      "fr": "嘴",
+      "lessonId": 44,
+      "category": "名字"
+    },
+    {
+      "id": 126,
+      "eo": "Celi",
+      "fr": "瞄准 / 以……为目标",
+      "lessonId": 78,
+      "category": "动词"
+    },
+    {
+      "id": 127,
+      "eo": "Cento",
+      "fr": "百 / 一百个",
+      "lessonId": 65,
+      "category": "名字"
+    },
+    {
+      "id": 128,
+      "eo": "Ceremonio",
+      "fr": "仪式 / 典礼",
+      "lessonId": 86,
+      "category": "名字"
+    },
+    {
+      "id": 129,
+      "eo": "Certaj",
+      "fr": "确定的 / 安全的（复数）",
+      "lessonId": 4,
+      "category": "形容词"
+    },
+    {
+      "id": 130,
+      "eo": "Cifero",
+      "fr": "数字",
+      "lessonId": 66,
+      "category": "名字"
+    },
+    {
+      "id": 131,
+      "eo": "Ciferplato",
+      "fr": "表盘",
+      "lessonId": 41,
+      "category": "名字"
+    },
+    {
+      "id": 132,
+      "eo": "Cirklo",
+      "fr": "圆 / 圆圈",
+      "lessonId": 71,
+      "category": "名字"
+    },
+    {
+      "id": 133,
+      "eo": "Ĉambraro",
+      "fr": "套房 / 公寓",
+      "lessonId": 60,
+      "category": "名字"
+    },
+    {
+      "id": 134,
+      "eo": "Ĉambro",
+      "fr": "房间",
+      "lessonId": 20,
+      "category": "名字"
+    },
+    {
+      "id": 135,
+      "eo": "Ĉapitro",
+      "fr": "章节",
+      "lessonId": 90,
+      "category": "名字"
+    },
+    {
+      "id": 136,
+      "eo": "Ĉar",
+      "fr": "因为",
+      "lessonId": 27,
+      "category": "连词"
+    },
+    {
+      "id": 137,
+      "eo": "Ĉasado",
+      "fr": "狩猎 / 追捕",
+      "lessonId": 53,
+      "category": "名词（-AD-）"
+    },
+    {
+      "id": 138,
+      "eo": "Ĉasi",
+      "fr": "追捕 / 狩猎",
+      "lessonId": 53,
+      "category": "动词"
+    },
+    {
+      "id": 139,
+      "eo": "Ĉefurbo",
+      "fr": "首都 / 大都会",
+      "lessonId": 82,
+      "category": "名字"
+    },
+    {
+      "id": 140,
+      "eo": "Ĉesi (i)",
+      "fr": "停止 / 终止",
+      "lessonId": 37,
+      "category": "动词"
+    },
+    {
+      "id": 141,
+      "eo": "Ĉia",
+      "fr": "各种各样的",
+      "lessonId": 36,
+      "category": "形容词（相关词）"
+    },
+    {
+      "id": 142,
+      "eo": "Ĉial",
+      "fr": "出于各种原因",
+      "lessonId": 27,
+      "category": "副词"
+    },
+    {
+      "id": 143,
+      "eo": "Ĉiam",
+      "fr": "总是 / 一直",
+      "lessonId": 25,
+      "category": "副词"
+    },
+    {
+      "id": 144,
+      "eo": "Ĉie",
+      "fr": "到处 / 处处",
+      "lessonId": 13,
+      "category": "副词"
+    },
+    {
+      "id": 145,
+      "eo": "Ĉiel",
+      "fr": "以各种方式",
+      "lessonId": 26,
+      "category": "副词"
+    },
+    {
+      "id": 146,
+      "eo": "Ĉien",
+      "fr": "向四面八方 / 往各处",
+      "lessonId": 62,
+      "category": "相关词"
+    },
+    {
+      "id": 147,
+      "eo": "Ĉies",
+      "fr": "向所有人 / 给每个人",
+      "lessonId": 30,
+      "category": "副词"
+    },
+    {
+      "id": 148,
+      "eo": "Ĉiom",
+      "fr": "全部（数量）",
+      "lessonId": 29,
+      "category": "副词"
+    },
+    {
+      "id": 149,
+      "eo": "Ĉion",
+      "fr": "一切（事物）",
+      "lessonId": 10,
+      "category": "代词"
+    },
+    {
+      "id": 150,
+      "eo": "Ĉirkaŭ",
+      "fr": "在……周围 / 大约",
+      "lessonId": 65,
+      "category": "介词"
+    },
+    {
+      "id": 151,
+      "eo": "Ĉirkaŭi",
+      "fr": "包围 / 围绕",
+      "lessonId": 82,
+      "category": "动词"
+    },
+    {
+      "id": 152,
+      "eo": "Ĉiu",
+      "fr": "每一个",
+      "lessonId": 15,
+      "category": "代词/形容词"
+    },
+    {
+      "id": 153,
+      "eo": "Ĉiufoje",
+      "fr": "每次",
+      "lessonId": 80,
+      "category": "副词"
+    },
+    {
+      "id": 154,
+      "eo": "Ĉu",
+      "fr": "是否 / ……吗",
+      "lessonId": 1,
+      "category": "疑问词"
+    },
+    {
+      "id": 155,
+      "eo": "Ĉu ne?",
+      "fr": "对吗？/ 不是吗？",
+      "lessonId": 81,
+      "category": "短语 / 词组"
+    },
+    {
+      "id": 156,
+      "eo": "Danĝera",
+      "fr": "危险的",
+      "lessonId": 19,
+      "category": "形容词"
+    },
+    {
+      "id": 157,
+      "eo": "Danĝerinda",
+      "fr": "危险的 / 险恶的",
+      "lessonId": 23,
+      "category": "形容词"
+    },
+    {
+      "id": 158,
+      "eo": "Danĝero",
+      "fr": "危险",
+      "lessonId": 12,
+      "category": "名字"
+    },
+    {
+      "id": 159,
+      "eo": "Dankema",
+      "fr": "感激的",
+      "lessonId": 87,
+      "category": "形容词"
+    },
+    {
+      "id": 160,
+      "eo": "Dato",
+      "fr": "日期",
+      "lessonId": 43,
+      "category": "名字"
+    },
+    {
+      "id": 161,
+      "eo": "Daŭri",
+      "fr": "持续",
+      "lessonId": 65,
+      "category": "动词"
+    },
+    {
+      "id": 162,
+      "eo": "Daŭrigi",
+      "fr": "继续",
+      "lessonId": 24,
+      "category": "动词"
+    },
+    {
+      "id": 163,
+      "eo": "De",
+      "fr": "关于 / 的 / 用（介词）",
+      "lessonId": 3,
+      "category": "介词"
+    },
+    {
+      "id": 164,
+      "eo": "Decembro",
+      "fr": "十二月",
+      "lessonId": 43,
+      "category": "名字"
+    },
+    {
+      "id": 165,
+      "eo": "Decidi",
+      "fr": "决定",
+      "lessonId": 87,
+      "category": "动词"
+    },
+    {
+      "id": 166,
+      "eo": "Deĉifri",
+      "fr": "破译 / 解码",
+      "lessonId": 88,
+      "category": "动词"
+    },
+    {
+      "id": 167,
+      "eo": "Defekto",
+      "fr": "瑕疵 / 缺陷",
+      "lessonId": 72,
+      "category": "名字"
+    },
+    {
+      "id": 168,
+      "eo": "Defio",
+      "fr": "挑战",
+      "lessonId": 66,
+      "category": "名字"
+    },
+    {
+      "id": 169,
+      "eo": "Dek",
+      "fr": "十",
+      "lessonId": 10,
+      "category": "数字 / 数词"
+    },
+    {
+      "id": 170,
+      "eo": "Dek du",
+      "fr": "十二",
+      "lessonId": 12,
+      "category": "数字 / 数词"
+    },
+    {
+      "id": 171,
+      "eo": "Dek kvar",
+      "fr": "十四",
+      "lessonId": 14,
+      "category": "数字 / 数词"
+    },
+    {
+      "id": 172,
+      "eo": "Dek kvin",
+      "fr": "十五",
+      "lessonId": 15,
+      "category": "数字 / 数词"
+    },
+    {
+      "id": 173,
+      "eo": "Dek naŭ",
+      "fr": "十九",
+      "lessonId": 19,
+      "category": "数字 / 数词"
+    },
+    {
+      "id": 174,
+      "eo": "Dek ok",
+      "fr": "十八",
+      "lessonId": 18,
+      "category": "数字 / 数词"
+    },
+    {
+      "id": 175,
+      "eo": "Dek sep",
+      "fr": "十七",
+      "lessonId": 17,
+      "category": "数字 / 数词"
+    },
+    {
+      "id": 176,
+      "eo": "Dek ses",
+      "fr": "十六",
+      "lessonId": 16,
+      "category": "数字 / 数词"
+    },
+    {
+      "id": 177,
+      "eo": "Dekstren",
+      "fr": "向右边",
+      "lessonId": 62,
+      "category": "副词"
+    },
+    {
+      "id": 178,
+      "eo": "Dek tri",
+      "fr": "十三",
+      "lessonId": 13,
+      "category": "数字 / 数词"
+    },
+    {
+      "id": 179,
+      "eo": "Dek unu",
+      "fr": "十一",
+      "lessonId": 11,
+      "category": "数字 / 数词"
+    },
+    {
+      "id": 180,
+      "eo": "Demandi",
+      "fr": "询问 / 请求",
+      "lessonId": 27,
+      "category": "动词"
+    },
+    {
+      "id": 181,
+      "eo": "Denove",
+      "fr": "再次 / 重新",
+      "lessonId": 14,
+      "category": "副词"
+    },
+    {
+      "id": 182,
+      "eo": "Densa",
+      "fr": "茂密的 / 浓密的",
+      "lessonId": 24,
+      "category": "形容词"
+    },
+    {
+      "id": 183,
+      "eo": "Dentrado",
+      "fr": "齿轮 / 机械装置",
+      "lessonId": 41,
+      "category": "名字"
+    },
+    {
+      "id": 184,
+      "eo": "Des",
+      "fr": "就越（用于 ju... des...）",
+      "lessonId": 69,
+      "category": "副词"
+    },
+    {
+      "id": 185,
+      "eo": "Desegni",
+      "fr": "画 / 绘制",
+      "lessonId": 88,
+      "category": "动词"
+    },
+    {
+      "id": 186,
+      "eo": "Detalo",
+      "fr": "细节",
+      "lessonId": 40,
+      "category": "名字"
+    },
+    {
+      "id": 187,
+      "eo": "Detrui",
+      "fr": "摧毁 / 破坏",
+      "lessonId": 45,
+      "category": "动词"
+    },
+    {
+      "id": 188,
+      "eo": "Detruita",
+      "fr": "被摧毁的",
+      "lessonId": 45,
+      "category": "形容词（过去被动分词）"
+    },
+    {
+      "id": 189,
+      "eo": "Devas",
+      "fr": "必须 / 应当",
+      "lessonId": 13,
+      "category": "动词"
+    },
+    {
+      "id": 190,
+      "eo": "Digno",
+      "fr": "尊严",
+      "lessonId": 85,
+      "category": "名字"
+    },
+    {
+      "id": 191,
+      "eo": "Dimanĉo",
+      "fr": "星期日",
+      "lessonId": 43,
+      "category": "名字"
+    },
+    {
+      "id": 192,
+      "eo": "Dio",
+      "fr": "上帝 / 神",
+      "lessonId": 31,
+      "category": "名字"
+    },
+    {
+      "id": 193,
+      "eo": "Direkto",
+      "fr": "方向",
+      "lessonId": 54,
+      "category": "名字"
+    },
+    {
+      "id": 194,
+      "eo": "Direktoro",
+      "fr": "馆长 / 主任 / 导演",
+      "lessonId": 67,
+      "category": "名字"
+    },
+    {
+      "id": 195,
+      "eo": "Diri",
+      "fr": "说",
+      "lessonId": 31,
+      "category": "动词"
+    },
+    {
+      "id": 196,
+      "eo": "Disbati",
+      "fr": "驱散 / 强行驱离",
+      "lessonId": 54,
+      "category": "动词"
+    },
+    {
+      "id": 197,
+      "eo": "Disdoni",
+      "fr": "分发 / 分配",
+      "lessonId": 54,
+      "category": "动词"
+    },
+    {
+      "id": 198,
+      "eo": "Disiĝi",
+      "fr": "散开 / 消散",
+      "lessonId": 54,
+      "category": "动词"
+    },
+    {
+      "id": 199,
+      "eo": "Disiri",
+      "fr": "分道扬镳 / 各自走散",
+      "lessonId": 54,
+      "category": "动词"
+    },
+    {
+      "id": 200,
+      "eo": "Disĵeti",
+      "fr": "撒开 / 散播",
+      "lessonId": 54,
+      "category": "动词"
+    },
+    {
+      "id": 201,
+      "eo": "Diskonigi",
+      "fr": "泄露 / 传扬",
+      "lessonId": 54,
+      "category": "动词"
+    },
+    {
+      "id": 202,
+      "eo": "Diskreta",
+      "fr": "谨慎的 / 守口如瓶的",
+      "lessonId": 26,
+      "category": "形容词"
+    },
+    {
+      "id": 203,
+      "eo": "Disrompi",
+      "fr": "打碎 / 粉碎",
+      "lessonId": 54,
+      "category": "动词"
+    },
+    {
+      "id": 204,
+      "eo": "Disŝiri",
+      "fr": "撕碎（成碎片）",
+      "lessonId": 54,
+      "category": "动词"
+    },
+    {
+      "id": 205,
+      "eo": "Distanco",
+      "fr": "距离",
+      "lessonId": 23,
+      "category": "名字"
+    },
+    {
+      "id": 206,
+      "eo": "Disvastigi",
+      "fr": "传播 / 扩散",
+      "lessonId": 54,
+      "category": "动词"
+    },
+    {
+      "id": 207,
+      "eo": "Do",
+      "fr": "所以 / 因此",
+      "lessonId": 18,
+      "category": "连词"
+    },
+    {
+      "id": 208,
+      "eo": "Doktoro",
+      "fr": "医生 / 大夫",
+      "lessonId": 79,
+      "category": "名字"
+    },
+    {
+      "id": 209,
+      "eo": "Dokumentaro",
+      "fr": "文件资料",
+      "lessonId": 17,
+      "category": "名字"
+    },
+    {
+      "id": 210,
+      "eo": "Doloro",
+      "fr": "疼痛",
+      "lessonId": 50,
+      "category": "名字"
+    },
+    {
+      "id": 211,
+      "eo": "Domaĉo",
+      "fr": "破屋 / 陋室",
+      "lessonId": 67,
+      "category": "名字"
+    },
+    {
+      "id": 212,
+      "eo": "Domaro",
+      "fr": "领地 / 领域",
+      "lessonId": 17,
+      "category": "名字"
+    },
+    {
+      "id": 213,
+      "eo": "Domego",
+      "fr": "庄园 / 宅邸",
+      "lessonId": 19,
+      "category": "名字"
+    },
+    {
+      "id": 214,
+      "eo": "Domo",
+      "fr": "房子",
+      "lessonId": 16,
+      "category": "名字"
+    },
+    {
+      "id": 215,
+      "eo": "Doni",
+      "fr": "给",
+      "lessonId": 31,
+      "category": "动词"
+    },
+    {
+      "id": 216,
+      "eo": "Dormi",
+      "fr": "睡觉",
+      "lessonId": 25,
+      "category": "动词"
+    },
+    {
+      "id": 217,
+      "eo": "Dormis",
+      "fr": "睡觉（过去时）",
+      "lessonId": 11,
+      "category": "动词"
+    },
+    {
+      "id": 218,
+      "eo": "Dosiero",
+      "fr": "档案 / 卷宗",
+      "lessonId": 80,
+      "category": "名字"
+    },
+    {
+      "id": 219,
+      "eo": "Dozo",
+      "fr": "剂量",
+      "lessonId": 79,
+      "category": "名字"
+    },
+    {
+      "id": 220,
+      "eo": "Droni",
+      "fr": "溺水 / 淹死",
+      "lessonId": 75,
+      "category": "动词"
+    },
+    {
+      "id": 221,
+      "eo": "Du",
+      "fr": "二",
+      "lessonId": 2,
+      "category": "数字 / 数词"
+    },
+    {
+      "id": 222,
+      "eo": "Dudek",
+      "fr": "二十",
+      "lessonId": 20,
+      "category": "数字 / 数词"
+    },
+    {
+      "id": 223,
+      "eo": "Dudek du",
+      "fr": "二十二",
+      "lessonId": 22,
+      "category": "数字 / 数词"
+    },
+    {
+      "id": 224,
+      "eo": "Dudek tri",
+      "fr": "二十三",
+      "lessonId": 23,
+      "category": "数字 / 数词"
+    },
+    {
+      "id": 225,
+      "eo": "Dudek unu",
+      "fr": "二十一",
+      "lessonId": 21,
+      "category": "数字 / 数词"
+    },
+    {
+      "id": 226,
+      "eo": "Dum",
+      "fr": "在……期间",
+      "lessonId": 41,
+      "category": "介词"
+    },
+    {
+      "id": 227,
+      "eo": "Dungi",
+      "fr": "雇佣 / 聘请",
+      "lessonId": 80,
+      "category": "动词"
+    },
+    {
+      "id": 228,
+      "eo": "Duobla",
+      "fr": "双倍的 / 两倍的",
+      "lessonId": 78,
+      "category": "形容词"
+    },
+    {
+      "id": 229,
+      "eo": "Duono",
+      "fr": "一半 / 半",
+      "lessonId": 41,
+      "category": "名字"
+    },
+    {
+      "id": 230,
+      "eo": "Duope",
+      "fr": "两人一起 / 成双地",
+      "lessonId": 78,
+      "category": "副词"
+    },
+    {
+      "id": 231,
+      "eo": "Ebla",
+      "fr": "可能的",
+      "lessonId": 57,
+      "category": "形容词"
+    },
+    {
+      "id": 232,
+      "eo": "Eble",
+      "fr": "也许 / 可能",
+      "lessonId": 11,
+      "category": "副词"
+    },
+    {
+      "id": 233,
+      "eo": "Eĉ",
+      "fr": "甚至 / 连",
+      "lessonId": 68,
+      "category": "副词"
+    },
+    {
+      "id": 234,
+      "eo": "Efektive",
+      "fr": "确实 / 实际上",
+      "lessonId": 81,
+      "category": "副词"
+    },
+    {
+      "id": 235,
+      "eo": "Egoismo",
+      "fr": "利己主义 / 自私",
+      "lessonId": 85,
+      "category": "名字"
+    },
+    {
+      "id": 236,
+      "eo": "Ekaŭdi",
+      "fr": "突然听到",
+      "lessonId": 52,
+      "category": "动词"
+    },
+    {
+      "id": 237,
+      "eo": "Ekbrili",
+      "fr": "闪烁 / 闪耀",
+      "lessonId": 52,
+      "category": "动词"
+    },
+    {
+      "id": 238,
+      "eo": "Ekde",
+      "fr": "自从 / 从……起",
+      "lessonId": 65,
+      "category": "介词"
+    },
+    {
+      "id": 239,
+      "eo": "Ekdormi",
+      "fr": "入睡",
+      "lessonId": 52,
+      "category": "动词"
+    },
+    {
+      "id": 240,
+      "eo": "Eki",
+      "fr": "开始",
+      "lessonId": 52,
+      "category": "动词"
+    },
+    {
+      "id": 241,
+      "eo": "Ekiri",
+      "fr": "出发 / 离开",
+      "lessonId": 52,
+      "category": "动词"
+    },
+    {
+      "id": 242,
+      "eo": "Ekkrii",
+      "fr": "惊呼 / 大喊",
+      "lessonId": 52,
+      "category": "动词"
+    },
+    {
+      "id": 243,
+      "eo": "Eksamiko",
+      "fr": "老朋友 / 昔日好友",
+      "lessonId": 73,
+      "category": "名字"
+    },
+    {
+      "id": 244,
+      "eo": "Ekscito",
+      "fr": "兴奋 / 激动",
+      "lessonId": 66,
+      "category": "名字"
+    },
+    {
+      "id": 245,
+      "eo": "Eksdirektoro",
+      "fr": "前任馆长 / 前任主任",
+      "lessonId": 73,
+      "category": "名字"
+    },
+    {
+      "id": 246,
+      "eo": "Eksperto",
+      "fr": "专家",
+      "lessonId": 78,
+      "category": "名字"
+    },
+    {
+      "id": 247,
+      "eo": "Ekspozicio",
+      "fr": "展览",
+      "lessonId": 86,
+      "category": "名字"
+    },
+    {
+      "id": 248,
+      "eo": "Ekstari",
+      "fr": "突然站起",
+      "lessonId": 52,
+      "category": "动词"
+    },
+    {
+      "id": 249,
+      "eo": "Ekster",
+      "fr": "在外面",
+      "lessonId": 18,
+      "category": "介词"
+    },
+    {
+      "id": 250,
+      "eo": "Ekvidi",
+      "fr": "瞥见 / 发现",
+      "lessonId": 52,
+      "category": "动词"
+    },
+    {
+      "id": 251,
+      "eo": "Ekzamenas",
+      "fr": "检查 / 审视",
+      "lessonId": 6,
+      "category": "动词"
+    },
+    {
+      "id": 252,
+      "eo": "El",
+      "fr": "从……里面 / 出自",
+      "lessonId": 18,
+      "category": "介词"
+    },
+    {
+      "id": 253,
+      "eo": "Elekti",
+      "fr": "选择",
+      "lessonId": 47,
+      "category": "动词"
+    },
+    {
+      "id": 254,
+      "eo": "Elektito",
+      "fr": "被选中的",
+      "lessonId": 47,
+      "category": "名词（分词）"
+    },
+    {
+      "id": 255,
+      "eo": "Elekto",
+      "fr": "选择",
+      "lessonId": 32,
+      "category": "名字"
+    },
+    {
+      "id": 256,
+      "eo": "Elektronika",
+      "fr": "电子的",
+      "lessonId": 86,
+      "category": "形容词"
+    },
+    {
+      "id": 257,
+      "eo": "Eliras",
+      "fr": "出去 / 出来",
+      "lessonId": 18,
+      "category": "动词"
+    },
+    {
+      "id": 258,
+      "eo": "Elirejo",
+      "fr": "出口 / 出路",
+      "lessonId": 69,
+      "category": "名字"
+    },
+    {
+      "id": 259,
+      "eo": "Elkore",
+      "fr": "衷心地 / 诚挚地",
+      "lessonId": 87,
+      "category": "副词"
+    },
+    {
+      "id": 260,
+      "eo": "Elsendi",
+      "fr": "发送 / 广播 / 发射",
+      "lessonId": 71,
+      "category": "动词"
+    },
+    {
+      "id": 261,
+      "eo": "Enhavo",
+      "fr": "内容物",
+      "lessonId": 15,
+      "category": "名字"
+    },
+    {
+      "id": 262,
+      "eo": "Enigmo",
+      "fr": "谜语",
+      "lessonId": 40,
+      "category": "名字"
+    },
+    {
+      "id": 263,
+      "eo": "Eniri",
+      "fr": "进入",
+      "lessonId": 34,
+      "category": "动词"
+    },
+    {
+      "id": 264,
+      "eo": "Eniris",
+      "fr": "进入（过去时）",
+      "lessonId": 11,
+      "category": "动词"
+    },
+    {
+      "id": 265,
+      "eo": "Enmeti",
+      "fr": "插入 / 嵌入",
+      "lessonId": 34,
+      "category": "动词"
+    },
+    {
+      "id": 266,
+      "eo": "Entute",
+      "fr": "总共 / 合计",
+      "lessonId": 78,
+      "category": "副词"
+    },
+    {
+      "id": 267,
+      "eo": "Eraro",
+      "fr": "错误",
+      "lessonId": 89,
+      "category": "名字"
+    },
+    {
+      "id": 268,
+      "eo": "Ereto",
+      "fr": "微粒 / 原子",
+      "lessonId": 60,
+      "category": "名字"
+    },
+    {
+      "id": 269,
+      "eo": "Ero",
+      "fr": "要素 / 碎片",
+      "lessonId": 60,
+      "category": "名字"
+    },
+    {
+      "id": 270,
+      "eo": "Escepto",
+      "fr": "例外",
+      "lessonId": 85,
+      "category": "名字"
+    },
+    {
+      "id": 271,
+      "eo": "Eskapo",
+      "fr": "逃脱 / 越狱",
+      "lessonId": 23,
+      "category": "名字"
+    },
+    {
+      "id": 272,
+      "eo": "Esperantisto",
+      "fr": "世界语者",
+      "lessonId": 89,
+      "category": "名字"
+    },
+    {
+      "id": 273,
+      "eo": "Esperanto",
+      "fr": "世界语",
+      "lessonId": 89,
+      "category": "专有名词"
+    },
+    {
+      "id": 274,
+      "eo": "Esplori",
+      "fr": "调查 / 勘查 / 分析",
+      "lessonId": 76,
+      "category": "动词"
+    },
+    {
+      "id": 275,
+      "eo": "Estas",
+      "fr": "是（现在时）",
+      "lessonId": 1,
+      "category": "动词"
+    },
+    {
+      "id": 276,
+      "eo": "Estingi",
+      "fr": "熄灭 / 扑灭",
+      "lessonId": 48,
+      "category": "动词"
+    },
+    {
+      "id": 277,
+      "eo": "Estonteco",
+      "fr": "未来",
+      "lessonId": 44,
+      "category": "名字"
+    },
+    {
+      "id": 278,
+      "eo": "Estro",
+      "fr": "首领 / 主管",
+      "lessonId": 47,
+      "category": "名字"
+    },
+    {
+      "id": 279,
+      "eo": "Estu",
+      "fr": "是 / 保持（祈使）",
+      "lessonId": 31,
+      "category": "动词（命令式）"
+    },
+    {
+      "id": 280,
+      "eo": "Etaĝo",
+      "fr": "楼层",
+      "lessonId": 19,
+      "category": "名字"
+    },
+    {
+      "id": 281,
+      "eo": "Eterna",
+      "fr": "永恒的",
+      "lessonId": 37,
+      "category": "形容词"
+    },
+    {
+      "id": 282,
+      "eo": "Eŭropo",
+      "fr": "欧洲",
+      "lessonId": 22,
+      "category": "专有名词"
+    },
+    {
+      "id": 283,
+      "eo": "Facile",
+      "fr": "轻易地 / 容易地",
+      "lessonId": 26,
+      "category": "副词"
+    },
+    {
+      "id": 284,
+      "eo": "Facileco",
+      "fr": "容易 / 简便",
+      "lessonId": 89,
+      "category": "名字"
+    },
+    {
+      "id": 285,
+      "eo": "Fadeno",
+      "fr": "线",
+      "lessonId": 40,
+      "category": "名字"
+    },
+    {
+      "id": 286,
+      "eo": "Fajrero",
+      "fr": "火花 / 火星",
+      "lessonId": 60,
+      "category": "名字"
+    },
+    {
+      "id": 287,
+      "eo": "Fakte",
+      "fr": "事实上 / 实际上",
+      "lessonId": 81,
+      "category": "副词"
+    },
+    {
+      "id": 288,
+      "eo": "Falado",
+      "fr": "坠落 / 跌倒",
+      "lessonId": 53,
+      "category": "名词（-AD-）"
+    },
+    {
+      "id": 289,
+      "eo": "Fali",
+      "fr": "掉落 / 跌倒",
+      "lessonId": 53,
+      "category": "动词"
+    },
+    {
+      "id": 290,
+      "eo": "Falsa",
+      "fr": "假的 / 伪造的 / 冒牌的",
+      "lessonId": 72,
+      "category": "形容词"
+    },
+    {
+      "id": 291,
+      "eo": "Falsado",
+      "fr": "伪造 / 假冒",
+      "lessonId": 76,
+      "category": "名字"
+    },
+    {
+      "id": 292,
+      "eo": "Familio",
+      "fr": "家族 / 家庭",
+      "lessonId": 17,
+      "category": "名字"
+    },
+    {
+      "id": 293,
+      "eo": "Fantomo",
+      "fr": "幽灵 / 鬼魂",
+      "lessonId": 46,
+      "category": "名字"
+    },
+    {
+      "id": 294,
+      "eo": "Fari",
+      "fr": "做",
+      "lessonId": 45,
+      "category": "动词"
+    },
+    {
+      "id": 295,
+      "eo": "Faris",
+      "fr": "做（过去时）",
+      "lessonId": 11,
+      "category": "动词"
+    },
+    {
+      "id": 296,
+      "eo": "Farita",
+      "fr": "已完成的 / 做好的",
+      "lessonId": 45,
+      "category": "形容词（过去被动分词）"
+    },
+    {
+      "id": 297,
+      "eo": "Februaro",
+      "fr": "二月",
+      "lessonId": 43,
+      "category": "名字"
+    },
+    {
+      "id": 298,
+      "eo": "Feliĉe",
+      "fr": "幸好 / 幸运地",
+      "lessonId": 75,
+      "category": "副词"
+    },
+    {
+      "id": 299,
+      "eo": "Feliĉo",
+      "fr": "幸福",
+      "lessonId": 86,
+      "category": "名字"
+    },
+    {
+      "id": 300,
+      "eo": "Fenestreto",
+      "fr": "天窗 / 老虎窗",
+      "lessonId": 23,
+      "category": "名字"
+    },
+    {
+      "id": 301,
+      "eo": "Fenestro",
+      "fr": "窗户",
+      "lessonId": 4,
+      "category": "名字"
+    },
+    {
+      "id": 302,
+      "eo": "Feraĵo",
+      "fr": "铁制品",
+      "lessonId": 58,
+      "category": "名字"
+    },
+    {
+      "id": 303,
+      "eo": "Ferdeko",
+      "fr": "甲板（船）",
+      "lessonId": 13,
+      "category": "名字"
+    },
+    {
+      "id": 304,
+      "eo": "Feriado",
+      "fr": "假期 / 休假",
+      "lessonId": 90,
+      "category": "名字"
+    },
+    {
+      "id": 305,
+      "eo": "Fermado",
+      "fr": "关闭 / 封闭",
+      "lessonId": 53,
+      "category": "名词（-AD-）"
+    },
+    {
+      "id": 306,
+      "eo": "Fermi",
+      "fr": "关闭",
+      "lessonId": 45,
+      "category": "动词"
+    },
+    {
+      "id": 307,
+      "eo": "Fermita",
+      "fr": "关着的",
+      "lessonId": 13,
+      "category": "形容词"
+    },
+    {
+      "id": 308,
+      "eo": "Fero",
+      "fr": "铁（金属）",
+      "lessonId": 66,
+      "category": "名字"
+    },
+    {
+      "id": 309,
+      "eo": "Festi",
+      "fr": "庆祝",
+      "lessonId": 81,
+      "category": "动词"
+    },
+    {
+      "id": 310,
+      "eo": "Fiabo (sinistra)",
+      "fr": "阴森的吠声",
+      "lessonId": 59,
+      "category": "名字"
+    },
+    {
+      "id": 311,
+      "eo": "Fiafero",
+      "fr": "可疑的勾当",
+      "lessonId": 59,
+      "category": "名字"
+    },
+    {
+      "id": 312,
+      "eo": "Fiaski",
+      "fr": "失败 / 落空",
+      "lessonId": 83,
+      "category": "动词"
+    },
+    {
+      "id": 313,
+      "eo": "Fidi",
+      "fr": "信任",
+      "lessonId": 26,
+      "category": "动词"
+    },
+    {
+      "id": 314,
+      "eo": "Fiere",
+      "fr": "骄傲地 / 昂首地",
+      "lessonId": 18,
+      "category": "副词"
+    },
+    {
+      "id": 315,
+      "eo": "Fierulo",
+      "fr": "傲慢的人",
+      "lessonId": 82,
+      "category": "名字"
+    },
+    {
+      "id": 316,
+      "eo": "Fihomo",
+      "fr": "恶棍 / 歹徒",
+      "lessonId": 59,
+      "category": "名字"
+    },
+    {
+      "id": 317,
+      "eo": "Filoko",
+      "fr": "臭名昭著的地方",
+      "lessonId": 59,
+      "category": "名字"
+    },
+    {
+      "id": 318,
+      "eo": "Financa",
+      "fr": "金融的 / 财务的",
+      "lessonId": 80,
+      "category": "形容词"
+    },
+    {
+      "id": 319,
+      "eo": "Fine",
+      "fr": "终于 / 最后",
+      "lessonId": 16,
+      "category": "副词"
+    },
+    {
+      "id": 320,
+      "eo": "Fingringo",
+      "fr": "顶针",
+      "lessonId": 73,
+      "category": "名字"
+    },
+    {
+      "id": 321,
+      "eo": "Fini",
+      "fr": "完成 / 结束",
+      "lessonId": 44,
+      "category": "动词"
+    },
+    {
+      "id": 322,
+      "eo": "Finigi",
+      "fr": "完成 / 结束",
+      "lessonId": 34,
+      "category": "动词"
+    },
+    {
+      "id": 323,
+      "eo": "Finiĝi",
+      "fr": "结束 / 完结",
+      "lessonId": 88,
+      "category": "动词"
+    },
+    {
+      "id": 324,
+      "eo": "Fino",
+      "fr": "结局 / 结尾",
+      "lessonId": 75,
+      "category": "名字"
+    },
+    {
+      "id": 325,
+      "eo": "Flakono",
+      "fr": "小瓶 / 药瓶",
+      "lessonId": 79,
+      "category": "名字"
+    },
+    {
+      "id": 326,
+      "eo": "Flanka",
+      "fr": "侧面的",
+      "lessonId": 18,
+      "category": "形容词"
+    },
+    {
+      "id": 327,
+      "eo": "Flanko",
+      "fr": "侧面 / 一侧",
+      "lessonId": 83,
+      "category": "名字"
+    },
+    {
+      "id": 328,
+      "eo": "Flava",
+      "fr": "黄色的",
+      "lessonId": 30,
+      "category": "形容词"
+    },
+    {
+      "id": 329,
+      "eo": "Floreto",
+      "fr": "小花",
+      "lessonId": 23,
+      "category": "名字"
+    },
+    {
+      "id": 330,
+      "eo": "Floro",
+      "fr": "花",
+      "lessonId": 23,
+      "category": "名字"
+    },
+    {
+      "id": 331,
+      "eo": "Flugi",
+      "fr": "飞翔（鸟）",
+      "lessonId": 38,
+      "category": "动词"
+    },
+    {
+      "id": 332,
+      "eo": "Flui",
+      "fr": "流淌 / 下沉",
+      "lessonId": 45,
+      "category": "动词"
+    },
+    {
+      "id": 333,
+      "eo": "Flustri",
+      "fr": "低语 / 耳语",
+      "lessonId": 37,
+      "category": "动词"
+    },
+    {
+      "id": 334,
+      "eo": "Folioj",
+      "fr": "树叶",
+      "lessonId": 25,
+      "category": "名字"
+    },
+    {
+      "id": 335,
+      "eo": "Fondi",
+      "fr": "创立 / 建立",
+      "lessonId": 87,
+      "category": "动词"
+    },
+    {
+      "id": 336,
+      "eo": "Fonduso",
+      "fr": "基金会 / 基金（金融）",
+      "lessonId": 87,
+      "category": "名字"
+    },
+    {
+      "id": 337,
+      "eo": "For",
+      "fr": "远离（在远处）",
+      "lessonId": 64,
+      "category": "副词"
+    },
+    {
+      "id": 338,
+      "eo": "Forgesi",
+      "fr": "忘记",
+      "lessonId": 27,
+      "category": "动词"
+    },
+    {
+      "id": 339,
+      "eo": "Forgesito",
+      "fr": "被遗忘的",
+      "lessonId": 47,
+      "category": "名词（分词）"
+    },
+    {
+      "id": 340,
+      "eo": "Forigi",
+      "fr": "清除 / 移走 / 去除",
+      "lessonId": 79,
+      "category": "动词"
+    },
+    {
+      "id": 341,
+      "eo": "Foriras",
+      "fr": "离开 / 走开",
+      "lessonId": 15,
+      "category": "动词"
+    },
+    {
+      "id": 342,
+      "eo": "Foriro",
+      "fr": "出发 / 离开",
+      "lessonId": 31,
+      "category": "名字"
+    },
+    {
+      "id": 343,
+      "eo": "Forĵeti",
+      "fr": "扔到远处 / 抛弃",
+      "lessonId": 83,
+      "category": "动词"
+    },
+    {
+      "id": 344,
+      "eo": "Forkuri",
+      "fr": "逃跑（跑远）",
+      "lessonId": 38,
+      "category": "动词"
+    },
+    {
+      "id": 345,
+      "eo": "Forkuris",
+      "fr": "逃跑（过去时）",
+      "lessonId": 11,
+      "category": "动词"
+    },
+    {
+      "id": 346,
+      "eo": "Forlasita",
+      "fr": "被遗弃的 / 荒废的",
+      "lessonId": 25,
+      "category": "形容词"
+    },
+    {
+      "id": 347,
+      "eo": "Formo",
+      "fr": "形状",
+      "lessonId": 34,
+      "category": "名字"
+    },
+    {
+      "id": 348,
+      "eo": "Forta",
+      "fr": "强壮的 / 强烈的",
+      "lessonId": 13,
+      "category": "形容词"
+    },
+    {
+      "id": 349,
+      "eo": "Foti",
+      "fr": "拍照 / 摄影",
+      "lessonId": 67,
+      "category": "动词"
+    },
+    {
+      "id": 350,
+      "eo": "Foto",
+      "fr": "照片",
+      "lessonId": 44,
+      "category": "名字"
+    },
+    {
+      "id": 351,
+      "eo": "Frapado",
+      "fr": "敲击声 / 打击",
+      "lessonId": 53,
+      "category": "名词（-AD-）"
+    },
+    {
+      "id": 352,
+      "eo": "Frapi",
+      "fr": "敲打 / 击打",
+      "lessonId": 45,
+      "category": "动词"
+    },
+    {
+      "id": 353,
+      "eo": "Fraŭlino",
+      "fr": "小姐",
+      "lessonId": 72,
+      "category": "名字"
+    },
+    {
+      "id": 354,
+      "eo": "Fremda",
+      "fr": "陌生的 / 外国的",
+      "lessonId": 61,
+      "category": "形容词"
+    },
+    {
+      "id": 355,
+      "eo": "Freneza",
+      "fr": "疯狂的 / 愚蠢的",
+      "lessonId": 26,
+      "category": "形容词"
+    },
+    {
+      "id": 356,
+      "eo": "Freŝa",
+      "fr": "新鲜的 / 清凉的",
+      "lessonId": 25,
+      "category": "形容词"
+    },
+    {
+      "id": 357,
+      "eo": "Fuĝi",
+      "fr": "逃跑",
+      "lessonId": 48,
+      "category": "动词"
+    },
+    {
+      "id": 358,
+      "eo": "Funkcii",
+      "fr": "运转 / 工作",
+      "lessonId": 66,
+      "category": "动词"
+    },
+    {
+      "id": 359,
+      "eo": "Gajni",
+      "fr": "赢 / 获胜",
+      "lessonId": 81,
+      "category": "动词"
+    },
+    {
+      "id": 360,
+      "eo": "Ganto",
+      "fr": "手套",
+      "lessonId": 50,
+      "category": "名字"
+    },
+    {
+      "id": 361,
+      "eo": "Garantii",
+      "fr": "保证 / 确保",
+      "lessonId": 72,
+      "category": "动词"
+    },
+    {
+      "id": 362,
+      "eo": "Gardi",
+      "fr": "保管 / 守卫",
+      "lessonId": 31,
+      "category": "动词"
+    },
+    {
+      "id": 363,
+      "eo": "Gardisto",
+      "fr": "守卫",
+      "lessonId": 8,
+      "category": "名字"
+    },
+    {
+      "id": 364,
+      "eo": "Gardoturo",
+      "fr": "瞭望塔",
+      "lessonId": 65,
+      "category": "名字"
+    },
+    {
+      "id": 365,
+      "eo": "Gasto",
+      "fr": "客人",
+      "lessonId": 27,
+      "category": "名字"
+    },
+    {
+      "id": 366,
+      "eo": "Geamikoj",
+      "fr": "朋友们（男女混合）",
+      "lessonId": 55,
+      "category": "名字"
+    },
+    {
+      "id": 367,
+      "eo": "Gefratoj",
+      "fr": "兄弟姐妹",
+      "lessonId": 55,
+      "category": "名字"
+    },
+    {
+      "id": 368,
+      "eo": "Geinstruistoj",
+      "fr": "老师们（男女混合）",
+      "lessonId": 55,
+      "category": "名字"
+    },
+    {
+      "id": 369,
+      "eo": "Genia",
+      "fr": "极好的 / 天才的",
+      "lessonId": 15,
+      "category": "形容词"
+    },
+    {
+      "id": 370,
+      "eo": "Gepatroj",
+      "fr": "父母",
+      "lessonId": 55,
+      "category": "名字"
+    },
+    {
+      "id": 371,
+      "eo": "Gesinjoroj",
+      "fr": "女士们先生们",
+      "lessonId": 20,
+      "category": "代词"
+    },
+    {
+      "id": 372,
+      "eo": "Giganta",
+      "fr": "巨大的",
+      "lessonId": 17,
+      "category": "形容词"
+    },
+    {
+      "id": 373,
+      "eo": "Glavingo",
+      "fr": "剑鞘",
+      "lessonId": 73,
+      "category": "名字"
+    },
+    {
+      "id": 374,
+      "eo": "Glavo",
+      "fr": "剑",
+      "lessonId": 73,
+      "category": "名字"
+    },
+    {
+      "id": 375,
+      "eo": "Gliti",
+      "fr": "滑动 / 滑倒",
+      "lessonId": 32,
+      "category": "动词"
+    },
+    {
+      "id": 376,
+      "eo": "Gliti",
+      "fr": "滑动 / 滑倒",
+      "lessonId": 48,
+      "category": "动词"
+    },
+    {
+      "id": 377,
+      "eo": "Golfeto",
+      "fr": "小海湾",
+      "lessonId": 65,
+      "category": "名字"
+    },
+    {
+      "id": 378,
+      "eo": "Granda",
+      "fr": "大的",
+      "lessonId": 2,
+      "category": "形容词"
+    },
+    {
+      "id": 379,
+      "eo": "Gratetoj",
+      "fr": "擦伤（复数）",
+      "lessonId": 83,
+      "category": "名字"
+    },
+    {
+      "id": 380,
+      "eo": "Gratuli",
+      "fr": "祝贺",
+      "lessonId": 87,
+      "category": "动词"
+    },
+    {
+      "id": 381,
+      "eo": "Grava(j)",
+      "fr": "重要的",
+      "lessonId": 5,
+      "category": "形容词"
+    },
+    {
+      "id": 382,
+      "eo": "Gravi",
+      "fr": "重要 / 要紧",
+      "lessonId": 68,
+      "category": "动词"
+    },
+    {
+      "id": 383,
+      "eo": "Gravinda",
+      "fr": "显要的 / 值得注意的",
+      "lessonId": 23,
+      "category": "形容词"
+    },
+    {
+      "id": 384,
+      "eo": "Grimpado",
+      "fr": "攀登 / 爬升",
+      "lessonId": 65,
+      "category": "名字"
+    },
+    {
+      "id": 385,
+      "eo": "Grimpi",
+      "fr": "攀爬",
+      "lessonId": 69,
+      "category": "动词"
+    },
+    {
+      "id": 386,
+      "eo": "Griza",
+      "fr": "灰色的",
+      "lessonId": 45,
+      "category": "形容词"
+    },
+    {
+      "id": 387,
+      "eo": "Guto",
+      "fr": "滴 / 水滴",
+      "lessonId": 79,
+      "category": "名字"
+    },
+    {
+      "id": 388,
+      "eo": "Gvidi",
+      "fr": "引导 / 带领",
+      "lessonId": 64,
+      "category": "动词"
+    },
+    {
+      "id": 389,
+      "eo": "Ĝardeneto",
+      "fr": "小花园",
+      "lessonId": 23,
+      "category": "名字"
+    },
+    {
+      "id": 390,
+      "eo": "Ĝardeno",
+      "fr": "花园",
+      "lessonId": 19,
+      "category": "名字"
+    },
+    {
+      "id": 391,
+      "eo": "Ĝeni",
+      "fr": "打扰 / 妨碍",
+      "lessonId": 26,
+      "category": "动词"
+    },
+    {
+      "id": 392,
+      "eo": "Ĝi",
+      "fr": "它",
+      "lessonId": 2,
+      "category": "代词"
+    },
+    {
+      "id": 393,
+      "eo": "Ĝis",
+      "fr": "直到",
+      "lessonId": 29,
+      "category": "介词"
+    },
+    {
+      "id": 394,
+      "eo": "Ĝis kiam",
+      "fr": "直到……为止 / 只要",
+      "lessonId": 80,
+      "category": "短语 / 词组"
+    },
+    {
+      "id": 395,
+      "eo": "Ĝustatempe",
+      "fr": "及时 / 恰好赶上",
+      "lessonId": 75,
+      "category": "副词"
+    },
+    {
+      "id": 396,
+      "eo": "Halo",
+      "fr": "大厅 / 门厅",
+      "lessonId": 36,
+      "category": "名字"
+    },
+    {
+      "id": 397,
+      "eo": "Halti",
+      "fr": "停下 / 停止",
+      "lessonId": 40,
+      "category": "动词"
+    },
+    {
+      "id": 398,
+      "eo": "Haltigi",
+      "fr": "拦住 / 逮捕（某人/某物）",
+      "lessonId": 51,
+      "category": "动词"
+    },
+    {
+      "id": 399,
+      "eo": "Haltigita",
+      "fr": "逮捕（动作）",
+      "lessonId": 45,
+      "category": "形容词（过去被动分词）"
+    },
+    {
+      "id": 400,
+      "eo": "Halto",
+      "fr": "停止 / 站",
+      "lessonId": 40,
+      "category": "名字"
+    },
+    {
+      "id": 401,
+      "eo": "Hararo",
+      "fr": "一头头发 / 秀发",
+      "lessonId": 17,
+      "category": "名字"
+    },
+    {
+      "id": 402,
+      "eo": "Haro(j)(n)",
+      "fr": "头发",
+      "lessonId": 9,
+      "category": "名字"
+    },
+    {
+      "id": 403,
+      "eo": "Haŭto",
+      "fr": "皮肤",
+      "lessonId": 50,
+      "category": "名字"
+    },
+    {
+      "id": 404,
+      "eo": "Havas",
+      "fr": "有",
+      "lessonId": 6,
+      "category": "动词"
+    },
+    {
+      "id": 405,
+      "eo": "Haveno",
+      "fr": "港口",
+      "lessonId": 12,
+      "category": "名字"
+    },
+    {
+      "id": 406,
+      "eo": "Hela",
+      "fr": "明亮的 / 浅色的",
+      "lessonId": 39,
+      "category": "形容词"
+    },
+    {
+      "id": 407,
+      "eo": "Helpi",
+      "fr": "帮助",
+      "lessonId": 11,
+      "category": "动词"
+    },
+    {
+      "id": 408,
+      "eo": "Heredaĵo",
+      "fr": "遗产",
+      "lessonId": 73,
+      "category": "名字"
+    },
+    {
+      "id": 409,
+      "eo": "Heredi",
+      "fr": "继承",
+      "lessonId": 73,
+      "category": "动词"
+    },
+    {
+      "id": 410,
+      "eo": "Hieraŭ",
+      "fr": "昨天",
+      "lessonId": 8,
+      "category": "副词"
+    },
+    {
+      "id": 411,
+      "eo": "Hodiaŭ",
+      "fr": "今天",
+      "lessonId": 43,
+      "category": "副词"
+    },
+    {
+      "id": 412,
+      "eo": "Homo",
+      "fr": "人（人类）",
+      "lessonId": 18,
+      "category": "名字"
+    },
+    {
+      "id": 413,
+      "eo": "Honoro",
+      "fr": "荣誉",
+      "lessonId": 86,
+      "category": "名字"
+    },
+    {
+      "id": 414,
+      "eo": "Hontinda",
+      "fr": "可耻的 / 丢脸的",
+      "lessonId": 81,
+      "category": "形容词"
+    },
+    {
+      "id": 415,
+      "eo": "Horloĝo",
+      "fr": "时钟",
+      "lessonId": 41,
+      "category": "名字"
+    },
+    {
+      "id": 416,
+      "eo": "Horo",
+      "fr": "小时",
+      "lessonId": 41,
+      "category": "名字"
+    },
+    {
+      "id": 417,
+      "eo": "Humida",
+      "fr": "潮湿的",
+      "lessonId": 74,
+      "category": "形容词"
+    },
+    {
+      "id": 418,
+      "eo": "Hundego",
+      "fr": "大狗",
+      "lessonId": 19,
+      "category": "名字"
+    },
+    {
+      "id": 419,
+      "eo": "Hundo",
+      "fr": "狗",
+      "lessonId": 33,
+      "category": "名字"
+    },
+    {
+      "id": 420,
+      "eo": "Ia",
+      "fr": "某一种（某人）",
+      "lessonId": 36,
+      "category": "形容词（相关词）"
+    },
+    {
+      "id": 421,
+      "eo": "Ial",
+      "fr": "出于某种原因",
+      "lessonId": 27,
+      "category": "副词"
+    },
+    {
+      "id": 422,
+      "eo": "Iam",
+      "fr": "有时 / 曾经",
+      "lessonId": 25,
+      "category": "副词"
+    },
+    {
+      "id": 423,
+      "eo": "Idealismo",
+      "fr": "理想主义",
+      "lessonId": 85,
+      "category": "名字"
+    },
+    {
+      "id": 424,
+      "eo": "Ideo(n)",
+      "fr": "主意 / 想法",
+      "lessonId": 13,
+      "category": "名字"
+    },
+    {
+      "id": 425,
+      "eo": "Ie",
+      "fr": "在某处",
+      "lessonId": 24,
+      "category": "副词"
+    },
+    {
+      "id": 426,
+      "eo": "Iel",
+      "fr": "以某种方式",
+      "lessonId": 26,
+      "category": "副词"
+    },
+    {
+      "id": 427,
+      "eo": "Ien",
+      "fr": "往某处（方向）",
+      "lessonId": 62,
+      "category": "相关词"
+    },
+    {
+      "id": 428,
+      "eo": "Ies",
+      "fr": "向某人",
+      "lessonId": 30,
+      "category": "副词"
+    },
+    {
+      "id": 429,
+      "eo": "Igi",
+      "fr": "使…… / 让……成为",
+      "lessonId": 51,
+      "category": "动词"
+    },
+    {
+      "id": 430,
+      "eo": "Ignori",
+      "fr": "忽视 / 不理会",
+      "lessonId": 90,
+      "category": "动词"
+    },
+    {
+      "id": 431,
+      "eo": "Iĝi",
+      "fr": "变成 / 成为",
+      "lessonId": 50,
+      "category": "动词"
+    },
+    {
+      "id": 432,
+      "eo": "Ili",
+      "fr": "他们 / 她们",
+      "lessonId": 4,
+      "category": "代词"
+    },
+    {
+      "id": 433,
+      "eo": "Ilin",
+      "fr": "他们 / 她们（宾格）",
+      "lessonId": 9,
+      "category": "代词"
+    },
+    {
+      "id": 434,
+      "eo": "Inda",
+      "fr": "值得的 / 有尊严的",
+      "lessonId": 38,
+      "category": "形容词"
+    },
+    {
+      "id": 435,
+      "eo": "Indi",
+      "fr": "值得",
+      "lessonId": 68,
+      "category": "动词"
+    },
+    {
+      "id": 436,
+      "eo": "Indico",
+      "fr": "线索",
+      "lessonId": 4,
+      "category": "名字"
+    },
+    {
+      "id": 437,
+      "eo": "Infaneco",
+      "fr": "童年",
+      "lessonId": 44,
+      "category": "名字"
+    },
+    {
+      "id": 438,
+      "eo": "Informi",
+      "fr": "通知 / 告知",
+      "lessonId": 86,
+      "category": "动词"
+    },
+    {
+      "id": 439,
+      "eo": "Informo(j)(n)",
+      "fr": "信息 / 情报",
+      "lessonId": 12,
+      "category": "名字"
+    },
+    {
+      "id": 440,
+      "eo": "Inko",
+      "fr": "墨水",
+      "lessonId": 46,
+      "category": "名字"
+    },
+    {
+      "id": 441,
+      "eo": "Inkujo",
+      "fr": "墨水瓶",
+      "lessonId": 73,
+      "category": "名字"
+    },
+    {
+      "id": 442,
+      "eo": "Insulo",
+      "fr": "岛屿",
+      "lessonId": 62,
+      "category": "名字"
+    },
+    {
+      "id": 443,
+      "eo": "Inteligenta",
+      "fr": "聪明的",
+      "lessonId": 22,
+      "category": "形容词"
+    },
+    {
+      "id": 444,
+      "eo": "Inter",
+      "fr": "在……之间",
+      "lessonId": 16,
+      "category": "介词"
+    },
+    {
+      "id": 445,
+      "eo": "Interkompreno",
+      "fr": "相互理解",
+      "lessonId": 89,
+      "category": "名字"
+    },
+    {
+      "id": 446,
+      "eo": "Internacia",
+      "fr": "国际的",
+      "lessonId": 89,
+      "category": "形容词"
+    },
+    {
+      "id": 447,
+      "eo": "Interogacio",
+      "fr": "审讯",
+      "lessonId": 81,
+      "category": "名字"
+    },
+    {
+      "id": 448,
+      "eo": "Interveni",
+      "fr": "介入 / 干预",
+      "lessonId": 83,
+      "category": "动词"
+    },
+    {
+      "id": 449,
+      "eo": "Intervjuo",
+      "fr": "采访 / 访谈",
+      "lessonId": 89,
+      "category": "名字"
+    },
+    {
+      "id": 450,
+      "eo": "Inviti",
+      "fr": "邀请",
+      "lessonId": 27,
+      "category": "动词"
+    },
+    {
+      "id": 451,
+      "eo": "Io",
+      "fr": "某事 / 某物",
+      "lessonId": 24,
+      "category": "代词"
+    },
+    {
+      "id": 452,
+      "eo": "Iom",
+      "fr": "一点儿 / 稍微",
+      "lessonId": 29,
+      "category": "副词"
+    },
+    {
+      "id": 453,
+      "eo": "Iros",
+      "fr": "去（将来时）",
+      "lessonId": 12,
+      "category": "动词"
+    },
+    {
+      "id": 454,
+      "eo": "Iu",
+      "fr": "某人 / 有人",
+      "lessonId": 13,
+      "category": "代词"
+    },
+    {
+      "id": 455,
+      "eo": "Izolita",
+      "fr": "孤立的 / 偏僻的",
+      "lessonId": 62,
+      "category": "形容词"
+    },
+    {
+      "id": 456,
+      "eo": "Ja",
+      "fr": "确实 / 的确",
+      "lessonId": 68,
+      "category": "小品词 / 虚词"
+    },
+    {
+      "id": 457,
+      "eo": "Januaro",
+      "fr": "一月",
+      "lessonId": 43,
+      "category": "名字"
+    },
+    {
+      "id": 458,
+      "eo": "Jarcento",
+      "fr": "世纪",
+      "lessonId": 41,
+      "category": "名字"
+    },
+    {
+      "id": 459,
+      "eo": "Jaro",
+      "fr": "年",
+      "lessonId": 43,
+      "category": "名字"
+    },
+    {
+      "id": 460,
+      "eo": "Je",
+      "fr": "（不定介词）",
+      "lessonId": 32,
+      "category": "介词"
+    },
+    {
+      "id": 461,
+      "eo": "Jen",
+      "fr": "这就是 / 在这里",
+      "lessonId": 2,
+      "category": "副词"
+    },
+    {
+      "id": 462,
+      "eo": "Jes",
+      "fr": "是",
+      "lessonId": 1,
+      "category": "肯定词"
+    },
+    {
+      "id": 463,
+      "eo": "Ju",
+      "fr": "越（用于 ju pli... des pli...）",
+      "lessonId": 69,
+      "category": "副词"
+    },
+    {
+      "id": 464,
+      "eo": "Juĝisto",
+      "fr": "法官",
+      "lessonId": 76,
+      "category": "名字"
+    },
+    {
+      "id": 465,
+      "eo": "Juĝo",
+      "fr": "审判 / 庭审",
+      "lessonId": 85,
+      "category": "名字"
+    },
+    {
+      "id": 466,
+      "eo": "Julio",
+      "fr": "七月",
+      "lessonId": 43,
+      "category": "名字"
+    },
+    {
+      "id": 467,
+      "eo": "Juna",
+      "fr": "年轻的",
+      "lessonId": 44,
+      "category": "形容词"
+    },
+    {
+      "id": 468,
+      "eo": "Junio",
+      "fr": "六月",
+      "lessonId": 43,
+      "category": "名字"
+    },
+    {
+      "id": 469,
+      "eo": "Justeco",
+      "fr": "正义 / 公正（美德/原则）",
+      "lessonId": 85,
+      "category": "名字"
+    },
+    {
+      "id": 470,
+      "eo": "Juvelaĵo",
+      "fr": "珠宝 / 首饰",
+      "lessonId": 58,
+      "category": "名字"
+    },
+    {
+      "id": 471,
+      "eo": "Juvelo",
+      "fr": "珠宝 / 珍宝",
+      "lessonId": 34,
+      "category": "名字"
+    },
+    {
+      "id": 472,
+      "eo": "Juvelŝtelisto",
+      "fr": "珠宝贼",
+      "lessonId": 82,
+      "category": "名字"
+    },
+    {
+      "id": 473,
+      "eo": "Ĵaŭdo",
+      "fr": "星期四",
+      "lessonId": 43,
+      "category": "名字"
+    },
+    {
+      "id": 474,
+      "eo": "Ĵeti",
+      "fr": "扔 / 投掷",
+      "lessonId": 54,
+      "category": "动词"
+    },
+    {
+      "id": 475,
+      "eo": "Ĵuri",
+      "fr": "发誓 / 宣誓",
+      "lessonId": 85,
+      "category": "动词"
+    },
+    {
+      "id": 476,
+      "eo": "Ĵurnalisto",
+      "fr": "记者",
+      "lessonId": 86,
+      "category": "名字"
+    },
+    {
+      "id": 477,
+      "eo": "Ĵus",
+      "fr": "正好 / 刚刚（时间）",
+      "lessonId": 48,
+      "category": "副词"
+    },
+    {
+      "id": 478,
+      "eo": "Kabano",
+      "fr": "小木屋",
+      "lessonId": 25,
+      "category": "名字"
+    },
+    {
+      "id": 479,
+      "eo": "Kabineto",
+      "fr": "书房 / 办公室",
+      "lessonId": 46,
+      "category": "名字"
+    },
+    {
+      "id": 480,
+      "eo": "Kabino",
+      "fr": "船舱",
+      "lessonId": 13,
+      "category": "名字"
+    },
+    {
+      "id": 481,
+      "eo": "Kafejo",
+      "fr": "咖啡馆",
+      "lessonId": 11,
+      "category": "名字"
+    },
+    {
+      "id": 482,
+      "eo": "Kafo",
+      "fr": "咖啡（饮品）",
+      "lessonId": 81,
+      "category": "名字"
+    },
+    {
+      "id": 483,
+      "eo": "Kaj",
+      "fr": "和 / 与",
+      "lessonId": 2,
+      "category": "连词"
+    },
+    {
+      "id": 484,
+      "eo": "Kajero",
+      "fr": "笔记本 / 练习本",
+      "lessonId": 88,
+      "category": "名字"
+    },
+    {
+      "id": 485,
+      "eo": "Kajo",
+      "fr": "码头 / 站台",
+      "lessonId": 61,
+      "category": "名字"
+    },
+    {
+      "id": 486,
+      "eo": "Kalendaro",
+      "fr": "日历",
+      "lessonId": 43,
+      "category": "名字"
+    },
+    {
+      "id": 487,
+      "eo": "Kalibro",
+      "fr": "口径",
+      "lessonId": 78,
+      "category": "名字"
+    },
+    {
+      "id": 488,
+      "eo": "Kameno",
+      "fr": "壁炉",
+      "lessonId": 27,
+      "category": "名字"
+    },
+    {
+      "id": 489,
+      "eo": "Kanalo",
+      "fr": "运河",
+      "lessonId": 19,
+      "category": "名字"
+    },
+    {
+      "id": 490,
+      "eo": "Kandelabro",
+      "fr": "大烛台 / 多枝烛台",
+      "lessonId": 74,
+      "category": "名字"
+    },
+    {
+      "id": 491,
+      "eo": "Kandelingo",
+      "fr": "烛台",
+      "lessonId": 73,
+      "category": "名字"
+    },
+    {
+      "id": 492,
+      "eo": "Kandelo",
+      "fr": "蜡烛",
+      "lessonId": 46,
+      "category": "名字"
+    },
+    {
+      "id": 493,
+      "eo": "Kapabli",
+      "fr": "有能力 / 能够",
+      "lessonId": 75,
+      "category": "动词"
+    },
+    {
+      "id": 494,
+      "eo": "Kapelo",
+      "fr": "礼拜堂 / 小教堂",
+      "lessonId": 72,
+      "category": "名字"
+    },
+    {
+      "id": 495,
+      "eo": "Kapitano",
+      "fr": "船长",
+      "lessonId": 12,
+      "category": "名字"
+    },
+    {
+      "id": 496,
+      "eo": "Kapitulaci",
+      "fr": "投降 / 屈服",
+      "lessonId": 83,
+      "category": "动词"
+    },
+    {
+      "id": 497,
+      "eo": "Kapo",
+      "fr": "头",
+      "lessonId": 16,
+      "category": "名字"
+    },
+    {
+      "id": 498,
+      "eo": "Kapti",
+      "fr": "抓住 / 捕获",
+      "lessonId": 68,
+      "category": "动词"
+    },
+    {
+      "id": 499,
+      "eo": "Kaptilo",
+      "fr": "陷阱",
+      "lessonId": 68,
+      "category": "名字"
+    },
+    {
+      "id": 500,
+      "eo": "Kaptita",
+      "fr": "被捕获的 / 被囚禁的",
+      "lessonId": 45,
+      "category": "形容词（过去被动分词）"
+    },
+    {
+      "id": 501,
+      "eo": "Kaptito",
+      "fr": "被俘虏的 / 囚徒",
+      "lessonId": 47,
+      "category": "名词（分词）"
+    },
+    {
+      "id": 502,
+      "eo": "Kara",
+      "fr": "亲爱的",
+      "lessonId": 87,
+      "category": "形容词"
+    },
+    {
+      "id": 503,
+      "eo": "Kaŝas",
+      "fr": "隐藏 / 躲藏",
+      "lessonId": 9,
+      "category": "动词"
+    },
+    {
+      "id": 504,
+      "eo": "Kaŝejo",
+      "fr": "藏身处",
+      "lessonId": 12,
+      "category": "名字"
+    },
+    {
+      "id": 505,
+      "eo": "Kaŝiĝi",
+      "fr": "躲藏",
+      "lessonId": 62,
+      "category": "动词"
+    },
+    {
+      "id": 506,
+      "eo": "Kaŝu",
+      "fr": "藏起来（命令式）",
+      "lessonId": 13,
+      "category": "动词"
+    },
+    {
+      "id": 507,
+      "eo": "Kateno",
+      "fr": "铁链 / 手铐",
+      "lessonId": 68,
+      "category": "名字"
+    },
+    {
+      "id": 508,
+      "eo": "Kato",
+      "fr": "猫",
+      "lessonId": 18,
+      "category": "名字"
+    },
+    {
+      "id": 509,
+      "eo": "Kelo",
+      "fr": "地下室 / 地窖",
+      "lessonId": 19,
+      "category": "名字"
+    },
+    {
+      "id": 510,
+      "eo": "Kesto",
+      "fr": "箱子 / 柜箱",
+      "lessonId": 67,
+      "category": "名字"
+    },
+    {
+      "id": 511,
+      "eo": "Kia",
+      "fr": "什么样的",
+      "lessonId": 36,
+      "category": "形容词（相关词）"
+    },
+    {
+      "id": 512,
+      "eo": "Kial",
+      "fr": "为什么",
+      "lessonId": 9,
+      "category": "疑问词"
+    },
+    {
+      "id": 513,
+      "eo": "Kialo",
+      "fr": "原因 / 理由",
+      "lessonId": 27,
+      "category": "名字"
+    },
+    {
+      "id": 514,
+      "eo": "Kiam",
+      "fr": "什么时候",
+      "lessonId": 25,
+      "category": "副词"
+    },
+    {
+      "id": 515,
+      "eo": "Kie",
+      "fr": "在哪里",
+      "lessonId": 1,
+      "category": "副词"
+    },
+    {
+      "id": 516,
+      "eo": "Kiel",
+      "fr": "怎样 / 如何",
+      "lessonId": 26,
+      "category": "副词"
+    },
+    {
+      "id": 517,
+      "eo": "Kien?",
+      "fr": "往哪里？",
+      "lessonId": 61,
+      "category": "关联词"
+    },
+    {
+      "id": 518,
+      "eo": "Kies",
+      "fr": "向谁",
+      "lessonId": 30,
+      "category": "副词"
+    },
+    {
+      "id": 519,
+      "eo": "Kilometro",
+      "fr": "公里",
+      "lessonId": 29,
+      "category": "名字"
+    },
+    {
+      "id": 520,
+      "eo": "Kiom (da)",
+      "fr": "多少",
+      "lessonId": 29,
+      "category": "关联词"
+    },
+    {
+      "id": 521,
+      "eo": "Klarigi",
+      "fr": "解释 / 阐明",
+      "lessonId": 89,
+      "category": "动词"
+    },
+    {
+      "id": 522,
+      "eo": "Klarigo",
+      "fr": "解释 / 说明",
+      "lessonId": 89,
+      "category": "名字"
+    },
+    {
+      "id": 523,
+      "eo": "Klariĝi",
+      "fr": "变清晰 / 放晴",
+      "lessonId": 34,
+      "category": "动词"
+    },
+    {
+      "id": 524,
+      "eo": "Kliento",
+      "fr": "顾客 / 客户",
+      "lessonId": 82,
+      "category": "名字"
+    },
+    {
+      "id": 525,
+      "eo": "Klubo",
+      "fr": "俱乐部",
+      "lessonId": 89,
+      "category": "名字"
+    },
+    {
+      "id": 526,
+      "eo": "Kodo(n)",
+      "fr": "代码 / 密码",
+      "lessonId": 6,
+      "category": "名字"
+    },
+    {
+      "id": 527,
+      "eo": "Kofro",
+      "fr": "箱子",
+      "lessonId": 29,
+      "category": "名字"
+    },
+    {
+      "id": 528,
+      "eo": "Kolektanto(n)",
+      "fr": "收藏家",
+      "lessonId": 6,
+      "category": "名字"
+    },
+    {
+      "id": 529,
+      "eo": "Kolektas",
+      "fr": "收集 / 收藏",
+      "lessonId": 9,
+      "category": "动词"
+    },
+    {
+      "id": 530,
+      "eo": "Kolera",
+      "fr": "生气的 / 愤怒的",
+      "lessonId": 27,
+      "category": "形容词"
+    },
+    {
+      "id": 531,
+      "eo": "Kolere",
+      "fr": "生气地 / 愤怒地",
+      "lessonId": 10,
+      "category": "副词"
+    },
+    {
+      "id": 532,
+      "eo": "Komenco",
+      "fr": "开始 / 开端",
+      "lessonId": 88,
+      "category": "名字"
+    },
+    {
+      "id": 533,
+      "eo": "Komisaro",
+      "fr": "警长 / 专员",
+      "lessonId": 76,
+      "category": "名字"
+    },
+    {
+      "id": 534,
+      "eo": "Kompleta",
+      "fr": "完整的 / 完全的",
+      "lessonId": 20,
+      "category": "形容词"
+    },
+    {
+      "id": 535,
+      "eo": "Kompliceco",
+      "fr": "同谋关系 / 共谋",
+      "lessonId": 76,
+      "category": "名字"
+    },
+    {
+      "id": 536,
+      "eo": "Komplico",
+      "fr": "同谋 / 共犯",
+      "lessonId": 76,
+      "category": "名字"
+    },
+    {
+      "id": 537,
+      "eo": "Komprenas",
+      "fr": "理解 / 明白",
+      "lessonId": 5,
+      "category": "动词"
+    },
+    {
+      "id": 538,
+      "eo": "Komuniki",
+      "fr": "交流 / 沟通",
+      "lessonId": 89,
+      "category": "动词"
+    },
+    {
+      "id": 539,
+      "eo": "Konato",
+      "fr": "熟人",
+      "lessonId": 81,
+      "category": "名字"
+    },
+    {
+      "id": 540,
+      "eo": "Koncerto",
+      "fr": "音乐会",
+      "lessonId": 37,
+      "category": "名字"
+    },
+    {
+      "id": 541,
+      "eo": "Kondamni",
+      "fr": "判刑 / 定罪",
+      "lessonId": 80,
+      "category": "动词"
+    },
+    {
+      "id": 542,
+      "eo": "Kondamno",
+      "fr": "判决 / 定罪",
+      "lessonId": 80,
+      "category": "名字"
+    },
+    {
+      "id": 543,
+      "eo": "Konduki",
+      "fr": "带领 / 驾驶",
+      "lessonId": 32,
+      "category": "动词"
+    },
+    {
+      "id": 544,
+      "eo": "Konduti",
+      "fr": "表现 / 举止",
+      "lessonId": 90,
+      "category": "动词"
+    },
+    {
+      "id": 545,
+      "eo": "Konfeso",
+      "fr": "供词 / 坦白",
+      "lessonId": 81,
+      "category": "名字"
+    },
+    {
+      "id": 546,
+      "eo": "Konfirmi",
+      "fr": "证实 / 确认",
+      "lessonId": 72,
+      "category": "动词"
+    },
+    {
+      "id": 547,
+      "eo": "Konfuzi",
+      "fr": "弄乱 / 混淆",
+      "lessonId": 54,
+      "category": "动词"
+    },
+    {
+      "id": 548,
+      "eo": "Koni",
+      "fr": "认识 / 了解",
+      "lessonId": 74,
+      "category": "动词"
+    },
+    {
+      "id": 549,
+      "eo": "Konscienco",
+      "fr": "良心（道德）",
+      "lessonId": 85,
+      "category": "名字"
+    },
+    {
+      "id": 550,
+      "eo": "Konsenti",
+      "fr": "同意 / 赞成",
+      "lessonId": 76,
+      "category": "动词"
+    },
+    {
+      "id": 551,
+      "eo": "Konsideri",
+      "fr": "考虑 / 鉴于",
+      "lessonId": 85,
+      "category": "动词"
+    },
+    {
+      "id": 552,
+      "eo": "Konsilo",
+      "fr": "建议",
+      "lessonId": 31,
+      "category": "名字"
+    },
+    {
+      "id": 553,
+      "eo": "Konstato",
+      "fr": "发现 / 查明 / 认定",
+      "lessonId": 76,
+      "category": "名字"
+    },
+    {
+      "id": 554,
+      "eo": "Konstrui",
+      "fr": "建造",
+      "lessonId": 44,
+      "category": "动词"
+    },
+    {
+      "id": 555,
+      "eo": "Kontinento",
+      "fr": "大陆",
+      "lessonId": 71,
+      "category": "名字"
+    },
+    {
+      "id": 556,
+      "eo": "Konto",
+      "fr": "（银行）账户",
+      "lessonId": 73,
+      "category": "名字"
+    },
+    {
+      "id": 557,
+      "eo": "Kontrakto",
+      "fr": "合同",
+      "lessonId": 80,
+      "category": "名字"
+    },
+    {
+      "id": 558,
+      "eo": "Kontraŭ",
+      "fr": "反对 / 对抗",
+      "lessonId": 47,
+      "category": "介词"
+    },
+    {
+      "id": 559,
+      "eo": "Kontroli",
+      "fr": "核查 / 检查 / 控制",
+      "lessonId": 79,
+      "category": "动词"
+    },
+    {
+      "id": 560,
+      "eo": "Kopii",
+      "fr": "复制 / 临摹",
+      "lessonId": 72,
+      "category": "动词"
+    },
+    {
+      "id": 561,
+      "eo": "Kopio",
+      "fr": "复制品 / 副本",
+      "lessonId": 72,
+      "category": "名字"
+    },
+    {
+      "id": 562,
+      "eo": "Koridoreto",
+      "fr": "小走廊",
+      "lessonId": 23,
+      "category": "名字"
+    },
+    {
+      "id": 563,
+      "eo": "Koridoro",
+      "fr": "走廊",
+      "lessonId": 11,
+      "category": "名字"
+    },
+    {
+      "id": 564,
+      "eo": "Kornico",
+      "fr": "窗台 / 檐口",
+      "lessonId": 48,
+      "category": "名字"
+    },
+    {
+      "id": 565,
+      "eo": "Koro",
+      "fr": "心 / 心脏",
+      "lessonId": 38,
+      "category": "名字"
+    },
+    {
+      "id": 566,
+      "eo": "Koverto(n)",
+      "fr": "信封",
+      "lessonId": 10,
+      "category": "名字"
+    },
+    {
+      "id": 567,
+      "eo": "Kovrilo",
+      "fr": "封面 / 盖子",
+      "lessonId": 39,
+      "category": "名字"
+    },
+    {
+      "id": 568,
+      "eo": "Kovrita",
+      "fr": "被覆盖的",
+      "lessonId": 45,
+      "category": "形容词（过去被动分词）"
+    },
+    {
+      "id": 569,
+      "eo": "Krado",
+      "fr": "栅格 / 铁栅栏",
+      "lessonId": 69,
+      "category": "名字"
+    },
+    {
+      "id": 570,
+      "eo": "Kraketi",
+      "fr": "吱嘎作响 / 噼啪响",
+      "lessonId": 75,
+      "category": "动词"
+    },
+    {
+      "id": 571,
+      "eo": "Kreadi / Krei",
+      "fr": "创造（krei）",
+      "lessonId": 89,
+      "category": "动词"
+    },
+    {
+      "id": 572,
+      "eo": "Kredebla",
+      "fr": "可信的",
+      "lessonId": 57,
+      "category": "形容词"
+    },
+    {
+      "id": 573,
+      "eo": "Kredema",
+      "fr": "轻信的",
+      "lessonId": 58,
+      "category": "形容词"
+    },
+    {
+      "id": 574,
+      "eo": "Kreski",
+      "fr": "成长 / 增长",
+      "lessonId": 64,
+      "category": "动词"
+    },
+    {
+      "id": 575,
+      "eo": "Kriego",
+      "fr": "大喊 / 怒吼",
+      "lessonId": 83,
+      "category": "名字"
+    },
+    {
+      "id": 576,
+      "eo": "Krii",
+      "fr": "大喊 / 叫喊",
+      "lessonId": 27,
+      "category": "动词"
+    },
+    {
+      "id": 577,
+      "eo": "Krimo",
+      "fr": "罪行 / 犯罪",
+      "lessonId": 71,
+      "category": "名字"
+    },
+    {
+      "id": 578,
+      "eo": "Krimulo",
+      "fr": "罪犯",
+      "lessonId": 73,
+      "category": "名字"
+    },
+    {
+      "id": 579,
+      "eo": "Kripto",
+      "fr": "地窖 / 地下墓室",
+      "lessonId": 72,
+      "category": "名字"
+    },
+    {
+      "id": 580,
+      "eo": "Krizo",
+      "fr": "危机",
+      "lessonId": 75,
+      "category": "名字"
+    },
+    {
+      "id": 581,
+      "eo": "Krom",
+      "fr": "除了……之外",
+      "lessonId": 66,
+      "category": "介词"
+    },
+    {
+      "id": 582,
+      "eo": "Krom se",
+      "fr": "除非",
+      "lessonId": 66,
+      "category": "连词短语"
+    },
+    {
+      "id": 583,
+      "eo": "Kruciĝo",
+      "fr": "十字路口",
+      "lessonId": 54,
+      "category": "名字"
+    },
+    {
+      "id": 584,
+      "eo": "Kruco",
+      "fr": "十字 / 十字架",
+      "lessonId": 71,
+      "category": "名字"
+    },
+    {
+      "id": 585,
+      "eo": "Kruela",
+      "fr": "残忍的",
+      "lessonId": 40,
+      "category": "形容词"
+    },
+    {
+      "id": 586,
+      "eo": "Krutaĵo",
+      "fr": "悬崖 / 峭壁",
+      "lessonId": 65,
+      "category": "名字"
+    },
+    {
+      "id": 587,
+      "eo": "Kuglo",
+      "fr": "（枪）子弹 / 弹丸",
+      "lessonId": 78,
+      "category": "名字"
+    },
+    {
+      "id": 588,
+      "eo": "Kuirejo",
+      "fr": "厨房",
+      "lessonId": 19,
+      "category": "名字"
+    },
+    {
+      "id": 589,
+      "eo": "Kulpigi",
+      "fr": "指控 / 使背负罪名",
+      "lessonId": 80,
+      "category": "动词"
+    },
+    {
+      "id": 590,
+      "eo": "Kulpo",
+      "fr": "罪责 / 过错",
+      "lessonId": 80,
+      "category": "名字"
+    },
+    {
+      "id": 591,
+      "eo": "Kulpulo",
+      "fr": "有罪的人 / 罪人",
+      "lessonId": 85,
+      "category": "名字"
+    },
+    {
+      "id": 592,
+      "eo": "Kultura",
+      "fr": "文化的",
+      "lessonId": 87,
+      "category": "形容词"
+    },
+    {
+      "id": 593,
+      "eo": "Kune",
+      "fr": "一起",
+      "lessonId": 12,
+      "category": "副词"
+    },
+    {
+      "id": 594,
+      "eo": "Kuniĝi",
+      "fr": "汇合 / 集结 / 聚集",
+      "lessonId": 75,
+      "category": "动词"
+    },
+    {
+      "id": 595,
+      "eo": "Kuracado",
+      "fr": "治疗 / 医疗护理",
+      "lessonId": 79,
+      "category": "名字"
+    },
+    {
+      "id": 596,
+      "eo": "Kuracilo",
+      "fr": "良药 / 补救办法",
+      "lessonId": 51,
+      "category": "名字"
+    },
+    {
+      "id": 597,
+      "eo": "Kuracista",
+      "fr": "医学的 / 医疗的",
+      "lessonId": 79,
+      "category": "形容词"
+    },
+    {
+      "id": 598,
+      "eo": "Kuracisto",
+      "fr": "医生",
+      "lessonId": 50,
+      "category": "名字"
+    },
+    {
+      "id": 599,
+      "eo": "Kurado",
+      "fr": "赛跑 / 奔跑",
+      "lessonId": 53,
+      "category": "名词（-AD-）"
+    },
+    {
+      "id": 600,
+      "eo": "Kuraĝa",
+      "fr": "勇敢的",
+      "lessonId": 20,
+      "category": "形容词"
+    },
+    {
+      "id": 601,
+      "eo": "Kuraĝe",
+      "fr": "勇敢地",
+      "lessonId": 83,
+      "category": "副词"
+    },
+    {
+      "id": 602,
+      "eo": "Kuraĝi",
+      "fr": "敢于",
+      "lessonId": 37,
+      "category": "动词"
+    },
+    {
+      "id": 603,
+      "eo": "Kuraĝo",
+      "fr": "勇气",
+      "lessonId": 66,
+      "category": "名字"
+    },
+    {
+      "id": 604,
+      "eo": "Kuri",
+      "fr": "跑 / 奔跑",
+      "lessonId": 53,
+      "category": "动词"
+    },
+    {
+      "id": 605,
+      "eo": "Kurteno",
+      "fr": "窗帘 / 帷幕",
+      "lessonId": 82,
+      "category": "名字"
+    },
+    {
+      "id": 606,
+      "eo": "Kuŝi",
+      "fr": "躺着 / 放着",
+      "lessonId": 71,
+      "category": "动词"
+    },
+    {
+      "id": 607,
+      "eo": "Kvankam",
+      "fr": "虽然 / 尽管（连词）",
+      "lessonId": 66,
+      "category": "连词"
+    },
+    {
+      "id": 608,
+      "eo": "Kvar",
+      "fr": "四",
+      "lessonId": 4,
+      "category": "数字 / 数词"
+    },
+    {
+      "id": 609,
+      "eo": "Kvarono",
+      "fr": "四分之一 / 一刻钟",
+      "lessonId": 41,
+      "category": "名字"
+    },
+    {
+      "id": 610,
+      "eo": "Kvazaŭ",
+      "fr": "好像 / 仿佛",
+      "lessonId": 62,
+      "category": "连词"
+    },
+    {
+      "id": 611,
+      "eo": "Kverelo",
+      "fr": "争吵 / 争执",
+      "lessonId": 30,
+      "category": "名字"
+    },
+    {
+      "id": 612,
+      "eo": "Kverko",
+      "fr": "橡树",
+      "lessonId": 24,
+      "category": "名字"
+    },
+    {
+      "id": 613,
+      "eo": "Kvin",
+      "fr": "五",
+      "lessonId": 5,
+      "category": "数字 / 数词"
+    },
+    {
+      "id": 614,
+      "eo": "La",
+      "fr": "这 / 那（定冠词）",
+      "lessonId": 1,
+      "category": "冠词"
+    },
+    {
+      "id": 615,
+      "eo": "Laboras",
+      "fr": "工作 / 劳动",
+      "lessonId": 8,
+      "category": "动词"
+    },
+    {
+      "id": 616,
+      "eo": "Laboratorio",
+      "fr": "实验室",
+      "lessonId": 78,
+      "category": "名字"
+    },
+    {
+      "id": 617,
+      "eo": "Laborema",
+      "fr": "劳动者 / 工作者",
+      "lessonId": 58,
+      "category": "形容词"
+    },
+    {
+      "id": 618,
+      "eo": "Laboristo",
+      "fr": "工人",
+      "lessonId": 18,
+      "category": "名字"
+    },
+    {
+      "id": 619,
+      "eo": "Laca",
+      "fr": "疲倦的",
+      "lessonId": 37,
+      "category": "形容词"
+    },
+    {
+      "id": 620,
+      "eo": "Lace",
+      "fr": "疲惫地",
+      "lessonId": 8,
+      "category": "副词"
+    },
+    {
+      "id": 621,
+      "eo": "Lacigi",
+      "fr": "使疲劳",
+      "lessonId": 51,
+      "category": "动词"
+    },
+    {
+      "id": 622,
+      "eo": "Lanterno",
+      "fr": "提灯 / 灯笼",
+      "lessonId": 39,
+      "category": "名字"
+    },
+    {
+      "id": 623,
+      "eo": "Larmo",
+      "fr": "眼泪",
+      "lessonId": 46,
+      "category": "名字"
+    },
+    {
+      "id": 624,
+      "eo": "Lasi",
+      "fr": "留下 / 离开",
+      "lessonId": 48,
+      "category": "动词"
+    },
+    {
+      "id": 625,
+      "eo": "Laŭ",
+      "fr": "根据 / 按照",
+      "lessonId": 27,
+      "category": "介词"
+    },
+    {
+      "id": 626,
+      "eo": "Laŭdinda",
+      "fr": "值得称赞的",
+      "lessonId": 23,
+      "category": "形容词"
+    },
+    {
+      "id": 627,
+      "eo": "Laŭta",
+      "fr": "响亮的（声音）",
+      "lessonId": 22,
+      "category": "形容词"
+    },
+    {
+      "id": 628,
+      "eo": "Laŭte",
+      "fr": "喧闹的（噪音）",
+      "lessonId": 33,
+      "category": "副词"
+    },
+    {
+      "id": 629,
+      "eo": "Leda",
+      "fr": "皮制的",
+      "lessonId": 75,
+      "category": "形容词"
+    },
+    {
+      "id": 630,
+      "eo": "Legas",
+      "fr": "阅读",
+      "lessonId": 10,
+      "category": "动词"
+    },
+    {
+      "id": 631,
+      "eo": "Legebla",
+      "fr": "可读的 / 清晰的",
+      "lessonId": 57,
+      "category": "形容词"
+    },
+    {
+      "id": 632,
+      "eo": "Legendo",
+      "fr": "传说",
+      "lessonId": 27,
+      "category": "名字"
+    },
+    {
+      "id": 633,
+      "eo": "Leĝa",
+      "fr": "合法的 / 法律的",
+      "lessonId": 76,
+      "category": "形容词"
+    },
+    {
+      "id": 634,
+      "eo": "Leĝo",
+      "fr": "法律",
+      "lessonId": 76,
+      "category": "名字"
+    },
+    {
+      "id": 635,
+      "eo": "Lernado",
+      "fr": "学习（过程）",
+      "lessonId": 88,
+      "category": "名字"
+    },
+    {
+      "id": 636,
+      "eo": "Lerni",
+      "fr": "学习",
+      "lessonId": 88,
+      "category": "动词"
+    },
+    {
+      "id": 637,
+      "eo": "Letero(n)",
+      "fr": "信件",
+      "lessonId": 10,
+      "category": "名字"
+    },
+    {
+      "id": 638,
+      "eo": "Leviĝi",
+      "fr": "升起 / 上涨（不及物）",
+      "lessonId": 74,
+      "category": "动词"
+    },
+    {
+      "id": 639,
+      "eo": "Li",
+      "fr": "他",
+      "lessonId": 3,
+      "category": "代词"
+    },
+    {
+      "id": 640,
+      "eo": "Libera",
+      "fr": "自由的 / 畅通的",
+      "lessonId": 22,
+      "category": "形容词"
+    },
+    {
+      "id": 641,
+      "eo": "Libere",
+      "fr": "自由地",
+      "lessonId": 75,
+      "category": "副词"
+    },
+    {
+      "id": 642,
+      "eo": "Libereco",
+      "fr": "自由",
+      "lessonId": 23,
+      "category": "名字"
+    },
+    {
+      "id": 643,
+      "eo": "Liberigi",
+      "fr": "释放 / 使自由",
+      "lessonId": 34,
+      "category": "动词"
+    },
+    {
+      "id": 644,
+      "eo": "Libraro",
+      "fr": "图书馆",
+      "lessonId": 17,
+      "category": "名字"
+    },
+    {
+      "id": 645,
+      "eo": "Libro",
+      "fr": "书",
+      "lessonId": 38,
+      "category": "名字"
+    },
+    {
+      "id": 646,
+      "eo": "Ligna",
+      "fr": "木制的",
+      "lessonId": 25,
+      "category": "形容词"
+    },
+    {
+      "id": 647,
+      "eo": "Lingvistiko",
+      "fr": "语言学",
+      "lessonId": 89,
+      "category": "名字"
+    },
+    {
+      "id": 648,
+      "eo": "Lingvo",
+      "fr": "语言",
+      "lessonId": 89,
+      "category": "名字"
+    },
+    {
+      "id": 649,
+      "eo": "Linio",
+      "fr": "线 / 线条",
+      "lessonId": 29,
+      "category": "名字"
+    },
+    {
+      "id": 650,
+      "eo": "Listo",
+      "fr": "清单 / 列表",
+      "lessonId": 47,
+      "category": "名字"
+    },
+    {
+      "id": 651,
+      "eo": "Lito",
+      "fr": "床",
+      "lessonId": 25,
+      "category": "名字"
+    },
+    {
+      "id": 652,
+      "eo": "Logiko",
+      "fr": "逻辑",
+      "lessonId": 89,
+      "category": "名字"
+    },
+    {
+      "id": 653,
+      "eo": "Loĝanto",
+      "fr": "居民 / 住户",
+      "lessonId": 46,
+      "category": "名词（分词）"
+    },
+    {
+      "id": 654,
+      "eo": "Loĝas",
+      "fr": "居住",
+      "lessonId": 17,
+      "category": "动词"
+    },
+    {
+      "id": 655,
+      "eo": "Loko",
+      "fr": "地点 / 位置",
+      "lessonId": 2,
+      "category": "名字"
+    },
+    {
+      "id": 656,
+      "eo": "Longa",
+      "fr": "长的",
+      "lessonId": 12,
+      "category": "形容词"
+    },
+    {
+      "id": 657,
+      "eo": "Longo",
+      "fr": "长度",
+      "lessonId": 65,
+      "category": "名字"
+    },
+    {
+      "id": 658,
+      "eo": "Ludado",
+      "fr": "游戏",
+      "lessonId": 37,
+      "category": "名字"
+    },
+    {
+      "id": 659,
+      "eo": "Ludo",
+      "fr": "游戏",
+      "lessonId": 37,
+      "category": "名字"
+    },
+    {
+      "id": 660,
+      "eo": "Lumigi",
+      "fr": "点亮 / 照明",
+      "lessonId": 39,
+      "category": "动词"
+    },
+    {
+      "id": 661,
+      "eo": "Lumo",
+      "fr": "光 / 灯光",
+      "lessonId": 18,
+      "category": "名字"
+    },
+    {
+      "id": 662,
+      "eo": "Lumturo",
+      "fr": "灯塔",
+      "lessonId": 64,
+      "category": "名字"
+    },
+    {
+      "id": 663,
+      "eo": "Lundo",
+      "fr": "星期一",
+      "lessonId": 43,
+      "category": "名字"
+    },
+    {
+      "id": 664,
+      "eo": "Lupo",
+      "fr": "狼",
+      "lessonId": 33,
+      "category": "名字"
+    },
+    {
+      "id": 665,
+      "eo": "Majo",
+      "fr": "五月",
+      "lessonId": 43,
+      "category": "名字"
+    },
+    {
+      "id": 666,
+      "eo": "Makulo",
+      "fr": "污渍 / 斑点",
+      "lessonId": 46,
+      "category": "名字"
+    },
+    {
+      "id": 667,
+      "eo": "Malamiko",
+      "fr": "敌人",
+      "lessonId": 24,
+      "category": "名字"
+    },
+    {
+      "id": 668,
+      "eo": "Malantaŭ",
+      "fr": "在……后面",
+      "lessonId": 13,
+      "category": "介词"
+    },
+    {
+      "id": 669,
+      "eo": "Malaperi",
+      "fr": "消失",
+      "lessonId": 64,
+      "category": "动词"
+    },
+    {
+      "id": 670,
+      "eo": "Malbenaĵo",
+      "fr": "诅咒",
+      "lessonId": 45,
+      "category": "名字"
+    },
+    {
+      "id": 671,
+      "eo": "Malcerte",
+      "fr": "不确定地 / 犹豫地",
+      "lessonId": 8,
+      "category": "副词"
+    },
+    {
+      "id": 672,
+      "eo": "Maldekstren",
+      "fr": "向左边",
+      "lessonId": 61,
+      "category": "副词"
+    },
+    {
+      "id": 673,
+      "eo": "Malermiĝi",
+      "fr": "打开（不及物）",
+      "lessonId": 34,
+      "category": "动词"
+    },
+    {
+      "id": 674,
+      "eo": "Malesperu",
+      "fr": "绝望",
+      "lessonId": 11,
+      "category": "动词"
+    },
+    {
+      "id": 675,
+      "eo": "Malfacile",
+      "fr": "困难地 / 艰难地",
+      "lessonId": 8,
+      "category": "副词"
+    },
+    {
+      "id": 676,
+      "eo": "Malferminda",
+      "fr": "待打开的",
+      "lessonId": 23,
+      "category": "形容词"
+    },
+    {
+      "id": 677,
+      "eo": "Malfermis",
+      "fr": "打开（过去时）",
+      "lessonId": 11,
+      "category": "动词"
+    },
+    {
+      "id": 678,
+      "eo": "Malfermu",
+      "fr": "打开（命令式）",
+      "lessonId": 10,
+      "category": "动词"
+    },
+    {
+      "id": 679,
+      "eo": "Malforta",
+      "fr": "微弱的 / 虚弱的",
+      "lessonId": 24,
+      "category": "形容词"
+    },
+    {
+      "id": 680,
+      "eo": "Malfrue",
+      "fr": "晚 / 迟",
+      "lessonId": 20,
+      "category": "副词"
+    },
+    {
+      "id": 681,
+      "eo": "Malgranda",
+      "fr": "小的",
+      "lessonId": 4,
+      "category": "形容词"
+    },
+    {
+      "id": 682,
+      "eo": "Malgraŭ",
+      "fr": "尽管 / 不顾",
+      "lessonId": 66,
+      "category": "介词"
+    },
+    {
+      "id": 683,
+      "eo": "Malĝoja",
+      "fr": "悲伤的",
+      "lessonId": 36,
+      "category": "形容词"
+    },
+    {
+      "id": 684,
+      "eo": "Malhela",
+      "fr": "黑暗的 / 阴暗的",
+      "lessonId": 39,
+      "category": "形容词"
+    },
+    {
+      "id": 685,
+      "eo": "Malhelpi",
+      "fr": "阻止 / 妨碍",
+      "lessonId": 79,
+      "category": "动词"
+    },
+    {
+      "id": 686,
+      "eo": "Maljuna",
+      "fr": "老的 / 旧的",
+      "lessonId": 44,
+      "category": "形容词"
+    },
+    {
+      "id": 687,
+      "eo": "Malkovro",
+      "fr": "发现（名词）",
+      "lessonId": 68,
+      "category": "名字"
+    },
+    {
+      "id": 688,
+      "eo": "Mallarĝa",
+      "fr": "窄的 / 狭窄的",
+      "lessonId": 24,
+      "category": "形容词"
+    },
+    {
+      "id": 689,
+      "eo": "Mallarĝe",
+      "fr": "狭窄地 / 局促地",
+      "lessonId": 69,
+      "category": "副词"
+    },
+    {
+      "id": 690,
+      "eo": "Mallaŭte",
+      "fr": "卑鄙地 / 低下地",
+      "lessonId": 20,
+      "category": "副词"
+    },
+    {
+      "id": 691,
+      "eo": "Malliberejo",
+      "fr": "监狱",
+      "lessonId": 85,
+      "category": "名字"
+    },
+    {
+      "id": 692,
+      "eo": "Malluma",
+      "fr": "黑暗的 / 阴暗的",
+      "lessonId": 22,
+      "category": "形容词"
+    },
+    {
+      "id": 693,
+      "eo": "Mallumo",
+      "fr": "黑暗",
+      "lessonId": 39,
+      "category": "名字"
+    },
+    {
+      "id": 694,
+      "eo": "Malnova",
+      "fr": "老的 / 旧的",
+      "lessonId": 17,
+      "category": "形容词"
+    },
+    {
+      "id": 695,
+      "eo": "Malofta(j)",
+      "fr": "稀有的 / 罕见的",
+      "lessonId": 5,
+      "category": "形容词"
+    },
+    {
+      "id": 696,
+      "eo": "Malplena",
+      "fr": "空的",
+      "lessonId": 2,
+      "category": "形容词"
+    },
+    {
+      "id": 697,
+      "eo": "Malproksime",
+      "fr": "远 / 在远处",
+      "lessonId": 64,
+      "category": "副词"
+    },
+    {
+      "id": 698,
+      "eo": "Malpura",
+      "fr": "脏的",
+      "lessonId": 10,
+      "category": "形容词"
+    },
+    {
+      "id": 699,
+      "eo": "Malrapide",
+      "fr": "慢慢地",
+      "lessonId": 33,
+      "category": "副词"
+    },
+    {
+      "id": 700,
+      "eo": "Malsaĝa",
+      "fr": "愚蠢的 / 傻瓜",
+      "lessonId": 20,
+      "category": "形容词"
+    },
+    {
+      "id": 701,
+      "eo": "Malsama",
+      "fr": "不同的",
+      "lessonId": 40,
+      "category": "形容词"
+    },
+    {
+      "id": 702,
+      "eo": "Malsaniĝi",
+      "fr": "生病 / 病倒",
+      "lessonId": 50,
+      "category": "动词"
+    },
+    {
+      "id": 703,
+      "eo": "Malsanulejo",
+      "fr": "医院",
+      "lessonId": 79,
+      "category": "名字"
+    },
+    {
+      "id": 704,
+      "eo": "Malseka",
+      "fr": "潮湿的",
+      "lessonId": 12,
+      "category": "形容词"
+    },
+    {
+      "id": 705,
+      "eo": "Malsupre",
+      "fr": "在下面 / 向下",
+      "lessonId": 13,
+      "category": "副词"
+    },
+    {
+      "id": 706,
+      "eo": "Malsupren",
+      "fr": "向下",
+      "lessonId": 61,
+      "category": "副词"
+    },
+    {
+      "id": 707,
+      "eo": "Malsupren",
+      "fr": "向下",
+      "lessonId": 32,
+      "category": "副词"
+    },
+    {
+      "id": 708,
+      "eo": "Malvarma",
+      "fr": "寒冷的 / 冷的",
+      "lessonId": 12,
+      "category": "形容词"
+    },
+    {
+      "id": 709,
+      "eo": "Malvarmiĝi",
+      "fr": "变冷 / 冷却",
+      "lessonId": 50,
+      "category": "动词"
+    },
+    {
+      "id": 710,
+      "eo": "Manĝaĵo",
+      "fr": "食物",
+      "lessonId": 29,
+      "category": "名字"
+    },
+    {
+      "id": 711,
+      "eo": "Manĝi",
+      "fr": "吃",
+      "lessonId": 29,
+      "category": "动词"
+    },
+    {
+      "id": 712,
+      "eo": "Maniero",
+      "fr": "方式",
+      "lessonId": 26,
+      "category": "名字"
+    },
+    {
+      "id": 713,
+      "eo": "Mankas",
+      "fr": "缺少 / 错过",
+      "lessonId": 8,
+      "category": "动词"
+    },
+    {
+      "id": 714,
+      "eo": "Mankatenoj",
+      "fr": "手铐",
+      "lessonId": 83,
+      "category": "名字"
+    },
+    {
+      "id": 715,
+      "eo": "Mano",
+      "fr": "手",
+      "lessonId": 18,
+      "category": "名字"
+    },
+    {
+      "id": 716,
+      "eo": "Manpafilo",
+      "fr": "手枪 / 短枪",
+      "lessonId": 82,
+      "category": "名字"
+    },
+    {
+      "id": 717,
+      "eo": "Mantelo",
+      "fr": "外套 / 大衣",
+      "lessonId": 69,
+      "category": "名字"
+    },
+    {
+      "id": 718,
+      "eo": "Manuskripto",
+      "fr": "手稿",
+      "lessonId": 90,
+      "category": "名字"
+    },
+    {
+      "id": 719,
+      "eo": "Mapo",
+      "fr": "地图 / 卡片",
+      "lessonId": 27,
+      "category": "名字"
+    },
+    {
+      "id": 720,
+      "eo": "Marbordo",
+      "fr": "海岸 / 海滨",
+      "lessonId": 74,
+      "category": "名字"
+    },
+    {
+      "id": 721,
+      "eo": "Mardo",
+      "fr": "星期二",
+      "lessonId": 43,
+      "category": "名字"
+    },
+    {
+      "id": 722,
+      "eo": "Marfluo",
+      "fr": "海流 / 潮汐",
+      "lessonId": 74,
+      "category": "名字"
+    },
+    {
+      "id": 723,
+      "eo": "Maristo",
+      "fr": "水手 / 海员",
+      "lessonId": 62,
+      "category": "名字"
+    },
+    {
+      "id": 724,
+      "eo": "Marnivelo",
+      "fr": "海平面",
+      "lessonId": 74,
+      "category": "名字"
+    },
+    {
+      "id": 725,
+      "eo": "Maro",
+      "fr": "大海",
+      "lessonId": 62,
+      "category": "名字"
+    },
+    {
+      "id": 726,
+      "eo": "Marŝas",
+      "fr": "步行 / 行走",
+      "lessonId": 18,
+      "category": "动词"
+    },
+    {
+      "id": 727,
+      "eo": "Marto",
+      "fr": "三月",
+      "lessonId": 43,
+      "category": "名字"
+    },
+    {
+      "id": 728,
+      "eo": "Mateno",
+      "fr": "早晨 / 上午",
+      "lessonId": 41,
+      "category": "名字"
+    },
+    {
+      "id": 729,
+      "eo": "Megafono",
+      "fr": "扩音器",
+      "lessonId": 83,
+      "category": "名字"
+    },
+    {
+      "id": 730,
+      "eo": "Mekanismo",
+      "fr": "机关 / 机制",
+      "lessonId": 34,
+      "category": "名字"
+    },
+    {
+      "id": 731,
+      "eo": "Mem",
+      "fr": "甚至 / 连",
+      "lessonId": 17,
+      "category": "副词"
+    },
+    {
+      "id": 732,
+      "eo": "Memori",
+      "fr": "记得 / 记住",
+      "lessonId": 88,
+      "category": "动词"
+    },
+    {
+      "id": 733,
+      "eo": "Memorinda",
+      "fr": "值得纪念的 / 难忘的",
+      "lessonId": 57,
+      "category": "形容词"
+    },
+    {
+      "id": 734,
+      "eo": "Memoro",
+      "fr": "记忆 / 记忆力",
+      "lessonId": 44,
+      "category": "名字"
+    },
+    {
+      "id": 735,
+      "eo": "Mencii",
+      "fr": "提及 / 提到",
+      "lessonId": 81,
+      "category": "动词"
+    },
+    {
+      "id": 736,
+      "eo": "Menskribo",
+      "fr": "手稿",
+      "lessonId": 40,
+      "category": "名字"
+    },
+    {
+      "id": 737,
+      "eo": "Mensogema",
+      "fr": "说谎者",
+      "lessonId": 58,
+      "category": "形容词"
+    },
+    {
+      "id": 738,
+      "eo": "Merkredo",
+      "fr": "星期三",
+      "lessonId": 43,
+      "category": "名字"
+    },
+    {
+      "id": 739,
+      "eo": "Mesaĝo",
+      "fr": "消息 / 信息",
+      "lessonId": 71,
+      "category": "名字"
+    },
+    {
+      "id": 740,
+      "eo": "Metala",
+      "fr": "金属的",
+      "lessonId": 66,
+      "category": "形容词"
+    },
+    {
+      "id": 741,
+      "eo": "Meti",
+      "fr": "放置 / 摆放",
+      "lessonId": 48,
+      "category": "动词"
+    },
+    {
+      "id": 742,
+      "eo": "Metro",
+      "fr": "米（长度单位）",
+      "lessonId": 65,
+      "category": "名字"
+    },
+    {
+      "id": 743,
+      "eo": "Metu",
+      "fr": "放（命令式）",
+      "lessonId": 16,
+      "category": "动词"
+    },
+    {
+      "id": 744,
+      "eo": "Meze de",
+      "fr": "在……中间",
+      "lessonId": 24,
+      "category": "短语 / 词组"
+    },
+    {
+      "id": 745,
+      "eo": "Mi",
+      "fr": "我",
+      "lessonId": 1,
+      "category": "代词"
+    },
+    {
+      "id": 746,
+      "eo": "Mia(n)",
+      "fr": "我的",
+      "lessonId": 10,
+      "category": "物主形容词"
+    },
+    {
+      "id": 747,
+      "eo": "Mikroskopo",
+      "fr": "显微镜",
+      "lessonId": 78,
+      "category": "名字"
+    },
+    {
+      "id": 748,
+      "eo": "Minaci",
+      "fr": "威胁",
+      "lessonId": 27,
+      "category": "动词"
+    },
+    {
+      "id": 749,
+      "eo": "Minuto",
+      "fr": "分钟",
+      "lessonId": 41,
+      "category": "名字"
+    },
+    {
+      "id": 750,
+      "eo": "Mirinda",
+      "fr": "奇妙的 / 令人惊叹的",
+      "lessonId": 36,
+      "category": "形容词"
+    },
+    {
+      "id": 751,
+      "eo": "Miro",
+      "fr": "惊讶 / 惊奇",
+      "lessonId": 62,
+      "category": "名字"
+    },
+    {
+      "id": 752,
+      "eo": "Misagi",
+      "fr": "做错事 / 行为不端",
+      "lessonId": 59,
+      "category": "动词"
+    },
+    {
+      "id": 753,
+      "eo": "Misas",
+      "fr": "出差错 / 走错路",
+      "lessonId": 59,
+      "category": "动词"
+    },
+    {
+      "id": 754,
+      "eo": "Miskompreni",
+      "fr": "误解",
+      "lessonId": 59,
+      "category": "动词"
+    },
+    {
+      "id": 755,
+      "eo": "Miskonduki",
+      "fr": "误导",
+      "lessonId": 59,
+      "category": "动词"
+    },
+    {
+      "id": 756,
+      "eo": "Misloki",
+      "fr": "放错地方",
+      "lessonId": 59,
+      "category": "动词"
+    },
+    {
+      "id": 757,
+      "eo": "Mispaŝi",
+      "fr": "失足 / 犯错",
+      "lessonId": 59,
+      "category": "动词"
+    },
+    {
+      "id": 758,
+      "eo": "Misuzi",
+      "fr": "滥用",
+      "lessonId": 59,
+      "category": "动词"
+    },
+    {
+      "id": 759,
+      "eo": "Modifi",
+      "fr": "修改 / 改装",
+      "lessonId": 76,
+      "category": "动词"
+    },
+    {
+      "id": 760,
+      "eo": "Momento",
+      "fr": "时刻 / 片刻",
+      "lessonId": 31,
+      "category": "名字"
+    },
+    {
+      "id": 761,
+      "eo": "Monato",
+      "fr": "月（月份）",
+      "lessonId": 43,
+      "category": "名字"
+    },
+    {
+      "id": 762,
+      "eo": "Mondo",
+      "fr": "世界",
+      "lessonId": 22,
+      "category": "名字"
+    },
+    {
+      "id": 763,
+      "eo": "Monero",
+      "fr": "硬币",
+      "lessonId": 60,
+      "category": "名字"
+    },
+    {
+      "id": 764,
+      "eo": "Mono",
+      "fr": "银 / 银子",
+      "lessonId": 29,
+      "category": "名字"
+    },
+    {
+      "id": 765,
+      "eo": "Montri",
+      "fr": "展示 / 出示",
+      "lessonId": 29,
+      "category": "动词"
+    },
+    {
+      "id": 766,
+      "eo": "Montrilo",
+      "fr": "指针（钟表）",
+      "lessonId": 41,
+      "category": "名字"
+    },
+    {
+      "id": 767,
+      "eo": "Morgaŭ",
+      "fr": "明天",
+      "lessonId": 11,
+      "category": "副词"
+    },
+    {
+      "id": 768,
+      "eo": "Morta",
+      "fr": "死亡 / 逝世",
+      "lessonId": 40,
+      "category": "形容词"
+    },
+    {
+      "id": 769,
+      "eo": "Mortiga",
+      "fr": "致命的",
+      "lessonId": 79,
+      "category": "形容词"
+    },
+    {
+      "id": 770,
+      "eo": "Mortigi",
+      "fr": "杀死",
+      "lessonId": 51,
+      "category": "动词"
+    },
+    {
+      "id": 771,
+      "eo": "Mortinto",
+      "fr": "死者（逝者）",
+      "lessonId": 47,
+      "category": "名词（分词）"
+    },
+    {
+      "id": 772,
+      "eo": "Movi",
+      "fr": "移动 / 动弹",
+      "lessonId": 33,
+      "category": "动词"
+    },
+    {
+      "id": 773,
+      "eo": "Mozaiko",
+      "fr": "马赛克",
+      "lessonId": 43,
+      "category": "名字"
+    },
+    {
+      "id": 774,
+      "eo": "Multe (da)",
+      "fr": "许多 / 大量",
+      "lessonId": 29,
+      "category": "副词"
+    },
+    {
+      "id": 775,
+      "eo": "Murdi",
+      "fr": "谋杀 / 暗杀",
+      "lessonId": 47,
+      "category": "动词"
+    },
+    {
+      "id": 776,
+      "eo": "Murdito",
+      "fr": "受害者（谋杀）",
+      "lessonId": 47,
+      "category": "名词（分词）"
+    },
+    {
+      "id": 777,
+      "eo": "Muro",
+      "fr": "墙",
+      "lessonId": 16,
+      "category": "名字"
+    },
+    {
+      "id": 778,
+      "eo": "Muzeo",
+      "fr": "博物馆",
+      "lessonId": 3,
+      "category": "名字"
+    },
+    {
+      "id": 779,
+      "eo": "Muzikisto",
+      "fr": "音乐家",
+      "lessonId": 37,
+      "category": "名字"
+    },
+    {
+      "id": 780,
+      "eo": "Muziko",
+      "fr": "音乐",
+      "lessonId": 36,
+      "category": "名字"
+    },
+    {
+      "id": 781,
+      "eo": "Naskiĝtago",
+      "fr": "生日",
+      "lessonId": 43,
+      "category": "名字"
+    },
+    {
+      "id": 782,
+      "eo": "Naŭ",
+      "fr": "九",
+      "lessonId": 9,
+      "category": "数字 / 数词"
+    },
+    {
+      "id": 783,
+      "eo": "Navigi",
+      "fr": "航行",
+      "lessonId": 64,
+      "category": "动词"
+    },
+    {
+      "id": 784,
+      "eo": "Naztuko",
+      "fr": "手帕",
+      "lessonId": 51,
+      "category": "名字"
+    },
+    {
+      "id": 785,
+      "eo": "Ne",
+      "fr": "不（否定词）",
+      "lessonId": 2,
+      "category": "副词"
+    },
+    {
+      "id": 786,
+      "eo": "Nebulo",
+      "fr": "雾",
+      "lessonId": 62,
+      "category": "名字"
+    },
+    {
+      "id": 787,
+      "eo": "Necesa",
+      "fr": "必要的",
+      "lessonId": 24,
+      "category": "形容词"
+    },
+    {
+      "id": 788,
+      "eo": "Necesa",
+      "fr": "必要的",
+      "lessonId": 48,
+      "category": "形容词"
+    },
+    {
+      "id": 789,
+      "eo": "Neĝero",
+      "fr": "雪花",
+      "lessonId": 60,
+      "category": "名字"
+    },
+    {
+      "id": 790,
+      "eo": "Nei",
+      "fr": "否认",
+      "lessonId": 81,
+      "category": "动词"
+    },
+    {
+      "id": 791,
+      "eo": "Nek",
+      "fr": "既不 / 也不",
+      "lessonId": 66,
+      "category": "连词"
+    },
+    {
+      "id": 792,
+      "eo": "Neklara",
+      "fr": "不够清晰的 / 模糊的",
+      "lessonId": 67,
+      "category": "形容词"
+    },
+    {
+      "id": 793,
+      "eo": "Nekredeble",
+      "fr": "难以置信的",
+      "lessonId": 20,
+      "category": "副词"
+    },
+    {
+      "id": 794,
+      "eo": "Nenia",
+      "fr": "毫无…… / 任何一种都不",
+      "lessonId": 36,
+      "category": "形容词（相关词）"
+    },
+    {
+      "id": 795,
+      "eo": "Nenial",
+      "fr": "毫无理由",
+      "lessonId": 27,
+      "category": "副词"
+    },
+    {
+      "id": 796,
+      "eo": "Neniam",
+      "fr": "从不 / 决不",
+      "lessonId": 25,
+      "category": "副词"
+    },
+    {
+      "id": 797,
+      "eo": "Nenie",
+      "fr": "无处 / 哪里都不",
+      "lessonId": 13,
+      "category": "副词"
+    },
+    {
+      "id": 798,
+      "eo": "Neniel",
+      "fr": "绝不 / 丝毫不",
+      "lessonId": 26,
+      "category": "副词"
+    },
+    {
+      "id": 799,
+      "eo": "Nenien",
+      "fr": "哪儿也不去（方向）",
+      "lessonId": 62,
+      "category": "相关词"
+    },
+    {
+      "id": 800,
+      "eo": "Nenies",
+      "fr": "谁也不（给）",
+      "lessonId": 30,
+      "category": "副词"
+    },
+    {
+      "id": 801,
+      "eo": "Neniom",
+      "fr": "什么也没有（数量）",
+      "lessonId": 29,
+      "category": "副词"
+    },
+    {
+      "id": 802,
+      "eo": "Neniu",
+      "fr": "没有人",
+      "lessonId": 15,
+      "category": "代词/形容词"
+    },
+    {
+      "id": 803,
+      "eo": "Nervoza",
+      "fr": "紧张的 / 神经质的",
+      "lessonId": 5,
+      "category": "形容词"
+    },
+    {
+      "id": 804,
+      "eo": "Neŭtrala",
+      "fr": "中立的",
+      "lessonId": 89,
+      "category": "形容词"
+    },
+    {
+      "id": 805,
+      "eo": "Nevideblaĵo",
+      "fr": "看不见的东西",
+      "lessonId": 47,
+      "category": "名字"
+    },
+    {
+      "id": 806,
+      "eo": "Nevino",
+      "fr": "侄女 / 外甥女",
+      "lessonId": 87,
+      "category": "名字"
+    },
+    {
+      "id": 807,
+      "eo": "Ni",
+      "fr": "我们",
+      "lessonId": 4,
+      "category": "代词"
+    },
+    {
+      "id": 808,
+      "eo": "Nigra",
+      "fr": "黑色的",
+      "lessonId": 18,
+      "category": "形容词"
+    },
+    {
+      "id": 809,
+      "eo": "Nokta",
+      "fr": "夜间的",
+      "lessonId": 8,
+      "category": "形容词"
+    },
+    {
+      "id": 810,
+      "eo": "Noktgardisto",
+      "fr": "夜班守卫",
+      "lessonId": 82,
+      "category": "名字"
+    },
+    {
+      "id": 811,
+      "eo": "Nokto",
+      "fr": "夜晚",
+      "lessonId": 41,
+      "category": "名字"
+    },
+    {
+      "id": 812,
+      "eo": "Noktomezo",
+      "fr": "午夜",
+      "lessonId": 41,
+      "category": "名字"
+    },
+    {
+      "id": 813,
+      "eo": "Nome",
+      "fr": "即 / 也就是说",
+      "lessonId": 81,
+      "category": "副词"
+    },
+    {
+      "id": 814,
+      "eo": "Nomo",
+      "fr": "名字",
+      "lessonId": 47,
+      "category": "名字"
+    },
+    {
+      "id": 815,
+      "eo": "Norda",
+      "fr": "北方的",
+      "lessonId": 65,
+      "category": "形容词"
+    },
+    {
+      "id": 816,
+      "eo": "Normala",
+      "fr": "正常的",
+      "lessonId": 36,
+      "category": "形容词"
+    },
+    {
+      "id": 817,
+      "eo": "Noto",
+      "fr": "批注 / 笔记",
+      "lessonId": 30,
+      "category": "名字"
+    },
+    {
+      "id": 818,
+      "eo": "Nova",
+      "fr": "新的",
+      "lessonId": 2,
+      "category": "形容词"
+    },
+    {
+      "id": 819,
+      "eo": "Novaĵo",
+      "fr": "消息 / 新闻",
+      "lessonId": 90,
+      "category": "名字"
+    },
+    {
+      "id": 820,
+      "eo": "Novembro",
+      "fr": "十一月",
+      "lessonId": 43,
+      "category": "名字"
+    },
+    {
+      "id": 821,
+      "eo": "Nubo",
+      "fr": "云",
+      "lessonId": 64,
+      "category": "名字"
+    },
+    {
+      "id": 822,
+      "eo": "Numero",
+      "fr": "号码 / 数字",
+      "lessonId": 13,
+      "category": "名字"
+    },
+    {
+      "id": 823,
+      "eo": "Nun",
+      "fr": "现在",
+      "lessonId": 6,
+      "category": "副词"
+    },
+    {
+      "id": 824,
+      "eo": "Objekto",
+      "fr": "物体 / 物件",
+      "lessonId": 4,
+      "category": "名字"
+    },
+    {
+      "id": 825,
+      "eo": "Oficejo",
+      "fr": "办公室",
+      "lessonId": 16,
+      "category": "名字"
+    },
+    {
+      "id": 826,
+      "eo": "Ok",
+      "fr": "八",
+      "lessonId": 8,
+      "category": "数字 / 数词"
+    },
+    {
+      "id": 827,
+      "eo": "Okazis",
+      "fr": "发生（过去时）",
+      "lessonId": 11,
+      "category": "动词"
+    },
+    {
+      "id": 828,
+      "eo": "Okazo(n)",
+      "fr": "机会",
+      "lessonId": 11,
+      "category": "名字"
+    },
+    {
+      "id": 829,
+      "eo": "Oktobro",
+      "fr": "十月",
+      "lessonId": 43,
+      "category": "名字"
+    },
+    {
+      "id": 830,
+      "eo": "Okulo(j)",
+      "fr": "眼睛",
+      "lessonId": 6,
+      "category": "名字"
+    },
+    {
+      "id": 831,
+      "eo": "Ol",
+      "fr": "比（比较词）",
+      "lessonId": 22,
+      "category": "连词"
+    },
+    {
+      "id": 832,
+      "eo": "Ombro",
+      "fr": "阴影 / 影子",
+      "lessonId": 20,
+      "category": "名字"
+    },
+    {
+      "id": 833,
+      "eo": "Ondo",
+      "fr": "海浪 / 波浪",
+      "lessonId": 64,
+      "category": "名字"
+    },
+    {
+      "id": 834,
+      "eo": "Oni",
+      "fr": "人们 / 有人（泛指代词）",
+      "lessonId": 64,
+      "category": "代词"
+    },
+    {
+      "id": 835,
+      "eo": "Operacio",
+      "fr": "手术 / 行动（外科或军事）",
+      "lessonId": 79,
+      "category": "名字"
+    },
+    {
+      "id": 836,
+      "eo": "Ora",
+      "fr": "金质的 / 金色的",
+      "lessonId": 16,
+      "category": "形容词"
+    },
+    {
+      "id": 837,
+      "eo": "Ordoni",
+      "fr": "命令 / 下令",
+      "lessonId": 64,
+      "category": "动词"
+    },
+    {
+      "id": 838,
+      "eo": "Orelo",
+      "fr": "耳朵",
+      "lessonId": 33,
+      "category": "名字"
+    },
+    {
+      "id": 839,
+      "eo": "Paca",
+      "fr": "和平的 / 平静的",
+      "lessonId": 88,
+      "category": "形容词"
+    },
+    {
+      "id": 840,
+      "eo": "Pacienco",
+      "fr": "耐心",
+      "lessonId": 86,
+      "category": "名字"
+    },
+    {
+      "id": 841,
+      "eo": "Paciento",
+      "fr": "病人 / 患者",
+      "lessonId": 79,
+      "category": "名字"
+    },
+    {
+      "id": 842,
+      "eo": "Paco",
+      "fr": "和平 / 安宁",
+      "lessonId": 25,
+      "category": "名字"
+    },
+    {
+      "id": 843,
+      "eo": "Pado",
+      "fr": "小径 / 小路",
+      "lessonId": 65,
+      "category": "名字"
+    },
+    {
+      "id": 844,
+      "eo": "Pafado",
+      "fr": "枪战 / 扫射",
+      "lessonId": 53,
+      "category": "名词（-AD-）"
+    },
+    {
+      "id": 845,
+      "eo": "Pafaĵo",
+      "fr": "弹药 / 投射物",
+      "lessonId": 78,
+      "category": "名字"
+    },
+    {
+      "id": 846,
+      "eo": "Pafi",
+      "fr": "拉",
+      "lessonId": 53,
+      "category": "动词"
+    },
+    {
+      "id": 847,
+      "eo": "Pafilo",
+      "fr": "枪支 / 步枪",
+      "lessonId": 69,
+      "category": "名字"
+    },
+    {
+      "id": 848,
+      "eo": "Pafisto",
+      "fr": "枪手 / 射手",
+      "lessonId": 78,
+      "category": "名字"
+    },
+    {
+      "id": 849,
+      "eo": "Pafo",
+      "fr": "枪声",
+      "lessonId": 53,
+      "category": "名字"
+    },
+    {
+      "id": 850,
+      "eo": "Paĝo",
+      "fr": "页",
+      "lessonId": 17,
+      "category": "名字"
+    },
+    {
+      "id": 851,
+      "eo": "Palaco",
+      "fr": "宫殿",
+      "lessonId": 67,
+      "category": "名字"
+    },
+    {
+      "id": 852,
+      "eo": "Paliĝi",
+      "fr": "变苍白",
+      "lessonId": 47,
+      "category": "动词"
+    },
+    {
+      "id": 853,
+      "eo": "Palpeble",
+      "fr": "明显地 / 显而易见地",
+      "lessonId": 72,
+      "category": "副词"
+    },
+    {
+      "id": 854,
+      "eo": "Pano",
+      "fr": "面包",
+      "lessonId": 25,
+      "category": "名字"
+    },
+    {
+      "id": 855,
+      "eo": "Papero",
+      "fr": "纸",
+      "lessonId": 16,
+      "category": "名字"
+    },
+    {
+      "id": 856,
+      "eo": "Parolado",
+      "fr": "演讲 / 发言",
+      "lessonId": 53,
+      "category": "名词（-AD-）"
+    },
+    {
+      "id": 857,
+      "eo": "Parolas",
+      "fr": "说话（现在时）",
+      "lessonId": 3,
+      "category": "动词"
+    },
+    {
+      "id": 858,
+      "eo": "Parolema",
+      "fr": "健谈的 / 多嘴的",
+      "lessonId": 58,
+      "category": "形容词"
+    },
+    {
+      "id": 859,
+      "eo": "Parto",
+      "fr": "部分",
+      "lessonId": 39,
+      "category": "名字"
+    },
+    {
+      "id": 860,
+      "eo": "Pasejo",
+      "fr": "通道 / 走廊",
+      "lessonId": 39,
+      "category": "名字"
+    },
+    {
+      "id": 861,
+      "eo": "Pasi",
+      "fr": "经过 / 通过",
+      "lessonId": 33,
+      "category": "动词"
+    },
+    {
+      "id": 862,
+      "eo": "Pasiĝi",
+      "fr": "发生",
+      "lessonId": 50,
+      "category": "动词"
+    },
+    {
+      "id": 863,
+      "eo": "Pasinta",
+      "fr": "过去",
+      "lessonId": 11,
+      "category": "形容词"
+    },
+    {
+      "id": 864,
+      "eo": "Pasinteco",
+      "fr": "过去",
+      "lessonId": 44,
+      "category": "名字"
+    },
+    {
+      "id": 865,
+      "eo": "Paŝadi",
+      "fr": "步行 / 迈步（持续地走）",
+      "lessonId": 65,
+      "category": "动词"
+    },
+    {
+      "id": 866,
+      "eo": "Paŝado",
+      "fr": "脚步声 / 行走",
+      "lessonId": 68,
+      "category": "名字"
+    },
+    {
+      "id": 867,
+      "eo": "Paŝo",
+      "fr": "脚步",
+      "lessonId": 25,
+      "category": "名字"
+    },
+    {
+      "id": 868,
+      "eo": "Paŝo",
+      "fr": "脚步",
+      "lessonId": 48,
+      "category": "名字"
+    },
+    {
+      "id": 869,
+      "eo": "Patro",
+      "fr": "父亲",
+      "lessonId": 30,
+      "category": "名字"
+    },
+    {
+      "id": 870,
+      "eo": "Patrujo",
+      "fr": "祖国",
+      "lessonId": 73,
+      "category": "名字"
+    },
+    {
+      "id": 871,
+      "eo": "Paŭzo",
+      "fr": "停顿 / 休息",
+      "lessonId": 37,
+      "category": "名字"
+    },
+    {
+      "id": 872,
+      "eo": "Peceto",
+      "fr": "小块 / 一小截",
+      "lessonId": 15,
+      "category": "名字"
+    },
+    {
+      "id": 873,
+      "eo": "Pensado",
+      "fr": "思考 / 沉思",
+      "lessonId": 53,
+      "category": "名词（-AD-）"
+    },
+    {
+      "id": 874,
+      "eo": "Pensas",
+      "fr": "想 / 思考",
+      "lessonId": 11,
+      "category": "动词"
+    },
+    {
+      "id": 875,
+      "eo": "Penso",
+      "fr": "想法 / 思想",
+      "lessonId": 53,
+      "category": "名字"
+    },
+    {
+      "id": 876,
+      "eo": "Pentraĵo",
+      "fr": "绘画 / 颜料",
+      "lessonId": 39,
+      "category": "名字"
+    },
+    {
+      "id": 877,
+      "eo": "Pentri",
+      "fr": "绘画",
+      "lessonId": 39,
+      "category": "动词"
+    },
+    {
+      "id": 878,
+      "eo": "Perfidi",
+      "fr": "背叛",
+      "lessonId": 67,
+      "category": "动词"
+    },
+    {
+      "id": 879,
+      "eo": "Perfido",
+      "fr": "背叛（名词）",
+      "lessonId": 67,
+      "category": "名字"
+    },
+    {
+      "id": 880,
+      "eo": "Petas",
+      "fr": "请求 / 恳求",
+      "lessonId": 14,
+      "category": "动词"
+    },
+    {
+      "id": 881,
+      "eo": "Peza",
+      "fr": "沉重的",
+      "lessonId": 15,
+      "category": "形容词"
+    },
+    {
+      "id": 882,
+      "eo": "Pezeco",
+      "fr": "重量 / 沉重感",
+      "lessonId": 72,
+      "category": "名字"
+    },
+    {
+      "id": 883,
+      "eo": "Piedon",
+      "fr": "脚",
+      "lessonId": 32,
+      "category": "名字"
+    },
+    {
+      "id": 884,
+      "eo": "Pinto",
+      "fr": "尖端 / 顶点",
+      "lessonId": 33,
+      "category": "名字"
+    },
+    {
+      "id": 885,
+      "eo": "Placo",
+      "fr": "广场（公共）",
+      "lessonId": 90,
+      "category": "名字"
+    },
+    {
+      "id": 886,
+      "eo": "Plafono",
+      "fr": "天花板",
+      "lessonId": 68,
+      "category": "名字"
+    },
+    {
+      "id": 887,
+      "eo": "Plankon",
+      "fr": "地面 / 地板",
+      "lessonId": 4,
+      "category": "名字"
+    },
+    {
+      "id": 888,
+      "eo": "Plano",
+      "fr": "计划",
+      "lessonId": 18,
+      "category": "名字"
+    },
+    {
+      "id": 889,
+      "eo": "Plej",
+      "fr": "最",
+      "lessonId": 22,
+      "category": "副词"
+    },
+    {
+      "id": 890,
+      "eo": "Plena",
+      "fr": "满的",
+      "lessonId": 20,
+      "category": "形容词"
+    },
+    {
+      "id": 891,
+      "eo": "Plenumi",
+      "fr": "完成 / 填满",
+      "lessonId": 67,
+      "category": "动词"
+    },
+    {
+      "id": 892,
+      "eo": "Pli",
+      "fr": "更 / 更多",
+      "lessonId": 22,
+      "category": "副词"
+    },
+    {
+      "id": 893,
+      "eo": "Plori",
+      "fr": "哭泣",
+      "lessonId": 44,
+      "category": "动词"
+    },
+    {
+      "id": 894,
+      "eo": "Plu",
+      "fr": "不再 / 进一步（持续时间）",
+      "lessonId": 64,
+      "category": "副词"
+    },
+    {
+      "id": 895,
+      "eo": "Plumo",
+      "fr": "羽毛 / 钢笔",
+      "lessonId": 46,
+      "category": "名字"
+    },
+    {
+      "id": 896,
+      "eo": "Pluvado",
+      "fr": "连绵的雨 / 持续降雨",
+      "lessonId": 88,
+      "category": "名字"
+    },
+    {
+      "id": 897,
+      "eo": "Pluvero",
+      "fr": "雨滴",
+      "lessonId": 60,
+      "category": "名字"
+    },
+    {
+      "id": 898,
+      "eo": "Pluvguto",
+      "fr": "雨滴",
+      "lessonId": 82,
+      "category": "名字"
+    },
+    {
+      "id": 899,
+      "eo": "Pluvmantelo",
+      "fr": "雨衣",
+      "lessonId": 88,
+      "category": "名字"
+    },
+    {
+      "id": 900,
+      "eo": "Po",
+      "fr": "每（个/人）各……（分配前置词）",
+      "lessonId": 78,
+      "category": "介词"
+    },
+    {
+      "id": 901,
+      "eo": "Policano",
+      "fr": "警察（个人）",
+      "lessonId": 74,
+      "category": "名字"
+    },
+    {
+      "id": 902,
+      "eo": "Policaŭto",
+      "fr": "警车",
+      "lessonId": 82,
+      "category": "名字"
+    },
+    {
+      "id": 903,
+      "eo": "Polico",
+      "fr": "警察 / 警方",
+      "lessonId": 71,
+      "category": "名字"
+    },
+    {
+      "id": 904,
+      "eo": "Polvero",
+      "fr": "灰尘颗粒",
+      "lessonId": 60,
+      "category": "名字"
+    },
+    {
+      "id": 905,
+      "eo": "Polvo",
+      "fr": "灰尘",
+      "lessonId": 44,
+      "category": "名字"
+    },
+    {
+      "id": 906,
+      "eo": "Ponto",
+      "fr": "桥",
+      "lessonId": 32,
+      "category": "名字"
+    },
+    {
+      "id": 907,
+      "eo": "Pordego",
+      "fr": "大门",
+      "lessonId": 18,
+      "category": "名字"
+    },
+    {
+      "id": 908,
+      "eo": "Pordotenilo",
+      "fr": "门把手",
+      "lessonId": 82,
+      "category": "名字"
+    },
+    {
+      "id": 909,
+      "eo": "Por ke",
+      "fr": "为了使",
+      "lessonId": 31,
+      "category": "连词"
+    },
+    {
+      "id": 910,
+      "eo": "Portas",
+      "fr": "携带 / 搬运 / 穿着",
+      "lessonId": 18,
+      "category": "动词"
+    },
+    {
+      "id": 911,
+      "eo": "Portreto",
+      "fr": "肖像",
+      "lessonId": 55,
+      "category": "名字"
+    },
+    {
+      "id": 912,
+      "eo": "Post",
+      "fr": "在……之后",
+      "lessonId": 41,
+      "category": "介词"
+    },
+    {
+      "id": 913,
+      "eo": "Poste",
+      "fr": "在……之后",
+      "lessonId": 11,
+      "category": "副词"
+    },
+    {
+      "id": 914,
+      "eo": "Posten",
+      "fr": "向后 / 往后",
+      "lessonId": 62,
+      "category": "副词"
+    },
+    {
+      "id": 915,
+      "eo": "Post kiam",
+      "fr": "在……之后",
+      "lessonId": 80,
+      "category": "短语 / 词组"
+    },
+    {
+      "id": 916,
+      "eo": "Posttagmezo",
+      "fr": "下午",
+      "lessonId": 41,
+      "category": "名字"
+    },
+    {
+      "id": 917,
+      "eo": "Postuli",
+      "fr": "要求 / 强烈请求",
+      "lessonId": 85,
+      "category": "动词"
+    },
+    {
+      "id": 918,
+      "eo": "Poŝlampo",
+      "fr": "手电筒",
+      "lessonId": 69,
+      "category": "名字"
+    },
+    {
+      "id": 919,
+      "eo": "Poŝo",
+      "fr": "口袋",
+      "lessonId": 12,
+      "category": "名字"
+    },
+    {
+      "id": 920,
+      "eo": "Poŝtmarko",
+      "fr": "邮票",
+      "lessonId": 87,
+      "category": "名字"
+    },
+    {
+      "id": 921,
+      "eo": "Poŝto",
+      "fr": "邮政 / 邮件",
+      "lessonId": 87,
+      "category": "名字"
+    },
+    {
+      "id": 922,
+      "eo": "Potenco",
+      "fr": "力量 / 威力",
+      "lessonId": 27,
+      "category": "名字"
+    },
+    {
+      "id": 923,
+      "eo": "Povo",
+      "fr": "能够 / 可以",
+      "lessonId": 30,
+      "category": "名字"
+    },
+    {
+      "id": 924,
+      "eo": "Povus",
+      "fr": "可能 / 能够（条件式）",
+      "lessonId": 38,
+      "category": "动词（条件式）"
+    },
+    {
+      "id": 925,
+      "eo": "Praavo",
+      "fr": "曾祖父",
+      "lessonId": 73,
+      "category": "名字"
+    },
+    {
+      "id": 926,
+      "eo": "Prago",
+      "fr": "布拉格",
+      "lessonId": 90,
+      "category": "专有名词"
+    },
+    {
+      "id": 927,
+      "eo": "Pratempo",
+      "fr": "远古时代 / 史前时期",
+      "lessonId": 73,
+      "category": "名字"
+    },
+    {
+      "id": 928,
+      "eo": "Prava",
+      "fr": "有道理 / 说得对",
+      "lessonId": 5,
+      "category": "形容词"
+    },
+    {
+      "id": 929,
+      "eo": "Precipe",
+      "fr": "尤其是 / 主要地",
+      "lessonId": 86,
+      "category": "副词"
+    },
+    {
+      "id": 930,
+      "eo": "Precize",
+      "fr": "精确地 / 恰好",
+      "lessonId": 24,
+      "category": "副词"
+    },
+    {
+      "id": 931,
+      "eo": "Preferi",
+      "fr": "宁愿 / 更喜欢",
+      "lessonId": 32,
+      "category": "动词"
+    },
+    {
+      "id": 932,
+      "eo": "Preĝejo",
+      "fr": "教堂 / 教会",
+      "lessonId": 74,
+      "category": "名字"
+    },
+    {
+      "id": 933,
+      "eo": "Premu",
+      "fr": "按压 / 催促（命令式）",
+      "lessonId": 16,
+      "category": "动词"
+    },
+    {
+      "id": 934,
+      "eo": "Preni",
+      "fr": "拿 / 取",
+      "lessonId": 48,
+      "category": "动词"
+    },
+    {
+      "id": 935,
+      "eo": "Prenis",
+      "fr": "拿 / 取（过去时）",
+      "lessonId": 11,
+      "category": "动词"
+    },
+    {
+      "id": 936,
+      "eo": "Preskaŭ",
+      "fr": "几乎",
+      "lessonId": 25,
+      "category": "副词"
+    },
+    {
+      "id": 937,
+      "eo": "Preta",
+      "fr": "准备好的",
+      "lessonId": 3,
+      "category": "形容词"
+    },
+    {
+      "id": 938,
+      "eo": "Preteksto",
+      "fr": "借口",
+      "lessonId": 81,
+      "category": "名字"
+    },
+    {
+      "id": 939,
+      "eo": "Pri",
+      "fr": "关于",
+      "lessonId": 39,
+      "category": "介词"
+    },
+    {
+      "id": 940,
+      "eo": "Pridemandi",
+      "fr": "审讯 / 盘问",
+      "lessonId": 76,
+      "category": "动词"
+    },
+    {
+      "id": 941,
+      "eo": "Princino",
+      "fr": "公主",
+      "lessonId": 36,
+      "category": "名字"
+    },
+    {
+      "id": 942,
+      "eo": "Printempo",
+      "fr": "春天",
+      "lessonId": 43,
+      "category": "名字"
+    },
+    {
+      "id": 943,
+      "eo": "Priskribo",
+      "fr": "描述",
+      "lessonId": 40,
+      "category": "名字"
+    },
+    {
+      "id": 944,
+      "eo": "Profitegulo",
+      "fr": "贪婪的投机者",
+      "lessonId": 82,
+      "category": "名字"
+    },
+    {
+      "id": 945,
+      "eo": "Proksimiĝi",
+      "fr": "靠近 / 接近",
+      "lessonId": 48,
+      "category": "动词"
+    },
+    {
+      "id": 946,
+      "eo": "Proksimume",
+      "fr": "大约",
+      "lessonId": 29,
+      "category": "副词"
+    },
+    {
+      "id": 947,
+      "eo": "Prokuroro",
+      "fr": "检察官",
+      "lessonId": 85,
+      "category": "名字"
+    },
+    {
+      "id": 948,
+      "eo": "Propra",
+      "fr": "干净的",
+      "lessonId": 30,
+      "category": "形容词"
+    },
+    {
+      "id": 949,
+      "eo": "Protekto",
+      "fr": "保护 / 掩护",
+      "lessonId": 83,
+      "category": "名字"
+    },
+    {
+      "id": 950,
+      "eo": "Pro tio, ke",
+      "fr": "因为 / 由于",
+      "lessonId": 71,
+      "category": "连词短语"
+    },
+    {
+      "id": 951,
+      "eo": "Protokolo",
+      "fr": "笔录 / 议定书",
+      "lessonId": 76,
+      "category": "名字"
+    },
+    {
+      "id": 952,
+      "eo": "Proverbo",
+      "fr": "谚语",
+      "lessonId": 88,
+      "category": "名字"
+    },
+    {
+      "id": 953,
+      "eo": "Provos",
+      "fr": "尝试",
+      "lessonId": 13,
+      "category": "动词"
+    },
+    {
+      "id": 954,
+      "eo": "Prudenta",
+      "fr": "谨慎的 / 小心的",
+      "lessonId": 31,
+      "category": "形容词"
+    },
+    {
+      "id": 955,
+      "eo": "Pruvaĵo",
+      "fr": "物证 / 证据",
+      "lessonId": 78,
+      "category": "名字"
+    },
+    {
+      "id": 956,
+      "eo": "Pruvi",
+      "fr": "证明",
+      "lessonId": 67,
+      "category": "动词"
+    },
+    {
+      "id": 957,
+      "eo": "Pruvo",
+      "fr": "证据",
+      "lessonId": 67,
+      "category": "名字"
+    },
+    {
+      "id": 958,
+      "eo": "Publiko",
+      "fr": "公众 / 观众",
+      "lessonId": 86,
+      "category": "名字"
+    },
+    {
+      "id": 959,
+      "eo": "Pulso",
+      "fr": "脉搏",
+      "lessonId": 79,
+      "category": "名字"
+    },
+    {
+      "id": 960,
+      "eo": "Pulvo",
+      "fr": "火药",
+      "lessonId": 78,
+      "category": "名字"
+    },
+    {
+      "id": 961,
+      "eo": "Puno",
+      "fr": "刑罚 / 惩罚 / 处罚",
+      "lessonId": 85,
+      "category": "名字"
+    },
+    {
+      "id": 962,
+      "eo": "Pura",
+      "fr": "干净的",
+      "lessonId": 4,
+      "category": "形容词"
+    },
+    {
+      "id": 963,
+      "eo": "Purigi",
+      "fr": "清理 / 打扫",
+      "lessonId": 51,
+      "category": "动词"
+    },
+    {
+      "id": 964,
+      "eo": "Puŝi",
+      "fr": "推",
+      "lessonId": 26,
+      "category": "动词"
+    },
+    {
+      "id": 965,
+      "eo": "Putra",
+      "fr": "腐烂的",
+      "lessonId": 32,
+      "category": "形容词"
+    },
+    {
+      "id": 966,
+      "eo": "Radiko",
+      "fr": "词根 / 树根",
+      "lessonId": 89,
+      "category": "名字"
+    },
+    {
+      "id": 967,
+      "eo": "Radio",
+      "fr": "无线电",
+      "lessonId": 13,
+      "category": "名字"
+    },
+    {
+      "id": 968,
+      "eo": "Rajti",
+      "fr": "有权做……",
+      "lessonId": 75,
+      "category": "动词"
+    },
+    {
+      "id": 969,
+      "eo": "Rajto(n)",
+      "fr": "直的 / 笔直的",
+      "lessonId": 10,
+      "category": "名字"
+    },
+    {
+      "id": 970,
+      "eo": "Rakontanto",
+      "fr": "讲故事的人",
+      "lessonId": 46,
+      "category": "名词（分词）"
+    },
+    {
+      "id": 971,
+      "eo": "Rakonti",
+      "fr": "讲述 / 叙述",
+      "lessonId": 46,
+      "category": "动词"
+    },
+    {
+      "id": 972,
+      "eo": "Rampi",
+      "fr": "爬行",
+      "lessonId": 69,
+      "category": "动词"
+    },
+    {
+      "id": 973,
+      "eo": "Rando",
+      "fr": "边缘 / 边沿",
+      "lessonId": 69,
+      "category": "名字"
+    },
+    {
+      "id": 974,
+      "eo": "Rapidaj",
+      "fr": "快的（复数）",
+      "lessonId": 4,
+      "category": "形容词"
+    },
+    {
+      "id": 975,
+      "eo": "Rapidigi",
+      "fr": "加速 / 加快",
+      "lessonId": 51,
+      "category": "动词"
+    },
+    {
+      "id": 976,
+      "eo": "Reala",
+      "fr": "真实的 / 实际的",
+      "lessonId": 72,
+      "category": "形容词"
+    },
+    {
+      "id": 977,
+      "eo": "Rebrili",
+      "fr": "反射 / 反映",
+      "lessonId": 52,
+      "category": "动词"
+    },
+    {
+      "id": 978,
+      "eo": "Redoni",
+      "fr": "归还",
+      "lessonId": 52,
+      "category": "动词"
+    },
+    {
+      "id": 979,
+      "eo": "Reflekto",
+      "fr": "倒影 / 映像",
+      "lessonId": 36,
+      "category": "名字"
+    },
+    {
+      "id": 980,
+      "eo": "Regulo",
+      "fr": "规则 / 规定",
+      "lessonId": 86,
+      "category": "名字"
+    },
+    {
+      "id": 981,
+      "eo": "Reiri",
+      "fr": "返回 / 回来",
+      "lessonId": 52,
+      "category": "动词"
+    },
+    {
+      "id": 982,
+      "eo": "Rekompenco",
+      "fr": "奖励 / 报酬",
+      "lessonId": 86,
+      "category": "名字"
+    },
+    {
+      "id": 983,
+      "eo": "Rekta",
+      "fr": "直的 / 直接的",
+      "lessonId": 29,
+      "category": "形容词"
+    },
+    {
+      "id": 984,
+      "eo": "Rekte",
+      "fr": "直接地",
+      "lessonId": 61,
+      "category": "副词"
+    },
+    {
+      "id": 985,
+      "eo": "Relegadi",
+      "fr": "反复重读 / 经常重读",
+      "lessonId": 88,
+      "category": "动词"
+    },
+    {
+      "id": 986,
+      "eo": "Relegi",
+      "fr": "重读 / 再读",
+      "lessonId": 52,
+      "category": "动词"
+    },
+    {
+      "id": 987,
+      "eo": "Relikvujo",
+      "fr": "圣物匣",
+      "lessonId": 74,
+      "category": "名字"
+    },
+    {
+      "id": 988,
+      "eo": "Remi",
+      "fr": "划桨 / 划船",
+      "lessonId": 64,
+      "category": "动词"
+    },
+    {
+      "id": 989,
+      "eo": "Renaskiĝi",
+      "fr": "重生 / 再生",
+      "lessonId": 52,
+      "category": "动词"
+    },
+    {
+      "id": 990,
+      "eo": "Renkonti",
+      "fr": "遇见 / 相遇",
+      "lessonId": 52,
+      "category": "动词"
+    },
+    {
+      "id": 991,
+      "eo": "Resaniĝi",
+      "fr": "痊愈 / 康复（不及物）",
+      "lessonId": 50,
+      "category": "动词"
+    },
+    {
+      "id": 992,
+      "eo": "Resaniĝo",
+      "fr": "康复 / 痊愈",
+      "lessonId": 79,
+      "category": "名字"
+    },
+    {
+      "id": 993,
+      "eo": "Respondi",
+      "fr": "回答",
+      "lessonId": 27,
+      "category": "动词"
+    },
+    {
+      "id": 994,
+      "eo": "Resti",
+      "fr": "留下 / 保持",
+      "lessonId": 26,
+      "category": "动词"
+    },
+    {
+      "id": 995,
+      "eo": "Reto",
+      "fr": "网 / 罗网 / 网络",
+      "lessonId": 68,
+      "category": "名字"
+    },
+    {
+      "id": 996,
+      "eo": "Reveni",
+      "fr": "回来 / 返回",
+      "lessonId": 52,
+      "category": "动词"
+    },
+    {
+      "id": 997,
+      "eo": "Revidi",
+      "fr": "再见 / 重见",
+      "lessonId": 52,
+      "category": "动词"
+    },
+    {
+      "id": 998,
+      "eo": "Revolvero",
+      "fr": "左轮手枪",
+      "lessonId": 24,
+      "category": "名字"
+    },
+    {
+      "id": 999,
+      "eo": "Riĉulo",
+      "fr": "富有的（人）",
+      "lessonId": 17,
+      "category": "名字"
+    },
+    {
+      "id": 1000,
+      "eo": "Ridar",
+      "fr": "笑",
+      "lessonId": 20,
+      "category": "动词"
+    },
+    {
+      "id": 1001,
+      "eo": "Ridinda",
+      "fr": "可笑的 / 荒谬的",
+      "lessonId": 23,
+      "category": "形容词"
+    },
+    {
+      "id": 1002,
+      "eo": "Rifuĝejo",
+      "fr": "避难所 / 巢穴",
+      "lessonId": 67,
+      "category": "名字"
+    },
+    {
+      "id": 1003,
+      "eo": "Rifuĝo",
+      "fr": "避难所",
+      "lessonId": 25,
+      "category": "名字"
+    },
+    {
+      "id": 1004,
+      "eo": "Rigardas",
+      "fr": "看（现在时/命令式）",
+      "lessonId": 4,
+      "category": "动词"
+    },
+    {
+      "id": 1005,
+      "eo": "Rigardo",
+      "fr": "目光 / 眼神",
+      "lessonId": 40,
+      "category": "名字"
+    },
+    {
+      "id": 1006,
+      "eo": "Rilati (al)",
+      "fr": "涉及 / 与……有关",
+      "lessonId": 72,
+      "category": "动词"
+    },
+    {
+      "id": 1007,
+      "eo": "Ripetado",
+      "fr": "重复 / 排练",
+      "lessonId": 37,
+      "category": "名字"
+    },
+    {
+      "id": 1008,
+      "eo": "Ripozo",
+      "fr": "休息",
+      "lessonId": 88,
+      "category": "名字"
+    },
+    {
+      "id": 1009,
+      "eo": "Riproĉi",
+      "fr": "责备 / 斥责",
+      "lessonId": 81,
+      "category": "动词"
+    },
+    {
+      "id": 1010,
+      "eo": "Rivero",
+      "fr": "河流",
+      "lessonId": 17,
+      "category": "名字"
+    },
+    {
+      "id": 1011,
+      "eo": "Robo",
+      "fr": "连衣裙 / 长袍",
+      "lessonId": 36,
+      "category": "名字"
+    },
+    {
+      "id": 1012,
+      "eo": "Roko",
+      "fr": "岩石 / 礁石",
+      "lessonId": 64,
+      "category": "名字"
+    },
+    {
+      "id": 1013,
+      "eo": "Rompi",
+      "fr": "打碎 / 折断",
+      "lessonId": 45,
+      "category": "动词"
+    },
+    {
+      "id": 1014,
+      "eo": "Rompiĝas",
+      "fr": "断裂 / 破损",
+      "lessonId": 32,
+      "category": "动词"
+    },
+    {
+      "id": 1015,
+      "eo": "Rompita",
+      "fr": "碎了的 / 折断的",
+      "lessonId": 45,
+      "category": "形容词（过去被动分词）"
+    },
+    {
+      "id": 1016,
+      "eo": "Ronda",
+      "fr": "圆形的",
+      "lessonId": 71,
+      "category": "形容词"
+    },
+    {
+      "id": 1017,
+      "eo": "Ruĝa",
+      "fr": "红色的",
+      "lessonId": 50,
+      "category": "形容词"
+    },
+    {
+      "id": 1018,
+      "eo": "Ruĝiĝi",
+      "fr": "变红 / 脸红",
+      "lessonId": 50,
+      "category": "动词"
+    },
+    {
+      "id": 1019,
+      "eo": "Rustita",
+      "fr": "生锈的",
+      "lessonId": 66,
+      "category": "形容词"
+    },
+    {
+      "id": 1020,
+      "eo": "Sabato",
+      "fr": "星期六",
+      "lessonId": 43,
+      "category": "名字"
+    },
+    {
+      "id": 1021,
+      "eo": "Sablo",
+      "fr": "沙子",
+      "lessonId": 45,
+      "category": "名字"
+    },
+    {
+      "id": 1022,
+      "eo": "Sablohorloĝo",
+      "fr": "沙漏",
+      "lessonId": 45,
+      "category": "名字"
+    },
+    {
+      "id": 1023,
+      "eo": "Saĝa",
+      "fr": "明智的 / 聪明的",
+      "lessonId": 20,
+      "category": "形容词"
+    },
+    {
+      "id": 1024,
+      "eo": "Saĝo",
+      "fr": "智慧",
+      "lessonId": 38,
+      "category": "名字"
+    },
+    {
+      "id": 1025,
+      "eo": "Sako",
+      "fr": "袋子 / 包",
+      "lessonId": 18,
+      "category": "名字"
+    },
+    {
+      "id": 1026,
+      "eo": "Sakstrato",
+      "fr": "死胡同",
+      "lessonId": 54,
+      "category": "名字"
+    },
+    {
+      "id": 1027,
+      "eo": "Saleta",
+      "fr": "咸的",
+      "lessonId": 61,
+      "category": "形容词"
+    },
+    {
+      "id": 1028,
+      "eo": "Saloni",
+      "fr": "跳跃",
+      "lessonId": 19,
+      "category": "动词"
+    },
+    {
+      "id": 1029,
+      "eo": "Salono",
+      "fr": "客厅",
+      "lessonId": 4,
+      "category": "名字"
+    },
+    {
+      "id": 1030,
+      "eo": "Salti",
+      "fr": "跳跃",
+      "lessonId": 48,
+      "category": "动词"
+    },
+    {
+      "id": 1031,
+      "eo": "Saluti",
+      "fr": "问候 / 致意",
+      "lessonId": 87,
+      "category": "动词"
+    },
+    {
+      "id": 1032,
+      "eo": "Saluton",
+      "fr": "你好 / 嗨",
+      "lessonId": 1,
+      "category": "问候"
+    },
+    {
+      "id": 1033,
+      "eo": "Sama",
+      "fr": "相同的 / 一样的",
+      "lessonId": 71,
+      "category": "形容词"
+    },
+    {
+      "id": 1034,
+      "eo": "Samtempe",
+      "fr": "同时",
+      "lessonId": 48,
+      "category": "副词"
+    },
+    {
+      "id": 1035,
+      "eo": "Sangi",
+      "fr": "流血",
+      "lessonId": 75,
+      "category": "动词"
+    },
+    {
+      "id": 1036,
+      "eo": "Sangmakulo",
+      "fr": "血迹",
+      "lessonId": 82,
+      "category": "名字"
+    },
+    {
+      "id": 1037,
+      "eo": "Sango",
+      "fr": "血 / 血液",
+      "lessonId": 46,
+      "category": "名字"
+    },
+    {
+      "id": 1038,
+      "eo": "Sanigi",
+      "fr": "治愈（及物）",
+      "lessonId": 51,
+      "category": "动词"
+    },
+    {
+      "id": 1039,
+      "eo": "Sankta",
+      "fr": "神圣的 / 圣洁的",
+      "lessonId": 74,
+      "category": "形容词"
+    },
+    {
+      "id": 1040,
+      "eo": "Savi",
+      "fr": "拯救 / 挽救",
+      "lessonId": 64,
+      "category": "动词"
+    },
+    {
+      "id": 1041,
+      "eo": "Saviĝi",
+      "fr": "脱险 / 逃脱",
+      "lessonId": 68,
+      "category": "动词"
+    },
+    {
+      "id": 1042,
+      "eo": "Savita",
+      "fr": "获救的 / 得救的",
+      "lessonId": 75,
+      "category": "形容词"
+    },
+    {
+      "id": 1043,
+      "eo": "Sciigi",
+      "fr": "宣布 / 使知晓",
+      "lessonId": 86,
+      "category": "动词"
+    },
+    {
+      "id": 1044,
+      "eo": "Scio",
+      "fr": "知识（名词）",
+      "lessonId": 38,
+      "category": "名字"
+    },
+    {
+      "id": 1045,
+      "eo": "Scios",
+      "fr": "知道（将来时）",
+      "lessonId": 12,
+      "category": "动词"
+    },
+    {
+      "id": 1046,
+      "eo": "Se",
+      "fr": "如果",
+      "lessonId": 38,
+      "category": "连词"
+    },
+    {
+      "id": 1047,
+      "eo": "Seĝo(n)",
+      "fr": "椅子",
+      "lessonId": 9,
+      "category": "名字"
+    },
+    {
+      "id": 1048,
+      "eo": "Seka",
+      "fr": "干燥的",
+      "lessonId": 25,
+      "category": "形容词"
+    },
+    {
+      "id": 1049,
+      "eo": "Sekreta(j)(n)",
+      "fr": "秘密",
+      "lessonId": 10,
+      "category": "形容词"
+    },
+    {
+      "id": 1050,
+      "eo": "Sekreto",
+      "fr": "秘密（名词）",
+      "lessonId": 40,
+      "category": "名字"
+    },
+    {
+      "id": 1051,
+      "eo": "Sekundo",
+      "fr": "秒",
+      "lessonId": 41,
+      "category": "名字"
+    },
+    {
+      "id": 1052,
+      "eo": "Sekura",
+      "fr": "安全的 / 确定的",
+      "lessonId": 5,
+      "category": "形容词"
+    },
+    {
+      "id": 1053,
+      "eo": "Sekure",
+      "fr": "安全地 / 稳妥地",
+      "lessonId": 69,
+      "category": "副词"
+    },
+    {
+      "id": 1054,
+      "eo": "Sekureco",
+      "fr": "安全 / 安保",
+      "lessonId": 86,
+      "category": "名字"
+    },
+    {
+      "id": 1055,
+      "eo": "Sekvi",
+      "fr": "跟随",
+      "lessonId": 48,
+      "category": "动词"
+    },
+    {
+      "id": 1056,
+      "eo": "Sekvi",
+      "fr": "跟随",
+      "lessonId": 31,
+      "category": "动词"
+    },
+    {
+      "id": 1057,
+      "eo": "Semajno",
+      "fr": "星期 / 周",
+      "lessonId": 43,
+      "category": "名字"
+    },
+    {
+      "id": 1058,
+      "eo": "Sen",
+      "fr": "没有 / 不带",
+      "lessonId": 74,
+      "category": "介词"
+    },
+    {
+      "id": 1059,
+      "eo": "Senarmigi",
+      "fr": "缴械 / 解除武装",
+      "lessonId": 83,
+      "category": "动词"
+    },
+    {
+      "id": 1060,
+      "eo": "Sendi",
+      "fr": "发送 / 派遣",
+      "lessonId": 47,
+      "category": "动词"
+    },
+    {
+      "id": 1061,
+      "eo": "Sendilo",
+      "fr": "发射机 / 发射器",
+      "lessonId": 71,
+      "category": "名字"
+    },
+    {
+      "id": 1062,
+      "eo": "Sendito",
+      "fr": "被寄出的 / 派出的",
+      "lessonId": 47,
+      "category": "名词（分词）"
+    },
+    {
+      "id": 1063,
+      "eo": "Senespera",
+      "fr": "绝望的",
+      "lessonId": 67,
+      "category": "形容词"
+    },
+    {
+      "id": 1064,
+      "eo": "Senfina",
+      "fr": "无尽的 / 无止境的",
+      "lessonId": 37,
+      "category": "形容词"
+    },
+    {
+      "id": 1065,
+      "eo": "Senkulpa",
+      "fr": "无辜的",
+      "lessonId": 9,
+      "category": "形容词"
+    },
+    {
+      "id": 1066,
+      "eo": "Senkulpeco",
+      "fr": "清白 / 无辜",
+      "lessonId": 80,
+      "category": "名字"
+    },
+    {
+      "id": 1067,
+      "eo": "Senkuraĝa",
+      "fr": "失去勇气的 / 气馁的",
+      "lessonId": 67,
+      "category": "形容词"
+    },
+    {
+      "id": 1068,
+      "eo": "Senluma",
+      "fr": "无光的 / 黑暗的",
+      "lessonId": 89,
+      "category": "形容词"
+    },
+    {
+      "id": 1069,
+      "eo": "Senmaskigi",
+      "fr": "揭穿 / 撕下面具",
+      "lessonId": 81,
+      "category": "动词"
+    },
+    {
+      "id": 1070,
+      "eo": "Senpage",
+      "fr": "免费地",
+      "lessonId": 29,
+      "category": "副词"
+    },
+    {
+      "id": 1071,
+      "eo": "Sentaŭga",
+      "fr": "无用的 / 没用的",
+      "lessonId": 66,
+      "category": "形容词"
+    },
+    {
+      "id": 1072,
+      "eo": "Sep",
+      "fr": "七",
+      "lessonId": 7,
+      "category": "数字 / 数词"
+    },
+    {
+      "id": 1073,
+      "eo": "Septembro",
+      "fr": "九月",
+      "lessonId": 43,
+      "category": "名字"
+    },
+    {
+      "id": 1074,
+      "eo": "Serĉas",
+      "fr": "寻找（现在时）",
+      "lessonId": 4,
+      "category": "动词"
+    },
+    {
+      "id": 1075,
+      "eo": "Serĉinda",
+      "fr": "值得寻找的",
+      "lessonId": 57,
+      "category": "形容词"
+    },
+    {
+      "id": 1076,
+      "eo": "Seruro",
+      "fr": "锁",
+      "lessonId": 22,
+      "category": "名字"
+    },
+    {
+      "id": 1077,
+      "eo": "Servisto",
+      "fr": "仆人",
+      "lessonId": 17,
+      "category": "名字"
+    },
+    {
+      "id": 1078,
+      "eo": "Ses",
+      "fr": "六",
+      "lessonId": 6,
+      "category": "数字 / 数词"
+    },
+    {
+      "id": 1079,
+      "eo": "Severa",
+      "fr": "严厉的",
+      "lessonId": 26,
+      "category": "形容词"
+    },
+    {
+      "id": 1080,
+      "eo": "Sezono",
+      "fr": "季节",
+      "lessonId": 43,
+      "category": "名字"
+    },
+    {
+      "id": 1081,
+      "eo": "Sia",
+      "fr": "他/她/它自己的（反身）",
+      "lessonId": 32,
+      "category": "形容词"
+    },
+    {
+      "id": 1082,
+      "eo": "Sidos",
+      "fr": "坐着",
+      "lessonId": 11,
+      "category": "动词"
+    },
+    {
+      "id": 1083,
+      "eo": "Sigeli",
+      "fr": "封印 / 封存",
+      "lessonId": 76,
+      "category": "动词"
+    },
+    {
+      "id": 1084,
+      "eo": "Sigelilo",
+      "fr": "印章 / 封蜡",
+      "lessonId": 74,
+      "category": "名字"
+    },
+    {
+      "id": 1085,
+      "eo": "Sigelita",
+      "fr": "被封印的 / 盖印的",
+      "lessonId": 74,
+      "category": "形容词"
+    },
+    {
+      "id": 1086,
+      "eo": "Signalo",
+      "fr": "信号",
+      "lessonId": 71,
+      "category": "名字"
+    },
+    {
+      "id": 1087,
+      "eo": "Signifi",
+      "fr": "意思是 / 意味着",
+      "lessonId": 30,
+      "category": "动词"
+    },
+    {
+      "id": 1088,
+      "eo": "Signo",
+      "fr": "标志 / 记号",
+      "lessonId": 62,
+      "category": "名字"
+    },
+    {
+      "id": 1089,
+      "eo": "Silenta",
+      "fr": "安静的 / 沉默的",
+      "lessonId": 31,
+      "category": "形容词"
+    },
+    {
+      "id": 1090,
+      "eo": "Silentis",
+      "fr": "保持沉默（过去时）",
+      "lessonId": 11,
+      "category": "动词"
+    },
+    {
+      "id": 1091,
+      "eo": "Silento",
+      "fr": "沉默 / 安静",
+      "lessonId": 38,
+      "category": "名字"
+    },
+    {
+      "id": 1092,
+      "eo": "Simila",
+      "fr": "相似的",
+      "lessonId": 14,
+      "category": "形容词"
+    },
+    {
+      "id": 1093,
+      "eo": "Simple",
+      "fr": "只是 / 简单地",
+      "lessonId": 26,
+      "category": "副词"
+    },
+    {
+      "id": 1094,
+      "eo": "Simptomo",
+      "fr": "症状",
+      "lessonId": 79,
+      "category": "名字"
+    },
+    {
+      "id": 1095,
+      "eo": "Sincera",
+      "fr": "真诚的 / 诚挚的",
+      "lessonId": 87,
+      "category": "形容词"
+    },
+    {
+      "id": 1096,
+      "eo": "Singarda",
+      "fr": "谨慎的 / 小心的",
+      "lessonId": 19,
+      "category": "形容词"
+    },
+    {
+      "id": 1097,
+      "eo": "Singardema",
+      "fr": "谨慎的 / 小心的",
+      "lessonId": 58,
+      "category": "形容词"
+    },
+    {
+      "id": 1098,
+      "eo": "Sireno",
+      "fr": "警笛 / 汽笛",
+      "lessonId": 73,
+      "category": "名字"
+    },
+    {
+      "id": 1099,
+      "eo": "Siringo",
+      "fr": "注射器",
+      "lessonId": 79,
+      "category": "名字"
+    },
+    {
+      "id": 1100,
+      "eo": "Si (Sin)",
+      "fr": "自己（反身代词）",
+      "lessonId": 32,
+      "category": "代词"
+    },
+    {
+      "id": 1101,
+      "eo": "Sistemo",
+      "fr": "系统 / 体系",
+      "lessonId": 89,
+      "category": "名字"
+    },
+    {
+      "id": 1102,
+      "eo": "Skatolo(j)(n)",
+      "fr": "盒子 / 箱子",
+      "lessonId": 13,
+      "category": "名字"
+    },
+    {
+      "id": 1103,
+      "eo": "Skribaĉo",
+      "fr": "涂鸦 / 潦草的字",
+      "lessonId": 67,
+      "category": "名字"
+    },
+    {
+      "id": 1104,
+      "eo": "Skribaĵo",
+      "fr": "铭文 / 题字",
+      "lessonId": 58,
+      "category": "名字"
+    },
+    {
+      "id": 1105,
+      "eo": "Skribaĵo",
+      "fr": "铭文 / 题字",
+      "lessonId": 34,
+      "category": "名字"
+    },
+    {
+      "id": 1106,
+      "eo": "Skribo",
+      "fr": "书写 / 文字",
+      "lessonId": 30,
+      "category": "名字"
+    },
+    {
+      "id": 1107,
+      "eo": "Skribotablo",
+      "fr": "书桌（家具）",
+      "lessonId": 46,
+      "category": "名字"
+    },
+    {
+      "id": 1108,
+      "eo": "Skui",
+      "fr": "摇动 / 晃动",
+      "lessonId": 90,
+      "category": "动词"
+    },
+    {
+      "id": 1109,
+      "eo": "Smeraldo",
+      "fr": "祖母绿",
+      "lessonId": 1,
+      "category": "名字"
+    },
+    {
+      "id": 1110,
+      "eo": "Sojlo",
+      "fr": "门槛 / 开端",
+      "lessonId": 72,
+      "category": "名字"
+    },
+    {
+      "id": 1111,
+      "eo": "Sola(j)",
+      "fr": "独自的 / 唯一的",
+      "lessonId": 14,
+      "category": "形容词"
+    },
+    {
+      "id": 1112,
+      "eo": "Solena",
+      "fr": "庄严的 / 隆重的",
+      "lessonId": 86,
+      "category": "形容词"
+    },
+    {
+      "id": 1113,
+      "eo": "Solida",
+      "fr": "坚固的",
+      "lessonId": 32,
+      "category": "形容词"
+    },
+    {
+      "id": 1114,
+      "eo": "Solvi",
+      "fr": "解决（谜题）",
+      "lessonId": 81,
+      "category": "动词"
+    },
+    {
+      "id": 1115,
+      "eo": "Somero",
+      "fr": "夏天",
+      "lessonId": 43,
+      "category": "名字"
+    },
+    {
+      "id": 1116,
+      "eo": "Sonĝi",
+      "fr": "做梦",
+      "lessonId": 33,
+      "category": "动词"
+    },
+    {
+      "id": 1117,
+      "eo": "Sono",
+      "fr": "声音 / 音响",
+      "lessonId": 44,
+      "category": "名字"
+    },
+    {
+      "id": 1118,
+      "eo": "Sonori",
+      "fr": "响铃 / 回响",
+      "lessonId": 90,
+      "category": "动词"
+    },
+    {
+      "id": 1119,
+      "eo": "Speguli",
+      "fr": "反射 / 折射 / 映照",
+      "lessonId": 72,
+      "category": "动词"
+    },
+    {
+      "id": 1120,
+      "eo": "Spegulo",
+      "fr": "镜子",
+      "lessonId": 36,
+      "category": "名字"
+    },
+    {
+      "id": 1121,
+      "eo": "Spioni",
+      "fr": "窥探 / 暗中监视",
+      "lessonId": 69,
+      "category": "动词"
+    },
+    {
+      "id": 1122,
+      "eo": "Spirado",
+      "fr": "呼吸",
+      "lessonId": 53,
+      "category": "名词（-AD-）"
+    },
+    {
+      "id": 1123,
+      "eo": "Spiri",
+      "fr": "呼吸",
+      "lessonId": 48,
+      "category": "动词"
+    },
+    {
+      "id": 1124,
+      "eo": "Spiri",
+      "fr": "呼吸",
+      "lessonId": 24,
+      "category": "动词"
+    },
+    {
+      "id": 1125,
+      "eo": "Splenda",
+      "fr": "绚丽的 / 辉煌的 / 宏伟的",
+      "lessonId": 75,
+      "category": "形容词"
+    },
+    {
+      "id": 1126,
+      "eo": "Spuri",
+      "fr": "追踪 / 顺着痕迹寻找",
+      "lessonId": 78,
+      "category": "动词"
+    },
+    {
+      "id": 1127,
+      "eo": "Spuro(j)(n)",
+      "fr": "痕迹 / 线索",
+      "lessonId": 11,
+      "category": "名字"
+    },
+    {
+      "id": 1128,
+      "eo": "Stari",
+      "fr": "站立",
+      "lessonId": 31,
+      "category": "动词"
+    },
+    {
+      "id": 1129,
+      "eo": "Stariĝi",
+      "fr": "站起来 / 起身",
+      "lessonId": 82,
+      "category": "动词"
+    },
+    {
+      "id": 1130,
+      "eo": "Statuo",
+      "fr": "雕像",
+      "lessonId": 45,
+      "category": "名字"
+    },
+    {
+      "id": 1131,
+      "eo": "Stelaro",
+      "fr": "星座 / 星空",
+      "lessonId": 64,
+      "category": "名字"
+    },
+    {
+      "id": 1132,
+      "eo": "Stelo",
+      "fr": "星星",
+      "lessonId": 12,
+      "category": "名字"
+    },
+    {
+      "id": 1133,
+      "eo": "Stipendio",
+      "fr": "奖学金",
+      "lessonId": 87,
+      "category": "名字"
+    },
+    {
+      "id": 1134,
+      "eo": "Stranga(j)",
+      "fr": "奇怪的 / 陌生的",
+      "lessonId": 6,
+      "category": "形容词"
+    },
+    {
+      "id": 1135,
+      "eo": "Stratangulo",
+      "fr": "街角",
+      "lessonId": 82,
+      "category": "名字"
+    },
+    {
+      "id": 1136,
+      "eo": "Studinda",
+      "fr": "值得研究的",
+      "lessonId": 57,
+      "category": "形容词"
+    },
+    {
+      "id": 1137,
+      "eo": "Sub",
+      "fr": "在……下面",
+      "lessonId": 16,
+      "category": "介词"
+    },
+    {
+      "id": 1138,
+      "eo": "Subite",
+      "fr": "突然地",
+      "lessonId": 32,
+      "category": "副词"
+    },
+    {
+      "id": 1139,
+      "eo": "Subskribi",
+      "fr": "签名 / 签署",
+      "lessonId": 80,
+      "category": "动词"
+    },
+    {
+      "id": 1140,
+      "eo": "Subskribo",
+      "fr": "签名 / 署名",
+      "lessonId": 80,
+      "category": "名字"
+    },
+    {
+      "id": 1141,
+      "eo": "Subteni",
+      "fr": "支持 / 资助",
+      "lessonId": 87,
+      "category": "动词"
+    },
+    {
+      "id": 1142,
+      "eo": "Subtera",
+      "fr": "地下的",
+      "lessonId": 67,
+      "category": "形容词"
+    },
+    {
+      "id": 1143,
+      "eo": "Suferi",
+      "fr": "受苦 / 忍受痛苦",
+      "lessonId": 51,
+      "category": "动词"
+    },
+    {
+      "id": 1144,
+      "eo": "Suferigi",
+      "fr": "使痛苦 / 折磨",
+      "lessonId": 51,
+      "category": "动词"
+    },
+    {
+      "id": 1145,
+      "eo": "Sufiĉe (da)",
+      "fr": "足够地",
+      "lessonId": 29,
+      "category": "副词"
+    },
+    {
+      "id": 1146,
+      "eo": "Sukcesi",
+      "fr": "成功",
+      "lessonId": 33,
+      "category": "动词"
+    },
+    {
+      "id": 1147,
+      "eo": "Sukceso",
+      "fr": "成功",
+      "lessonId": 66,
+      "category": "名字"
+    },
+    {
+      "id": 1148,
+      "eo": "Suno",
+      "fr": "太阳",
+      "lessonId": 88,
+      "category": "名字"
+    },
+    {
+      "id": 1149,
+      "eo": "Super",
+      "fr": "在……上方",
+      "lessonId": 16,
+      "category": "介词"
+    },
+    {
+      "id": 1150,
+      "eo": "Supren",
+      "fr": "向上",
+      "lessonId": 62,
+      "category": "副词"
+    },
+    {
+      "id": 1151,
+      "eo": "Sur",
+      "fr": "在……上面",
+      "lessonId": 5,
+      "category": "介词"
+    },
+    {
+      "id": 1152,
+      "eo": "Suspektato",
+      "fr": "嫌疑人（被怀疑的人）",
+      "lessonId": 76,
+      "category": "名字"
+    },
+    {
+      "id": 1153,
+      "eo": "Suspektinda",
+      "fr": "可疑的 / 嫌疑人",
+      "lessonId": 13,
+      "category": "形容词"
+    },
+    {
+      "id": 1154,
+      "eo": "Suspekto",
+      "fr": "怀疑",
+      "lessonId": 11,
+      "category": "名字"
+    },
+    {
+      "id": 1155,
+      "eo": "Svislando",
+      "fr": "瑞士",
+      "lessonId": 71,
+      "category": "专有名词"
+    },
+    {
+      "id": 1156,
+      "eo": "Ŝajni",
+      "fr": "似乎 / 看起来",
+      "lessonId": 26,
+      "category": "动词"
+    },
+    {
+      "id": 1157,
+      "eo": "Ŝajnigi",
+      "fr": "假装 / 佯装",
+      "lessonId": 72,
+      "category": "动词"
+    },
+    {
+      "id": 1158,
+      "eo": "Ŝanĝi",
+      "fr": "改变 / 更换",
+      "lessonId": 30,
+      "category": "动词"
+    },
+    {
+      "id": 1159,
+      "eo": "Ŝanĝiĝi",
+      "fr": "改变 / 变化（不及物）",
+      "lessonId": 50,
+      "category": "动词"
+    },
+    {
+      "id": 1160,
+      "eo": "Ŝanĝo",
+      "fr": "变化 / 改变",
+      "lessonId": 50,
+      "category": "名字"
+    },
+    {
+      "id": 1161,
+      "eo": "Ŝi",
+      "fr": "她（人）",
+      "lessonId": 2,
+      "category": "代词"
+    },
+    {
+      "id": 1162,
+      "eo": "Ŝildo",
+      "fr": "盾牌 / 掩护物",
+      "lessonId": 83,
+      "category": "名字"
+    },
+    {
+      "id": 1163,
+      "eo": "Ŝiparo",
+      "fr": "漂浮",
+      "lessonId": 60,
+      "category": "名字"
+    },
+    {
+      "id": 1164,
+      "eo": "Ŝipestro",
+      "fr": "船长 / 舰长",
+      "lessonId": 73,
+      "category": "名字"
+    },
+    {
+      "id": 1165,
+      "eo": "Ŝipeto",
+      "fr": "小船",
+      "lessonId": 62,
+      "category": "名字"
+    },
+    {
+      "id": 1166,
+      "eo": "Ŝipo",
+      "fr": "船 / 轮船",
+      "lessonId": 62,
+      "category": "名字"
+    },
+    {
+      "id": 1167,
+      "eo": "Ŝiri",
+      "fr": "撕裂 / 撕碎",
+      "lessonId": 54,
+      "category": "动词"
+    },
+    {
+      "id": 1168,
+      "eo": "Ŝlosila",
+      "fr": "钥匙",
+      "lessonId": 16,
+      "category": "名字"
+    },
+    {
+      "id": 1169,
+      "eo": "Ŝlosilaro",
+      "fr": "一串钥匙",
+      "lessonId": 60,
+      "category": "名字"
+    },
+    {
+      "id": 1170,
+      "eo": "Ŝlosita",
+      "fr": "上锁的",
+      "lessonId": 26,
+      "category": "形容词"
+    },
+    {
+      "id": 1171,
+      "eo": "Ŝnuro",
+      "fr": "绳子",
+      "lessonId": 32,
+      "category": "名字"
+    },
+    {
+      "id": 1172,
+      "eo": "Ŝranketo",
+      "fr": "小保险箱 / 小柜子",
+      "lessonId": 71,
+      "category": "名字"
+    },
+    {
+      "id": 1173,
+      "eo": "Ŝranko",
+      "fr": "衣柜 / 柜子",
+      "lessonId": 68,
+      "category": "名字"
+    },
+    {
+      "id": 1174,
+      "eo": "Ŝtala",
+      "fr": "钢制的 / 钢铁的",
+      "lessonId": 71,
+      "category": "形容词"
+    },
+    {
+      "id": 1175,
+      "eo": "Ŝteli",
+      "fr": "偷窃 / 盗窃",
+      "lessonId": 68,
+      "category": "动词"
+    },
+    {
+      "id": 1176,
+      "eo": "Ŝtelisto",
+      "fr": "窃贼 / 小偷",
+      "lessonId": 11,
+      "category": "名字"
+    },
+    {
+      "id": 1177,
+      "eo": "Ŝtelo",
+      "fr": "盗窃（名词）",
+      "lessonId": 68,
+      "category": "名字"
+    },
+    {
+      "id": 1178,
+      "eo": "Ŝtelplano",
+      "fr": "盗窃计划",
+      "lessonId": 82,
+      "category": "名字"
+    },
+    {
+      "id": 1179,
+      "eo": "Ŝtoniĝi",
+      "fr": "石化 / 僵住",
+      "lessonId": 75,
+      "category": "动词"
+    },
+    {
+      "id": 1180,
+      "eo": "Ŝtono",
+      "fr": "石头",
+      "lessonId": 30,
+      "category": "名字"
+    },
+    {
+      "id": 1181,
+      "eo": "Ŝtormo",
+      "fr": "暴风雨",
+      "lessonId": 64,
+      "category": "名字"
+    },
+    {
+      "id": 1182,
+      "eo": "Ŝtupareto",
+      "fr": "小楼梯 / 梯凳",
+      "lessonId": 74,
+      "category": "名字"
+    },
+    {
+      "id": 1183,
+      "eo": "Ŝtuparo",
+      "fr": "楼梯",
+      "lessonId": 19,
+      "category": "名字"
+    },
+    {
+      "id": 1184,
+      "eo": "Ŝtupo",
+      "fr": "台阶（楼梯的）",
+      "lessonId": 65,
+      "category": "名字"
+    },
+    {
+      "id": 1185,
+      "eo": "Ŝuldo",
+      "fr": "债务",
+      "lessonId": 80,
+      "category": "名字"
+    },
+    {
+      "id": 1186,
+      "eo": "Ŝultro",
+      "fr": "肩膀",
+      "lessonId": 47,
+      "category": "名字"
+    },
+    {
+      "id": 1187,
+      "eo": "Ŝviti",
+      "fr": "出汗 / 流汗",
+      "lessonId": 69,
+      "category": "动词"
+    },
+    {
+      "id": 1188,
+      "eo": "Tablo",
+      "fr": "桌子",
+      "lessonId": 16,
+      "category": "名字"
+    },
+    {
+      "id": 1189,
+      "eo": "Taglibro",
+      "fr": "日记",
+      "lessonId": 46,
+      "category": "名字"
+    },
+    {
+      "id": 1190,
+      "eo": "Tagmezo",
+      "fr": "中午 / 正午",
+      "lessonId": 41,
+      "category": "名字"
+    },
+    {
+      "id": 1191,
+      "eo": "Tago",
+      "fr": "天 / 白天",
+      "lessonId": 41,
+      "category": "名字"
+    },
+    {
+      "id": 1192,
+      "eo": "Tajdo",
+      "fr": "潮汐 / 潮水",
+      "lessonId": 74,
+      "category": "名字"
+    },
+    {
+      "id": 1193,
+      "eo": "Taso",
+      "fr": "杯子",
+      "lessonId": 27,
+      "category": "名字"
+    },
+    {
+      "id": 1194,
+      "eo": "Taŭgi",
+      "fr": "适合 / 有益于",
+      "lessonId": 88,
+      "category": "动词"
+    },
+    {
+      "id": 1195,
+      "eo": "Tegmento",
+      "fr": "屋顶",
+      "lessonId": 82,
+      "category": "名字"
+    },
+    {
+      "id": 1196,
+      "eo": "Telefona",
+      "fr": "电话的",
+      "lessonId": 80,
+      "category": "形容词"
+    },
+    {
+      "id": 1197,
+      "eo": "Telefono",
+      "fr": "电话",
+      "lessonId": 90,
+      "category": "名字"
+    },
+    {
+      "id": 1198,
+      "eo": "Telero",
+      "fr": "盘子",
+      "lessonId": 19,
+      "category": "名字"
+    },
+    {
+      "id": 1199,
+      "eo": "Temi (pri)",
+      "fr": "涉及 / 关于",
+      "lessonId": 68,
+      "category": "动词"
+    },
+    {
+      "id": 1200,
+      "eo": "Tempo",
+      "fr": "时间",
+      "lessonId": 23,
+      "category": "名字"
+    },
+    {
+      "id": 1201,
+      "eo": "Teni",
+      "fr": "握住 / 拿着",
+      "lessonId": 32,
+      "category": "动词"
+    },
+    {
+      "id": 1202,
+      "eo": "Tenilo",
+      "fr": "把手",
+      "lessonId": 34,
+      "category": "名字"
+    },
+    {
+      "id": 1203,
+      "eo": "Tenilo",
+      "fr": "把手",
+      "lessonId": 48,
+      "category": "名字"
+    },
+    {
+      "id": 1204,
+      "eo": "Teo",
+      "fr": "茶",
+      "lessonId": 27,
+      "category": "名字"
+    },
+    {
+      "id": 1205,
+      "eo": "Terura",
+      "fr": "可怕的 / 骇人的",
+      "lessonId": 68,
+      "category": "形容词"
+    },
+    {
+      "id": 1206,
+      "eo": "Tia",
+      "fr": "那样的（性质）",
+      "lessonId": 36,
+      "category": "形容词（相关词）"
+    },
+    {
+      "id": 1207,
+      "eo": "Tial",
+      "fr": "因此 / 所以",
+      "lessonId": 27,
+      "category": "副词"
+    },
+    {
+      "id": 1208,
+      "eo": "Tiam",
+      "fr": "那时 / 那么",
+      "lessonId": 25,
+      "category": "副词"
+    },
+    {
+      "id": 1209,
+      "eo": "Tiamaniere",
+      "fr": "以这种方式",
+      "lessonId": 26,
+      "category": "副词"
+    },
+    {
+      "id": 1210,
+      "eo": "Tie",
+      "fr": "在那里",
+      "lessonId": 1,
+      "category": "副词"
+    },
+    {
+      "id": 1211,
+      "eo": "Tiel",
+      "fr": "那样 / 如此",
+      "lessonId": 26,
+      "category": "副词"
+    },
+    {
+      "id": 1212,
+      "eo": "Tien",
+      "fr": "去那里（方向）",
+      "lessonId": 62,
+      "category": "相关词"
+    },
+    {
+      "id": 1213,
+      "eo": "Ties",
+      "fr": "他的 / 她的 / 它的",
+      "lessonId": 30,
+      "category": "副词"
+    },
+    {
+      "id": 1214,
+      "eo": "Timiga",
+      "fr": "吓人的 / 令人恐惧的",
+      "lessonId": 25,
+      "category": "形容词"
+    },
+    {
+      "id": 1215,
+      "eo": "Timinda",
+      "fr": "可怕的 / 令人畏惧的",
+      "lessonId": 57,
+      "category": "形容词"
+    },
+    {
+      "id": 1216,
+      "eo": "Timis",
+      "fr": "害怕（过去时）",
+      "lessonId": 11,
+      "category": "动词"
+    },
+    {
+      "id": 1217,
+      "eo": "Timo",
+      "fr": "恐惧 / 害怕",
+      "lessonId": 45,
+      "category": "名字"
+    },
+    {
+      "id": 1218,
+      "eo": "Tiom (da)",
+      "fr": "那么多",
+      "lessonId": 29,
+      "category": "关联词"
+    },
+    {
+      "id": 1219,
+      "eo": "Tion",
+      "fr": "那个",
+      "lessonId": 6,
+      "category": "代词"
+    },
+    {
+      "id": 1220,
+      "eo": "Tiri",
+      "fr": "拉",
+      "lessonId": 39,
+      "category": "动词"
+    },
+    {
+      "id": 1221,
+      "eo": "Tiuj(n)",
+      "fr": "那些",
+      "lessonId": 9,
+      "category": "指示词"
+    },
+    {
+      "id": 1222,
+      "eo": "Toksa",
+      "fr": "有毒的",
+      "lessonId": 79,
+      "category": "形容词"
+    },
+    {
+      "id": 1223,
+      "eo": "Torĉo",
+      "fr": "火把 / 火炬",
+      "lessonId": 74,
+      "category": "名字"
+    },
+    {
+      "id": 1224,
+      "eo": "Tra",
+      "fr": "穿过 / 通过",
+      "lessonId": 19,
+      "category": "介词"
+    },
+    {
+      "id": 1225,
+      "eo": "Trafi",
+      "fr": "击中 / 命中（目标）",
+      "lessonId": 83,
+      "category": "动词"
+    },
+    {
+      "id": 1226,
+      "eo": "Trajektorio",
+      "fr": "弹道 / 轨迹",
+      "lessonId": 78,
+      "category": "名字"
+    },
+    {
+      "id": 1227,
+      "eo": "Trajno",
+      "fr": "火车",
+      "lessonId": 90,
+      "category": "名字"
+    },
+    {
+      "id": 1228,
+      "eo": "Tranĉilo",
+      "fr": "刀子",
+      "lessonId": 15,
+      "category": "名字"
+    },
+    {
+      "id": 1229,
+      "eo": "Trankvila",
+      "fr": "平静的 / 安静的",
+      "lessonId": 50,
+      "category": "形容词"
+    },
+    {
+      "id": 1230,
+      "eo": "Trankvileco",
+      "fr": "平静 / 宁静",
+      "lessonId": 88,
+      "category": "名字"
+    },
+    {
+      "id": 1231,
+      "eo": "Trans",
+      "fr": "在……彼岸 / 穿过",
+      "lessonId": 62,
+      "category": "介词"
+    },
+    {
+      "id": 1232,
+      "eo": "Transdoni",
+      "fr": "移交 / 转交 / 转账",
+      "lessonId": 80,
+      "category": "动词"
+    },
+    {
+      "id": 1233,
+      "eo": "Transdono",
+      "fr": "转账 / 移交",
+      "lessonId": 80,
+      "category": "名字"
+    },
+    {
+      "id": 1234,
+      "eo": "Transiri",
+      "fr": "穿过 / 跨越",
+      "lessonId": 32,
+      "category": "动词"
+    },
+    {
+      "id": 1235,
+      "eo": "Trapasi",
+      "fr": "穿过 / 跨越",
+      "lessonId": 43,
+      "category": "动词"
+    },
+    {
+      "id": 1236,
+      "eo": "Tre",
+      "fr": "非常",
+      "lessonId": 2,
+      "category": "副词"
+    },
+    {
+      "id": 1237,
+      "eo": "Tremi",
+      "fr": "颤抖 / 震动",
+      "lessonId": 34,
+      "category": "动词"
+    },
+    {
+      "id": 1238,
+      "eo": "Tremo",
+      "fr": "颤抖 / 战栗",
+      "lessonId": 75,
+      "category": "名字"
+    },
+    {
+      "id": 1239,
+      "eo": "Trezorejo",
+      "fr": "金库 / 宝库",
+      "lessonId": 71,
+      "category": "名字"
+    },
+    {
+      "id": 1240,
+      "eo": "Trezoro",
+      "fr": "宝藏",
+      "lessonId": 16,
+      "category": "名字"
+    },
+    {
+      "id": 1241,
+      "eo": "Tri",
+      "fr": "三",
+      "lessonId": 3,
+      "category": "数字 / 数词"
+    },
+    {
+      "id": 1242,
+      "eo": "Tribunalo",
+      "fr": "法庭 / 法院",
+      "lessonId": 76,
+      "category": "名字"
+    },
+    {
+      "id": 1243,
+      "eo": "Trinkaĵo",
+      "fr": "饮料",
+      "lessonId": 58,
+      "category": "名字"
+    },
+    {
+      "id": 1244,
+      "eo": "Trinkema",
+      "fr": "爱喝酒的",
+      "lessonId": 58,
+      "category": "形容词"
+    },
+    {
+      "id": 1245,
+      "eo": "Triobla",
+      "fr": "三倍的",
+      "lessonId": 78,
+      "category": "形容词"
+    },
+    {
+      "id": 1246,
+      "eo": "Triono",
+      "fr": "三分之一",
+      "lessonId": 78,
+      "category": "名字"
+    },
+    {
+      "id": 1247,
+      "eo": "Tro (da)",
+      "fr": "太 / 过于",
+      "lessonId": 29,
+      "category": "副词"
+    },
+    {
+      "id": 1248,
+      "eo": "Trompi",
+      "fr": "欺骗",
+      "lessonId": 81,
+      "category": "动词"
+    },
+    {
+      "id": 1249,
+      "eo": "Trompo",
+      "fr": "欺骗 / 骗局",
+      "lessonId": 81,
+      "category": "名字"
+    },
+    {
+      "id": 1250,
+      "eo": "Trovas",
+      "fr": "找到（现在时）",
+      "lessonId": 4,
+      "category": "动词"
+    },
+    {
+      "id": 1251,
+      "eo": "Troviĝi",
+      "fr": "位于 / 处于",
+      "lessonId": 36,
+      "category": "动词"
+    },
+    {
+      "id": 1252,
+      "eo": "Truo",
+      "fr": "孔 / 洞",
+      "lessonId": 14,
+      "category": "名字"
+    },
+    {
+      "id": 1253,
+      "eo": "Tubaro",
+      "fr": "管道系统 / 管道网",
+      "lessonId": 69,
+      "category": "名字"
+    },
+    {
+      "id": 1254,
+      "eo": "Tubo",
+      "fr": "管子 / 管道",
+      "lessonId": 69,
+      "category": "名字"
+    },
+    {
+      "id": 1255,
+      "eo": "Tuj",
+      "fr": "立刻 / 马上",
+      "lessonId": 64,
+      "category": "副词"
+    },
+    {
+      "id": 1256,
+      "eo": "Tuj kiam",
+      "fr": "一……就……",
+      "lessonId": 80,
+      "category": "短语 / 词组"
+    },
+    {
+      "id": 1257,
+      "eo": "Tunelo",
+      "fr": "隧道",
+      "lessonId": 67,
+      "category": "名字"
+    },
+    {
+      "id": 1258,
+      "eo": "Turni",
+      "fr": "转动",
+      "lessonId": 47,
+      "category": "动词"
+    },
+    {
+      "id": 1259,
+      "eo": "Turniĝi",
+      "fr": "转身",
+      "lessonId": 48,
+      "category": "动词"
+    },
+    {
+      "id": 1260,
+      "eo": "Turo",
+      "fr": "塔 / 塔楼",
+      "lessonId": 41,
+      "category": "名字"
+    },
+    {
+      "id": 1261,
+      "eo": "Tusi",
+      "fr": "触摸",
+      "lessonId": 37,
+      "category": "动词"
+    },
+    {
+      "id": 1262,
+      "eo": "Tute",
+      "fr": "完全地",
+      "lessonId": 8,
+      "category": "副词"
+    },
+    {
+      "id": 1263,
+      "eo": "Uniformo",
+      "fr": "制服",
+      "lessonId": 36,
+      "category": "名字"
+    },
+    {
+      "id": 1264,
+      "eo": "Universala",
+      "fr": "普遍的 / 世界的",
+      "lessonId": 89,
+      "category": "形容词"
+    },
+    {
+      "id": 1265,
+      "eo": "Unu",
+      "fr": "一",
+      "lessonId": 1,
+      "category": "数字 / 数词"
+    },
+    {
+      "id": 1266,
+      "eo": "Unua",
+      "fr": "第一",
+      "lessonId": 4,
+      "category": "形容词"
+    },
+    {
+      "id": 1267,
+      "eo": "Unue",
+      "fr": "首先",
+      "lessonId": 32,
+      "category": "副词"
+    },
+    {
+      "id": 1268,
+      "eo": "Urbo",
+      "fr": "城市",
+      "lessonId": 17,
+      "category": "名字"
+    },
+    {
+      "id": 1269,
+      "eo": "Urĝa",
+      "fr": "紧急的 / 迫切的",
+      "lessonId": 71,
+      "category": "形容词"
+    },
+    {
+      "id": 1270,
+      "eo": "Utila",
+      "fr": "有用的",
+      "lessonId": 22,
+      "category": "形容词"
+    },
+    {
+      "id": 1271,
+      "eo": "Uzebla",
+      "fr": "可用的 / 可使用的",
+      "lessonId": 57,
+      "category": "形容词"
+    },
+    {
+      "id": 1272,
+      "eo": "Valizo",
+      "fr": "手提箱",
+      "lessonId": 90,
+      "category": "名字"
+    },
+    {
+      "id": 1273,
+      "eo": "Valora",
+      "fr": "珍贵的 / 有价值的",
+      "lessonId": 66,
+      "category": "形容词"
+    },
+    {
+      "id": 1274,
+      "eo": "Valoro",
+      "fr": "价值",
+      "lessonId": 87,
+      "category": "名字"
+    },
+    {
+      "id": 1275,
+      "eo": "Varma",
+      "fr": "温暖的 / 热的",
+      "lessonId": 27,
+      "category": "形容词"
+    },
+    {
+      "id": 1276,
+      "eo": "Varmigi",
+      "fr": "加热",
+      "lessonId": 51,
+      "category": "动词"
+    },
+    {
+      "id": 1277,
+      "eo": "Vasta",
+      "fr": "广阔的 / 宽广的",
+      "lessonId": 54,
+      "category": "形容词"
+    },
+    {
+      "id": 1278,
+      "eo": "Vejno",
+      "fr": "静脉 / 血管",
+      "lessonId": 50,
+      "category": "名字"
+    },
+    {
+      "id": 1279,
+      "eo": "Veki",
+      "fr": "唤醒",
+      "lessonId": 33,
+      "category": "动词"
+    },
+    {
+      "id": 1280,
+      "eo": "Vekiĝi",
+      "fr": "醒来",
+      "lessonId": 33,
+      "category": "动词"
+    },
+    {
+      "id": 1281,
+      "eo": "Veluro",
+      "fr": "丝绒 / 天鹅绒",
+      "lessonId": 72,
+      "category": "名字"
+    },
+    {
+      "id": 1282,
+      "eo": "Vendredo",
+      "fr": "星期五",
+      "lessonId": 43,
+      "category": "名字"
+    },
+    {
+      "id": 1283,
+      "eo": "Veneni",
+      "fr": "投毒 / 使中毒",
+      "lessonId": 79,
+      "category": "动词"
+    },
+    {
+      "id": 1284,
+      "eo": "Veneno",
+      "fr": "毒药",
+      "lessonId": 79,
+      "category": "名字"
+    },
+    {
+      "id": 1285,
+      "eo": "Venĝo",
+      "fr": "复仇",
+      "lessonId": 73,
+      "category": "名字"
+    },
+    {
+      "id": 1286,
+      "eo": "Venki",
+      "fr": "战胜 / 获胜",
+      "lessonId": 83,
+      "category": "动词"
+    },
+    {
+      "id": 1287,
+      "eo": "Venko",
+      "fr": "胜利",
+      "lessonId": 83,
+      "category": "名字"
+    },
+    {
+      "id": 1288,
+      "eo": "Venos",
+      "fr": "来（将来时）",
+      "lessonId": 12,
+      "category": "动词"
+    },
+    {
+      "id": 1289,
+      "eo": "Vento",
+      "fr": "风",
+      "lessonId": 50,
+      "category": "名字"
+    },
+    {
+      "id": 1290,
+      "eo": "Ventolilo",
+      "fr": "风扇 / 通风机",
+      "lessonId": 69,
+      "category": "名字"
+    },
+    {
+      "id": 1291,
+      "eo": "Verda",
+      "fr": "绿色的",
+      "lessonId": 2,
+      "category": "形容词"
+    },
+    {
+      "id": 1292,
+      "eo": "Verdikto",
+      "fr": "判决 / 裁决",
+      "lessonId": 85,
+      "category": "名字"
+    },
+    {
+      "id": 1293,
+      "eo": "Vere",
+      "fr": "真正地 / 确实",
+      "lessonId": 8,
+      "category": "副词"
+    },
+    {
+      "id": 1294,
+      "eo": "Verkisto",
+      "fr": "作家",
+      "lessonId": 30,
+      "category": "名字"
+    },
+    {
+      "id": 1295,
+      "eo": "Vero",
+      "fr": "真相",
+      "lessonId": 38,
+      "category": "名字"
+    },
+    {
+      "id": 1296,
+      "eo": "Verŝajna",
+      "fr": "可能的 / 看似真实的",
+      "lessonId": 76,
+      "category": "形容词"
+    },
+    {
+      "id": 1297,
+      "eo": "Verŝajne",
+      "fr": "很可能 / 大概",
+      "lessonId": 66,
+      "category": "副词"
+    },
+    {
+      "id": 1298,
+      "eo": "Verŝi",
+      "fr": "倒 / 倾倒",
+      "lessonId": 27,
+      "category": "动词"
+    },
+    {
+      "id": 1299,
+      "eo": "Vespera",
+      "fr": "傍晚的 / 晚上的",
+      "lessonId": 88,
+      "category": "形容词"
+    },
+    {
+      "id": 1300,
+      "eo": "Vespero",
+      "fr": "傍晚 / 晚上",
+      "lessonId": 41,
+      "category": "名字"
+    },
+    {
+      "id": 1301,
+      "eo": "Vesto",
+      "fr": "衣服 / 服装",
+      "lessonId": 36,
+      "category": "名字"
+    },
+    {
+      "id": 1302,
+      "eo": "Veteraĉo",
+      "fr": "恶劣天气 / 坏天气",
+      "lessonId": 67,
+      "category": "名字"
+    },
+    {
+      "id": 1303,
+      "eo": "Vetero",
+      "fr": "天气",
+      "lessonId": 90,
+      "category": "名字"
+    },
+    {
+      "id": 1304,
+      "eo": "Veturi",
+      "fr": "乘车/乘船旅行",
+      "lessonId": 64,
+      "category": "动词"
+    },
+    {
+      "id": 1305,
+      "eo": "Vi",
+      "fr": "你 / 您 / 你们",
+      "lessonId": 1,
+      "category": "代词"
+    },
+    {
+      "id": 1306,
+      "eo": "Via",
+      "fr": "你的 / 您的 / 你们的",
+      "lessonId": 30,
+      "category": "形容词"
+    },
+    {
+      "id": 1307,
+      "eo": "Vico",
+      "fr": "排 / 列 / 顺序",
+      "lessonId": 86,
+      "category": "名字"
+    },
+    {
+      "id": 1308,
+      "eo": "Vidas",
+      "fr": "看见（现在时）",
+      "lessonId": 3,
+      "category": "动词"
+    },
+    {
+      "id": 1309,
+      "eo": "Videbla",
+      "fr": "可见的",
+      "lessonId": 24,
+      "category": "形容词"
+    },
+    {
+      "id": 1310,
+      "eo": "Vidi",
+      "fr": "看见",
+      "lessonId": 31,
+      "category": "动词"
+    },
+    {
+      "id": 1311,
+      "eo": "Vidinda",
+      "fr": "值得一看的",
+      "lessonId": 57,
+      "category": "形容词"
+    },
+    {
+      "id": 1312,
+      "eo": "Vidos",
+      "fr": "看见（将来时）",
+      "lessonId": 12,
+      "category": "动词"
+    },
+    {
+      "id": 1313,
+      "eo": "Viktimo",
+      "fr": "受害者",
+      "lessonId": 47,
+      "category": "名字"
+    },
+    {
+      "id": 1314,
+      "eo": "Vintro",
+      "fr": "冬天",
+      "lessonId": 43,
+      "category": "名字"
+    },
+    {
+      "id": 1315,
+      "eo": "Violono",
+      "fr": "小提琴",
+      "lessonId": 37,
+      "category": "名字"
+    },
+    {
+      "id": 1316,
+      "eo": "Viro",
+      "fr": "男人",
+      "lessonId": 18,
+      "category": "名字"
+    },
+    {
+      "id": 1317,
+      "eo": "Vitra",
+      "fr": "玻璃制的",
+      "lessonId": 72,
+      "category": "形容词"
+    },
+    {
+      "id": 1318,
+      "eo": "Vitraĵo",
+      "fr": "玻璃制品",
+      "lessonId": 58,
+      "category": "名字"
+    },
+    {
+      "id": 1319,
+      "eo": "Vitrino",
+      "fr": "展柜 / 玻璃橱窗",
+      "lessonId": 86,
+      "category": "名字"
+    },
+    {
+      "id": 1320,
+      "eo": "Vitro",
+      "fr": "玻璃",
+      "lessonId": 45,
+      "category": "名字"
+    },
+    {
+      "id": 1321,
+      "eo": "Vitrofenestro",
+      "fr": "玻璃窗 / 橱窗",
+      "lessonId": 82,
+      "category": "名字"
+    },
+    {
+      "id": 1322,
+      "eo": "Vivanta",
+      "fr": "活着的",
+      "lessonId": 45,
+      "category": "形容词（主动分词）"
+    },
+    {
+      "id": 1323,
+      "eo": "Vivi",
+      "fr": "生活",
+      "lessonId": 26,
+      "category": "动词"
+    },
+    {
+      "id": 1324,
+      "eo": "Vizaĝo",
+      "fr": "脸 / 面容",
+      "lessonId": 26,
+      "category": "名字"
+    },
+    {
+      "id": 1325,
+      "eo": "Vizitado",
+      "fr": "往来 / 交往",
+      "lessonId": 53,
+      "category": "名词（-AD-）"
+    },
+    {
+      "id": 1326,
+      "eo": "Vizitanto",
+      "fr": "参观者 / 访客",
+      "lessonId": 86,
+      "category": "名字"
+    },
+    {
+      "id": 1327,
+      "eo": "Viziti",
+      "fr": "拜访 / 参观",
+      "lessonId": 53,
+      "category": "动词"
+    },
+    {
+      "id": 1328,
+      "eo": "Voĉo",
+      "fr": "声音 / 嗓音",
+      "lessonId": 19,
+      "category": "名字"
+    },
+    {
+      "id": 1329,
+      "eo": "Vojaĝi",
+      "fr": "旅行",
+      "lessonId": 90,
+      "category": "动词"
+    },
+    {
+      "id": 1330,
+      "eo": "Vojo",
+      "fr": "道路 / 小路",
+      "lessonId": 22,
+      "category": "名字"
+    },
+    {
+      "id": 1331,
+      "eo": "Voko(n)",
+      "fr": "呼叫 / 通话",
+      "lessonId": 13,
+      "category": "名字"
+    },
+    {
+      "id": 1332,
+      "eo": "Volas",
+      "fr": "想要",
+      "lessonId": 22,
+      "category": "动词"
+    },
+    {
+      "id": 1333,
+      "eo": "Voli",
+      "fr": "想要",
+      "lessonId": 31,
+      "category": "动词"
+    },
+    {
+      "id": 1334,
+      "eo": "Volus",
+      "fr": "想要（条件式）",
+      "lessonId": 38,
+      "category": "动词（条件式）"
+    },
+    {
+      "id": 1335,
+      "eo": "Vortaro",
+      "fr": "词典",
+      "lessonId": 60,
+      "category": "名字"
+    },
+    {
+      "id": 1336,
+      "eo": "Vortfarado",
+      "fr": "构词法",
+      "lessonId": 89,
+      "category": "名字"
+    },
+    {
+      "id": 1337,
+      "eo": "Vorto(j)(n)",
+      "fr": "词 / 单词",
+      "lessonId": 10,
+      "category": "名字"
+    },
+    {
+      "id": 1338,
+      "eo": "Vundi",
+      "fr": "伤害",
+      "lessonId": 32,
+      "category": "动词"
+    },
+    {
+      "id": 1339,
+      "eo": "Vundita",
+      "fr": "受伤的",
+      "lessonId": 75,
+      "category": "形容词"
+    },
+    {
+      "id": 1340,
+      "eo": "Vundo",
+      "fr": "伤口 / 伤",
+      "lessonId": 75,
+      "category": "名字"
+    },
+    {
+      "id": 1341,
+      "eo": "Zorgema",
+      "fr": "细心的 / 关切的 / 周到的",
+      "lessonId": 90,
+      "category": "形容词"
+    }
+  ],
+  "lang": "zh"
+}

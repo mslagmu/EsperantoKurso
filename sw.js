@@ -1,7 +1,7 @@
-const CACHE_NAME = 'esperanto-pwa-v39';
+const CACHE_NAME = 'esperanto-pwa-v40';
 
 // Pré-cache léger (shell uniquement) pour une installation instantanée sur mobile ;
-// les fichiers data/{fr,en,de,ru,it,es,pt}/*.json sont mis en cache automatiquement à la demande.
+// les fichiers data/{fr,en,de,ru,it,es,pt,zh}/*.json sont mis en cache automatiquement à la demande.
 const PRECACHE_ASSETS = [
   './',
   './index.html',
