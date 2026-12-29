@@ -2,6 +2,7 @@ const DICT = {
   fr: {
     appDesc: "La Verda Smeraldo — Application PWA hors-ligne pour apprendre l'Espéranto (méthode Assimil-Noir).",
     installBanner: "💡 <strong>Installer l'application</strong> pour l'ouvrir depuis votre écran d'accueil et apprendre <strong>100 % hors-ligne</strong>.",
+    installBannerFirefox: "💡 Pour <strong>installer l'application</strong> (et l'utiliser 100 % hors-ligne), ouvrez cette page avec un navigateur comme <strong>Chrome</strong> ou <strong>Edge</strong> (Firefox ne permet pas l'installation).",
     installBtn: "📲 Installer l'application",
     onlineCache: 'En ligne · Cache prêt',
     offlineMode: 'Mode Hors-ligne',
@@ -71,6 +72,7 @@ const DICT = {
   en: {
     appDesc: 'La Verda Smeraldo — Offline PWA to learn Esperanto (Assimil-Noir method).',
     installBanner: '💡 <strong>Install the app</strong> to launch it from your home screen and study <strong>100% offline</strong>.',
+    installBannerFirefox: '💡 To <strong>install the app</strong> (and use it 100% offline), open this page in a browser like <strong>Chrome</strong> or <strong>Edge</strong> (Firefox does not support app installation).',
     installBtn: '📲 Install app',
     onlineCache: 'Online · Cache ready',
     offlineMode: 'Offline mode',
@@ -140,6 +142,7 @@ const DICT = {
   de: {
     appDesc: 'La Verda Smeraldo — Offline-PWA zum Esperanto-Lernen (Assimil-Noir-Methode).',
     installBanner: '💡 <strong>App installieren</strong>, um sie direkt vom Startbildschirm zu öffnen und <strong>100 % offline</strong> zu lernen.',
+    installBannerFirefox: '💡 Um die <strong>App zu installieren</strong> (und 100 % offline zu nutzen), öffnen Sie diese Seite in einem Browser wie <strong>Chrome</strong> oder <strong>Edge</strong> (Firefox unterstützt keine Installation).',
     installBtn: '📲 App installieren',
     onlineCache: 'Online · Cache bereit',
     offlineMode: 'Offline-Modus',
@@ -209,6 +212,7 @@ const DICT = {
   ru: {
     appDesc: 'La Verda Smeraldo — Офлайн-PWA для изучения эсперанто (метод Ассимиль-Нуар).',
     installBanner: '💡 <strong>Установите приложение</strong>, чтобы запускать его с главного экрана и учиться <strong>100 % офлайн</strong>.',
+    installBannerFirefox: '💡 Чтобы <strong>установить приложение</strong> (и учиться 100 % офлайн), откройте эту страницу в браузере <strong>Chrome</strong> или <strong>Edge</strong> (Firefox не поддерживает установку).',
     installBtn: '📲 Установить приложение',
     onlineCache: 'Онлайн · Кэш готов',
     offlineMode: 'Офлайн-режим',
@@ -278,6 +282,7 @@ const DICT = {
   it: {
     appDesc: "La Verda Smeraldo — PWA offline per imparare l'Esperanto (metodo Assimil-Noir).",
     installBanner: "💡 <strong>Installa l'app</strong> per aprirla dalla schermata home e studiare <strong>100% offline</strong>.",
+    installBannerFirefox: "💡 Per <strong>installare l'app</strong> (e usarla 100% offline), apri questa pagina con un browser come <strong>Chrome</strong> o <strong>Edge</strong> (Firefox non supporta l'installazione).",
     installBtn: "📲 Installa l'app",
     onlineCache: 'Online · Cache pronta',
     offlineMode: 'Modalità offline',
@@ -347,6 +352,7 @@ const DICT = {
   es: {
     appDesc: 'La Verda Smeraldo — PWA sin conexión para aprender Esperanto (método Assimil-Noir).',
     installBanner: '💡 <strong>Instala la aplicación</strong> para abrirla desde tu pantalla de inicio y estudiar <strong>100 % sin conexión</strong>.',
+    installBannerFirefox: '💡 Para <strong>instalar la aplicación</strong> (y usarla 100 % sin conexión), abre esta página en un navegador como <strong>Chrome</strong> o <strong>Edge</strong> (Firefox no permite la instalación).',
     installBtn: '📲 Instalar la aplicación',
     onlineCache: 'En línea · Caché lista',
     offlineMode: 'Modo sin conexión',
@@ -416,6 +422,7 @@ const DICT = {
   pt: {
     appDesc: 'La Verda Smeraldo — PWA offline para aprender Esperanto (método Assimil-Noir).',
     installBanner: '💡 <strong>Instale o aplicativo</strong> para abri-lo na sua tela inicial e estudar <strong>100% offline</strong>.',
+    installBannerFirefox: '💡 Para <strong>instalar o aplicativo</strong> (e usá-lo 100% offline), abra esta página em um navegador como <strong>Chrome</strong> ou <strong>Edge</strong> (o Firefox não permite a instalação).',
     installBtn: '📲 Instalar aplicativo',
     onlineCache: 'Online · Cache pronto',
     offlineMode: 'Modo offline',

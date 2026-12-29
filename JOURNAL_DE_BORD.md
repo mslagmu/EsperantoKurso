@@ -68,3 +68,4 @@ Suivi chronologique de la conception et du développement de la PWA.
 - Génération complète de la version espagnole (`data/es/lessons.json`, `data/es/vocabulary.json`, `data/es/guide.json` + `.translation-cache.json` de 4 493 chaînes) et ajout à `js/i18n.js` + `sw.js` (`esperanto-pwa-v35`).
 - Détection automatique de la langue du navigateur par défaut (repli sur `EN` si non supportée) (`esperanto-pwa-v37`).
 - Génération complète de la version portugaise (`data/pt/lessons.json`, `data/pt/vocabulary.json`, `data/pt/guide.json` + `.translation-cache.json` de 4 495 chaînes) et ajout à `config.json`, `scripts/translate-course.mjs`, `index.html`, `js/i18n.js`, `js/app.js`, `js/data.js` et `sw.js` (`esperanto-pwa-v38`).
+- Bandeau d'installation adapté à Firefox : masquage du bouton *Installer* et affichage d'un message invitant à utiliser Chrome ou Edge (dans les 7 langues) (`esperanto-pwa-v39`).

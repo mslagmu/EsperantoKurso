@@ -60,9 +60,15 @@ function updateNetworkStatus() {
   }
 }
 
+function isFirefoxBrowser() {
+  return /firefox|fxios/i.test(navigator.userAgent);
+}
+
 function applyStaticTranslations() {
   const bannerText = installBanner?.querySelector('.install-banner-content span');
-  if (bannerText) bannerText.innerHTML = t('installBanner');
+  if (bannerText) {
+    bannerText.innerHTML = isFirefoxBrowser() ? t('installBannerFirefox') : t('installBanner');
+  }
   if (installBtn) installBtn.textContent = t('installBtn');
   const labels = ['navLessons', 'navInvestigation', 'navLexicon', 'navRevisions'];
   navButtons.forEach((btn, idx) => {
@@ -488,8 +494,9 @@ function updateInstallBannerVisibility() {
   const isStandalone =
     window.matchMedia('(display-mode: standalone)').matches ||
     window.navigator.standalone === true;
+  const isFirefox = isFirefoxBrowser();
   if (installBanner) installBanner.hidden = isStandalone;
-  if (installBtn) installBtn.hidden = isStandalone;
+  if (installBtn) installBtn.hidden = isStandalone || isFirefox;
 }
 
 window.addEventListener('appinstalled', () => {
