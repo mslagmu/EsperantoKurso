@@ -6,7 +6,8 @@ import {
   updateSettings,
   listProfiles,
   switchProfile,
-  createProfile
+  createProfile,
+  deleteProfile
 } from './store.js';
 import { setLang, getLang, detectBrowserLang, t } from './i18n.js';
 import { escapeHtml } from './markdown.js';
@@ -351,10 +352,13 @@ function showProfileStartupModal() {
       <p class="muted" style="margin:0;">${escapeHtml(t('pickProfileSub'))}</p>
       <div class="modal-profile-list">
         ${profiles.map((p) => `
-          <button class="btn ${p.isActive ? 'btn-primary' : ''}" data-modal-pick-profile="${escapeHtml(p.id)}" type="button" style="justify-content:space-between;">
-            <span>👤 ${escapeHtml(p.name)}</span>
-            <span>${p.completedCount}/91</span>
-          </button>
+          <div style="display:flex;gap:0.4rem;align-items:center;">
+            <button class="btn ${p.isActive ? 'btn-primary' : ''}" data-modal-pick-profile="${escapeHtml(p.id)}" type="button" style="flex:1;justify-content:space-between;">
+              <span>👤 ${escapeHtml(p.name)}</span>
+              <span>${p.completedCount}/91</span>
+            </button>
+            <button class="btn-icon" data-modal-delete-profile="${escapeHtml(p.id)}" data-profile-name="${escapeHtml(p.name)}" type="button" title="${escapeHtml(t('deleteProfileTitle'))}" aria-label="${escapeHtml(t('deleteProfileTitle'))}" style="width:38px;height:38px;color:var(--accent-danger);">🗑️</button>
+          </div>
         `).join('')}
       </div>
       <hr class="md-hr" style="margin:0.75rem 0;" />
@@ -381,6 +385,21 @@ function showProfileStartupModal() {
       applyStaticTranslations();
       applyTheme(prof.settings?.theme);
       render();
+    });
+  });
+
+  profileModalBody.querySelectorAll('[data-modal-delete-profile]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const id = btn.dataset.modalDeleteProfile;
+      const name = btn.dataset.profileName || '';
+      if (confirm(t('confirmDeleteProfile', { name }))) {
+        deleteProfile(id);
+        if (listProfiles().length === 0) {
+          firstLaunchLangPicked = false;
+        }
+        render();
+        showProfileStartupModal();
+      }
     });
   });
 

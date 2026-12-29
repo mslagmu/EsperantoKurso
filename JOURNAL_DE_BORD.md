@@ -74,3 +74,4 @@ Suivi chronologique de la conception et du développement de la PWA.
 - Remplacement du `<select>` natif par un menu déroulant personnalisé avec vrais drapeaux SVG en couleur (visibles sur Windows comme sur mobile) (`esperanto-pwa-v42`).
 - Traduction dynamique de la fenêtre de choix/création de profil (`showProfileStartupModal`) dans la langue active (`js/app.js`, `esperanto-pwa-v43`).
 - Popup obligatoire de choix de la langue (avec drapeaux SVG et noms natifs) dès le tout premier lancement avant la création du premier profil (`js/app.js`, `css/app.css`, `esperanto-pwa-v44`).
+- Suppression de profil avec confirmation (y compris du dernier profil) depuis la fenêtre d'accueil (`🗑️`) et depuis l'onglet *Révisions* (`js/store.js`, `js/app.js`, `js/revisions-view.js`, `esperanto-pwa-v45`).

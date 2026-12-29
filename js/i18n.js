@@ -67,6 +67,8 @@ const DICT = {
     pickProfileSub: 'Choisissez votre profil pour reprendre votre progression :',
     newProfilePlaceholder: 'Nouveau profil...',
     createBtn: 'Créer',
+    deleteProfileTitle: 'Supprimer ce profil',
+    confirmDeleteProfile: 'Supprimer définitivement le profil « {name} » et toute sa progression ?',
     enNotGeneratedNotice: "ℹ️ Les données anglaises (data/en/) n'ont pas encore été générées via Gemini API. Affichage temporaire du cours en français."
   },
   en: {
@@ -137,6 +139,8 @@ const DICT = {
     pickProfileSub: 'Choose your profile to resume your progress:',
     newProfilePlaceholder: 'New profile...',
     createBtn: 'Create',
+    deleteProfileTitle: 'Delete this profile',
+    confirmDeleteProfile: 'Permanently delete profile "{name}" and all its progress?',
     enNotGeneratedNotice: 'ℹ️ English course data (data/en/) has not been generated via Gemini API yet. Temporarily showing French course data.'
   },
   de: {
@@ -207,6 +211,8 @@ const DICT = {
     pickProfileSub: 'Wählen Sie Ihr Profil aus:',
     newProfilePlaceholder: 'Neues Profil...',
     createBtn: 'Erstellen',
+    deleteProfileTitle: 'Dieses Profil löschen',
+    confirmDeleteProfile: 'Profil „{name}“ und den gesamten Fortschritt dauerhaft löschen?',
     enNotGeneratedNotice: 'ℹ️ Kursdaten noch nicht übersetzt.'
   },
   ru: {
@@ -277,6 +283,8 @@ const DICT = {
     pickProfileSub: 'Выберите профиль для продолжения:',
     newProfilePlaceholder: 'Новый профиль...',
     createBtn: 'Создать',
+    deleteProfileTitle: 'Удалить этот профиль',
+    confirmDeleteProfile: 'Удалить профиль «{name}» и весь его прогресс?',
     enNotGeneratedNotice: 'ℹ️ Данные курса ещё не переведены.'
   },
   it: {
@@ -347,6 +355,8 @@ const DICT = {
     pickProfileSub: 'Scegli il tuo profilo per continuare:',
     newProfilePlaceholder: 'Nuovo profilo...',
     createBtn: 'Crea',
+    deleteProfileTitle: 'Elimina questo profilo',
+    confirmDeleteProfile: 'Eliminare definitivamente il profilo «{name}» e tutti i suoi progressi?',
     enNotGeneratedNotice: 'ℹ️ Dati del corso non ancora tradotti.'
   },
   es: {
@@ -417,6 +427,8 @@ const DICT = {
     pickProfileSub: 'Elige tu perfil para continuar:',
     newProfilePlaceholder: 'Nuevo perfil...',
     createBtn: 'Crear',
+    deleteProfileTitle: 'Eliminar este perfil',
+    confirmDeleteProfile: '¿Eliminar permanentemente el perfil «{name}» y todo su progreso?',
     enNotGeneratedNotice: 'ℹ️ Datos del curso aún no traducidos.'
   },
   pt: {
@@ -487,6 +499,8 @@ const DICT = {
     pickProfileSub: 'Escolha seu perfil para continuar seu progresso:',
     newProfilePlaceholder: 'Novo perfil...',
     createBtn: 'Criar',
+    deleteProfileTitle: 'Excluir este perfil',
+    confirmDeleteProfile: 'Excluir permanentemente o perfil "{name}" e todo o seu progresso?',
     enNotGeneratedNotice: 'ℹ️ Os dados do curso ainda não foram traduzidos.'
   },
   zh: {
@@ -557,6 +571,8 @@ const DICT = {
     pickProfileSub: '选择您的档案以继续学习进度：',
     newProfilePlaceholder: '新建档案...',
     createBtn: '创建',
+    deleteProfileTitle: '删除此档案',
+    confirmDeleteProfile: '确定要永久删除档案“{name}”及其所有学习进度吗？',
     enNotGeneratedNotice: 'ℹ️ 课程数据尚未翻译。'
   }
 };

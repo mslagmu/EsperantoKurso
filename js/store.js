@@ -158,19 +158,14 @@ export function renameProfile(profileId, newName) {
 }
 
 /**
- * Supprime un profil (impossible s'il n'en reste qu'un).
+ * Supprime un profil (y compris le dernier, ce qui réaffiche l'écran de bienvenue).
  */
 export function deleteProfile(profileId) {
   const store = loadStore();
-  const ids = Object.keys(store.profiles);
-  if (ids.length <= 1) {
-    throw new Error('Impossible de supprimer le dernier profil.');
-  }
   if (!store.profiles[profileId]) return;
   delete store.profiles[profileId];
-  if (store.activeProfileId === profileId) {
-    store.activeProfileId = Object.keys(store.profiles)[0];
-  }
+  const remainingIds = Object.keys(store.profiles);
+  store.activeProfileId = remainingIds.length > 0 ? remainingIds[0] : null;
   saveStore(store);
 }
 

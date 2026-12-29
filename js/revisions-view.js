@@ -370,7 +370,7 @@ export function renderRevisionsView({
         <input id="new-profile-name" class="input" type="text" placeholder="Nom du nouvel élève..." style="flex:1;min-width:160px;" />
         <button class="btn btn-primary" id="create-profile-btn" type="button">Créer</button>
         <button class="btn" id="rename-profile-btn" type="button">Renommer actif</button>
-        ${profiles.length > 1 ? `<button class="btn" id="delete-profile-btn" type="button" style="color:var(--accent-danger);">Supprimer actif</button>` : ''}
+        <button class="btn" id="delete-profile-btn" type="button" style="color:var(--accent-danger);">Supprimer actif</button>
       </div>
     </section>
 
@@ -383,7 +383,7 @@ export function renderRevisionsView({
         <button class="btn" id="export-progress-btn" type="button">Exporter JSON</button>
         <label class="btn" for="import-progress-input" style="cursor:pointer;">Importer JSON</label>
         <input id="import-progress-input" type="file" accept="application/json" hidden />
-        <button class="btn" id="force-update-btn" type="button">🔄 Mettre à jour l'app (v44)</button>
+        <button class="btn" id="force-update-btn" type="button">🔄 Mettre à jour l'app (v45)</button>
         <button class="btn" id="reset-progress-btn" type="button" style="color:var(--accent-danger);">Réinitialiser</button>
       </div>
     </section>
@@ -443,8 +443,12 @@ export function renderRevisionsView({
   });
 
   document.getElementById('delete-profile-btn')?.addEventListener('click', () => {
-    if (confirm(`Supprimer le profil « ${activeProfile.name} » et toute sa progression ?`)) {
+    if (confirm(`Supprimer définitivement le profil « ${activeProfile.name} » et toute sa progression ?`)) {
       deleteProfile(activeProfile.id);
+      if (listProfiles().length === 0) {
+        window.location.reload();
+        return;
+      }
       onRerender();
     }
   });
